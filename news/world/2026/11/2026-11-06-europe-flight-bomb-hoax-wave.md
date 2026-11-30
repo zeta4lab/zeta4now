@@ -13,15 +13,15 @@ tags:
 summary: 11월 2일부터 5일까지 유럽에서 여객기 30편 넘게 폭탄 위협을 받았고 5일 하루에만 최소 27편이 수색·회항·전투기 호위를 겪었다. 폭발물은 한 건도 없었다. 위협 메일은 러시아의 극단주의 단체 이름으로 서명됐지만 귀속은 확인되지 않았다. 이 글은 이 사건을 테러가 아니라 유럽 항공 보안 대응의 비용과 한계를 재는 시험으로 본다.
 generated_by: claude
 model: unspecified
-updated_at: 2026-11-14T14:26:00+09:00
+updated_at: 2026-11-30T18:15:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-14T14:26:00+09:00
-    note: 11일 이탈리아 학교 6,300곳 위협 확산, EU 전문가 회의는 출처 결론·추가 대책 없음, 공개된 피의자·귀속 여전히 없음
+    at: 2026-11-30T18:15:00+09:00
+    note: 11월 12·16일 이탈리아 2·3차 학교 위협과 자동 대피 중단 지침 전환, 23일 독일·덴마크 학교 동시 위협 반영(공식 귀속 여전히 없음)
   checkpoints:
-    - date: 2026-11-30
-      note: 추가 위협 재발 여부, 두 나라 체포의 신원·관련성 공개, 이탈리아·프랑스 수사의 귀속 결과
+    - date: 2026-12-31
+      note: 이탈리아·프랑스 검찰과 유로폴 공조 수사의 공식 귀속·기소 결과 및 두 나라 체포 신원·관련성 공개 여부
 ---
 
 # 이메일 한 통에 5개국 전투기가 떴다…유럽 하늘을 흔든 허위 폭탄 위협의 진짜 표적은 비행기가 아니라 대응 체계다
@@ -74,6 +74,16 @@ tracking:
 
 이 일주일은 두 가지를 보여 준다. 첫째, 서명이 계속 바뀐다. 항공편 메일은 '남성 국가', 방송사와 학교 메일은 '미하일 안드로포프'였다. 한 집단이 가면을 바꿔 쓰는 것이든 모방범이 붙은 것이든, 서명으로 범인을 찾는 길은 사실상 막혔다. 둘째, EU가 새 대책을 내놓지 않은 것은 이 글이 던진 질문 "다음에도 똑같이 반응할 것이냐"에 대한 첫 답이다. 기존 절차를 그대로 돌리겠다는 것은 대응을 줄이지 않겠다는 뜻이고, 공격자 입장에서는 비용 구조가 그대로 남는다. 항공에서 학교로 표적이 넓어지면서 위협을 받는 쪽은 더 작고 대응 역량이 약한 조직이 됐고, 같은 메일 한 통이 사는 대응의 총량은 오히려 늘었다. 이는 해석이다.
 
+## 11월 12~23일: 이탈리아·독일·덴마크로 번진 학교 위협, 당국은 '자동 대피 중단'으로 맞섰다
+
+위협은 멈추지 않았지만, 각국 당국의 대응 방식은 달라졌다. 11월 12일 이탈리아 학교들에 두 번째 대량 위협 메일이 쏟아지자 마테오 피안테도시 내무장관은 총리실·교육부와 협의해 새 지침을 내렸다. 동일한 출처에서 다수 수신자에게 무차별 발송된 유사 메일은 신빙성이 낮은 것으로 보고 자동 대피를 중단하며, 수상한 물체나 구체적 위험 징후가 확인될 때만 경찰과 지방 지사(prefect) 판단으로 대피하도록 기준을 바꾼 것이다([Türkiye Today](https://www.turkiyetoday.com/region/hundreds-of-italian-schools-hit-by-new-wave-of-bomb-threats-3232558)).
+
+이 지침은 나흘 뒤 곧바로 시험대에 올랐다. 11월 16일 오전 10시 50분께 로마·밀라노 등 이탈리아 학교 최소 100곳(일부 보도는 수백 곳)에 세 번째 위협 메일이 도착했다. 발신자는 기존과 같은 미하일 안드로포프의 약칭 'M.A.'로 서명했고, 40분 내 폭발 예고에 더해 급식실 식재료에 아지드화나트륨과 청산칼륨을 섞었다는 독극물 위협까지 얹었다. 메일 발신 주소는 베트남 다낭대학교 산하 연구센터의 침해된 도메인으로 추적됐다. 그러나 새 대응 지침에 따라 실제 대피한 학교는 극소수에 그쳤고 대다수는 정상 수업을 이어갔으며, 급식 점검에서도 이상은 발견되지 않았다([Türkiye Today](https://www.turkiyetoday.com/region/hundreds-of-italian-schools-hit-by-new-wave-of-bomb-threats-3232558), [Saudi Gazette](https://saudigazette.com.sa/article/666306/world/italian-schools-hit-by-new-wave-of-bomb-and-poison-threats)).
+
+일주일 뒤인 11월 23일에는 독일과 덴마크 학교들이 동시에 표적이 됐다. 독일 프라이부르크·함부르크·튀링겐 등 여러 주의 학교 수백 곳과 덴마크 보른홀름·퓐·유틀란트·헤르닝 일대 다수 학교에 폭탄 위협 메일이 일제히 발송됐다. 독일 튀링겐 경찰은 신빙성이 없다며 대피하지 말고 정상 수업을 유지할 것을 권고했고, 덴마크 코펜하겐 경찰도 근거 없는 위협이라며 침착한 대응을 당부했다. 일부 학교만 예방적으로 대피했고 폭발물은 나오지 않았다([Xinhua](https://english.news.cn/europe/20261123/e1f42760685b464ba64bb0c5395ac03f/c.html), [Anadolu Agency](https://www.aa.com.tr/en/europe/bomb-threats-reported-at-several-schools-across-denmark-police/4134316)).
+
+이 열흘간의 흐름은 이 글이 던진 질문 "다음에도 똑같이 반응할 것이냐"에 대한 두 번째 답이다. EU 항공보안 회의는 기존 절차를 그대로 두었지만, 지상에서 연쇄 위협을 맞은 이탈리아·독일·덴마크 경찰은 '대량 무차별 메일에 자동 대피하지 않는다'는 선별 대응으로 선회했다. 그러자 16일 메일에 독극물 혼입 주장이 새로 붙은 것처럼, 공격자는 비용을 다시 끌어올릴 자극을 더하는 쪽으로 움직였다. 한편 11월 30일 현재까지 항공·방송·학교 연쇄 위협의 공식 귀속이나 치치코스타스 집행위원이 언급한 두 나라 체포의 신원·관련성은 여전히 공개되지 않았다. 이는 해석이다.
+
 ## 인도의 2024년이 보여 준 것
 
 이런 물결은 처음이 아니다. 인도는 허위 폭탄 위협이 2023년 71건에서 2024년 728건으로 늘었고, 그해 13명을 체포했다([트리뷴](https://www.tribuneindia.com/news/india/hoax-bomb-threats-to-airlines-see-massive-increase-from-71-in-2023-to-728-in-2024-parliament-told)). 건당 비용은 6만 달러 이상으로 추정됐다. 인도의 교훈은 체포가 늦을수록 모방이 는다는 것이다. 유럽은 6일 아침 기준 체포 0명, 공식 귀속 0건이었고, 13일 현재도 신원이 공개된 피의자와 공식 귀속은 없다.
@@ -91,13 +101,20 @@ tracking:
 - 치치코스타스의 '두 나라 체포' 발언은 그리스 매체(emakedonia, Greek City Times) 보도로만 확인했고, 나라와 인원, 이번 위협과의 관련성은 공개되지 않았다. 스히폴 체포와 같은 사건인지도 알 수 없다.
 - 학교 위협 메일의 서명과 방송사 위협이 같은 발신자 명의라는 내용은 알자지라가 전한 로이터 보도에 기댔다.
 - 한국 항공사의 유럽 노선 수는 위키백과와 스케줄 사이트로 확인했고 회사 공식 자료는 보지 못했다. '표적은 대응 체계'라는 판단과 한국 제안은 이 글의 해석이다.
+- (갱신) 11월 30일 현재까지 이탈리아·프랑스 검찰과 유로폴 공조 수사의 공식 귀속 결과나 치치코스타스 집행위원이 언급한 '두 나라 체포'의 신원·관련성은 확인되지 않았다.
 
 ## 갱신 기록
 
 - 2026-11-08: 6일 방송사 위협 확산과 각국 귀속 발언, 기장 수사 경과 반영
 - 2026-11-14: 11일 이탈리아 학교 위협 확산, EU 전문가 회의 결과(출처 결론·추가 대책 없음), 이탈리아·프랑스 수사 현황과 스히폴 체포·석방 반영. 11월 13일 확인 일정 삭제
+- 2026-11-30: 11월 12·16일 이탈리아 2·3차 학교 위협(베트남 다낭대 해킹 계정·독극물 위협 추가)과 내무부의 자동 대피 중단 지침 전환, 23일 독일·덴마크 학교 동시 위협과 비대피 권고 반영. 공식 귀속 미확인 유지 및 확인 일정을 12월 31일로 변경
 
 ## 출처
+
+- [Hundreds of Italian schools hit by new wave of bomb threats — Türkiye Today (2026-11-16)](https://www.turkiyetoday.com/region/hundreds-of-italian-schools-hit-by-new-wave-of-bomb-threats-3232558)
+- [Italian schools hit by new wave of bomb and poison threats — Saudi Gazette (2026-11-17)](https://saudigazette.com.sa/article/666306/world/italian-schools-hit-by-new-wave-of-bomb-and-poison-threats)
+- [Hundreds of schools across Germany receive bomb threats — Xinhua (2026-11-23)](https://english.news.cn/europe/20261123/e1f42760685b464ba64bb0c5395ac03f/c.html)
+- [Bomb threats reported at several schools across Denmark: Police — Anadolu Agency (2026-11-23)](https://www.aa.com.tr/en/europe/bomb-threats-reported-at-several-schools-across-denmark-police/4134316)
 
 - [At least 300 Italian schools evacuated after email bomb alerts — Al Jazeera (2026-11-11)](https://aljazeera.com/news/2026/11/11/at-least-300-italian-schools-evacuated-after-email-bomb-alerts)
 - [Απειλές για βόμβες σε πτήσεις: Τι λέει ο Τζιτζικώστας — emakedonia (2026-11-11)](https://emakedonia.gr/apeiles-gia-vomves-se-ptiseis-ti-leei-o-eyropaios-epitropos-ap-tzitzikostas-syllipseis-se-dyo-chores-833279)
