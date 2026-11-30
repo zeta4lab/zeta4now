@@ -14,15 +14,12 @@ tags:
 summary: 개인이 책상 위에서 AI 모델을 돌리고 미세조정하는 기기는 2026년 10월 기준 네 갈래다. NVIDIA DGX Spark 128GB는 출시가 3,999달러에서 6,950달러로 올랐고 10월 23일 파트너 판매를 시작한 64GB 모델은 4,999달러부터다. AMD Ryzen AI Halo는 3,999달러, 애플 M5 울트라 맥 스튜디오는 949만 원부터이며 512GB 구성은 10월 28일 미국에서 2만 2,299달러로 주문을 받기 시작했다. RTX PRO 6000은 1만 6,000달러까지 올랐다. 메모리 부족이 2028년까지 간다는 마이크론 전망이 가격을 좌우한다.
 generated_by: claude
 model: claude-fable-5-1
-updated_at: 2026-10-31T12:43:00+09:00
+updated_at: 2026-11-30T09:10:00+09:00
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-10-31T12:43:00+09:00
-    note: 맥 스튜디오 512GB 미국 가격(2만 2,299달러)과 배송 일정, NVIDIA Sync Model Launcher 베타 공개, DGX Spark 64GB 판매 일정 반영
-  checkpoints:
-    - date: 2026-11-30
-      note: DGX Spark 64GB 국내 유통가, 맥 스튜디오 512GB 원화 가격과 배송, NVIDIA Sync 8대 클러스터 지원 공개 여부
+    at: 2026-11-30T09:10:00+09:00
+    note: 맥 스튜디오 512GB 한국가(3,805만 원~), DGX Spark 128GB 국내가(950만~1,199만 원·64GB 미등록), Sync 8대 미출시 확인 후 추적 종료
 ---
 
 # 집에서 AI 모델 돌리고 다듬는 기기, 2026년 10월의 선택지…메모리 부족에 DGX Spark는 64GB로, 맥 스튜디오는 512GB로
@@ -47,12 +44,12 @@ tracking:
 
 | 기기 | 메모리 | 대역폭 | 미국 가격 | 국내 가격 | 비고 |
 |---|---|---|---|---|---|
-| NVIDIA DGX Spark 128GB | 128GB 통합 | 273GB/s | 6,950달러(직판, 품절) | 정식 유통가 미확인 | 출시가 3,999달러, 2월 4,699달러 |
-| NVIDIA DGX Spark 64GB | 64GB 통합 | 273GB/s | 4,999달러부터 | 미정 | 10월 23일부터 파트너 6사 판매, 제품별 판매가 미확인 |
+| NVIDIA DGX Spark 128GB | 128GB 통합 | 273GB/s | 6,950달러(직판, 품절) | 파트너 제품 950만~1,199만 원(11월 말 컴퓨존) | 출시가 3,999달러, 2월 4,699달러 |
+| NVIDIA DGX Spark 64GB | 64GB 통합 | 273GB/s | 4,999달러부터 | 미확인(11월 말 주요 유통 미등록) | 10월 23일부터 파트너 6사 판매, 국내 정식 등록 미확인 |
 | AMD Ryzen AI Halo | 128GB 통합 | 256GB/s | 3,999달러 | 미출시 | 7월 미국 마이크로센터 판매 |
 | Framework Desktop 128GB | 128GB 통합 | 256GB/s | 3,449달러(품절) | 직구만 가능 | 1월 1,999달러→2,459달러 인상 |
 | Mac Studio M5 Max | 최대 128GB 통합 | 614GB/s | 2,499달러부터 | 429만 원부터 | 9월 22일 출시 |
-| Mac Studio M5 Ultra | 최대 512GB 통합 | 1.2TB/s | 5,499달러부터 | 949만 원부터 | 512GB는 2만 2,299달러부터(10월 28일 주문 시작), 원화 가격 미확인 |
+| Mac Studio M5 Ultra | 최대 512GB 통합 | 1.2TB/s | 5,499달러부터 | 949만 원부터(512GB는 3,805만 원부터) | 512GB는 36코어·80코어·1TB 기준 2만 2,299달러 / 3,805만 원 |
 | GeForce RTX 5090 | 32GB GDDR7 | 1,792GB/s | 정가 1,999달러, 신품 최저 약 5,000달러 | 시세 변동 | 카드 1장 기준 |
 | RTX PRO 6000 Blackwell | 96GB GDDR7 ECC | 약 1.8TB/s | 1만 6,000달러(품절) | 시세 변동 | 2025년 3월 출시가 약 8,565달러 |
 
@@ -110,8 +107,9 @@ AMD는 1월 CES에서 자사 이름을 단 첫 개발자용 미니 PC Ryzen AI H
 
 ## 국내에서 살 때 확인할 점
 
-- 애플만 공식 원화 가격이 있다. M5 맥스 맥 스튜디오 429만 원, M5 울트라 949만 원부터이며 교육 할인은 각각 394만 9,000원, 879만 9,000원부터다. 512GB 구성은 미국에서 2만 2,299달러부터이며, 원화 가격은 31일 현재 확인하지 못했다.
-- DGX Spark와 GB10 파트너 제품은 국내 정식 유통가를 확인하지 못했다. 미국 직판가 6,950달러를 환율과 부가세로 환산하면 1,000만 원을 넘기므로, 국내 총판이나 공식 판매처 견적을 받아야 한다.
+- 애플만 공식 원화 가격이 있다. M5 맥스 맥 스튜디오 429만 원, M5 울트라 949만 원부터이며 교육 할인은 각각 394만 9,000원, 879만 9,000원부터다. 512GB 구성(36코어 CPU·80코어 GPU)은 11월 말 기준 한국 애플 스토어 가격이 1TB 저장장치 3,805만 원, 2TB 3,890만 원, 4TB 4,060만 원, 8TB 4,400만 원, 16TB 5,080만 원으로 확인됐다([맥스플렉스](https://macsplex.com/news/6577060), [LocalAI](https://localai.co.kr/en/hardware/mac-studio-m5-ultra-512gb)). 같은 칩의 256GB·1TB 구성(1,850만 원)보다 1,955만 원 비싸다.
+- DGX Spark 파트너 제품은 11월 30일 기준 국내 주요 유통 채널(컴퓨존)에 128GB 모델만 등록돼 있다. 에이수스 Ascent GX10(128GB·1TB) 950만 원~, MSI EdgeXpert(128GB·4TB) 1,155만 원~, HP ZGX Nano G1N(128GB·4TB) 1,199만 원이다. 반면 64GB 모델은 컴퓨존 DGX Spark 목록에 올라오지 않아 국내 정식 판매가는 11월 말 현재 확인되지 않는다([컴퓨존](https://www.compuzone.co.kr/product/product_list.htm?BigDivNo=111&MediumDivNo=1514&DivNo=5016)).
+- NVIDIA Sync의 DGX Spark 8대 클러스터 자동 구성도 11월 30일 현재 공개되지 않았다. 공식 릴리스 노트의 최신 버전은 10월 말과 같은 `0.148.0-153`이며, Cluster Assistant 공식 문서도 2~4대 지원에 머물고 8대 지원은 여전히 "다음 릴리스(upcoming release)"로 적혀 있다([NVIDIA Sync 릴리스 노트](https://docs.nvidia.com/sync/latest/release-notes.html), [NVIDIA Sync 문서 - Cluster Assistant](https://docs.nvidia.com/sync/latest/cluster-assistant.html)).
 - AMD Ryzen AI Halo는 미국 마이크로센터에서만 팔리고 국내 출시 계획은 없다. 같은 칩을 쓴 Framework Desktop, GMKtec, Beelink 미니 PC는 직구가 가능하지만 품절과 재입고가 반복된다.
 - RTX 5090과 RTX PRO 6000은 국내 시세가 미국보다 높을 수 있고 주 단위로 바뀐다. 구매 직전 가격 비교 사이트를 확인하는 편이 낫다.
 - 통합 메모리 기기는 용량 전체를 GPU가 쓰지 못한다. 스트릭스 헤일로 128GB는 96~100GB, 맥은 운영체제가 쓰는 몫을 뺀 나머지를 모델에 배정한다.
@@ -121,14 +119,19 @@ AMD는 1월 CES에서 자사 이름을 단 첫 개발자용 미니 PC Ryzen AI H
 - 토큰 생성 속도는 모델, 양자화, 추론 엔진, 문맥 길이에 따라 두 배 이상 달라진다. 이 글의 수치는 각 출처의 조건에서 나온 것이며 같은 조건의 통합 비교는 없다.
 - DGX Spark 128GB의 6,950달러는 10월 초 NVIDIA 미국 직판 페이지 기준이며, 파운더스 에디션 품절 상태에서 파트너 제품 가격은 5,400~8,200달러로 유통사마다 다르다.
 - AMD의 Ryzen AI Halo 성능 비교(4~14% 우위)는 AMD 자체 측정이고, M5 울트라의 4.3배 역시 애플 자체 측정이다.
-- Ryzen AI Halo 192GB 모델의 가격은 공개되지 않았다. M5 울트라 512GB 구성의 원화 가격과 DGX Spark 64GB의 파트너사별 실제 판매가도 확인하지 못했다.
-- 국내 가격 가운데 애플 이외 제품은 정식 유통가를 확인하지 못했다.
+- Ryzen AI Halo 192GB 모델의 가격은 공개되지 않았다. DGX Spark 64GB의 국내 정식 유통가와 맥 스튜디오 512GB의 국내 실배송 완료 사례도 11월 30일 현재 확인하지 못했다.
+- 맥 스튜디오 512GB 원화 가격(3,805만~5,080만 원)은 한국 애플 스토어 기준을 정리한 2차 자료(맥스플렉스, LocalAI)로 교차 확인했다.
 
 ## 갱신 기록
 
 - 2026-10-31: 맥 스튜디오 M5 울트라 512GB 구성의 미국 가격(2만 2,299달러)과 배송 일정, NVIDIA Sync Model Launcher 베타 공개와 8대 클러스터 지원 지연, DGX Spark 64GB 파트너 판매 시작 반영
+- 2026-11-30: 맥 스튜디오 M5 울트라 512GB 원화 가격(3,805만 원~), DGX Spark 128GB 파트너 국내 유통가(컴퓨존 950만~1,199만 원)와 64GB 미등록, NVIDIA Sync 8대 클러스터 미출시(`0.148.0-153` 유지) 확인 후 추적 종료
 
 ## 출처
+
+- [512GB RAM 탑재 애플 맥 스튜디오 한국 가격 정리 — 맥스플렉스](https://macsplex.com/news/6577060)
+- [Mac Studio M5 Ultra 512GB: Price, Release and Local LLM Speed — LocalAI](https://localai.co.kr/en/hardware/mac-studio-m5-ultra-512gb)
+- [DGX SPARK 상품 목록 — 컴퓨존 (2026-11-30 확인)](https://www.compuzone.co.kr/product/product_list.htm?BigDivNo=111&MediumDivNo=1514&DivNo=5016)
 
 - [NVIDIA DGX Spark 64GB Gives Developers More Ways to Build and Scale Local AI — NVIDIA](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/)
 - [Bringing the Spark to Europe: Local Intelligence Powers Next Wave of Agents — NVIDIA](https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/)
