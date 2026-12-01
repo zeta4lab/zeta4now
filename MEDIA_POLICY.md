@@ -12,6 +12,10 @@
 ```text
 news/<topic>/<YYYY>/<MM>/<slug>.md
 news/<topic>/<YYYY>/<MM>/<slug>/<file>.webp
+
+# 영어 기사
+news/en/<topic>/<YYYY>/<MM>/<slug>.md
+news/en/<topic>/<YYYY>/<MM>/<slug>/<file>.webp
 ```
 
 본문에서는 저장소 상대경로를 한 줄 inline Markdown 문법으로 사용한다. 참조형 또는 여러 줄 이미지
@@ -21,6 +25,14 @@ news/<topic>/<YYYY>/<MM>/<slug>/<file>.webp
 ![사진이 전달하는 내용을 설명하는 대체 텍스트](./<slug>/<file>.webp)
 
 *사진: 제작자 또는 제공자 · 출처: 원문 URL · 라이선스: 사용 조건*
+```
+
+영어 기사(`news/en/...`)는 다음 영문 출처 표시 형식을 사용한다.
+
+```markdown
+![Descriptive alt text](./<slug>/<file>.webp)
+
+*Photo: Creator or provider · Source: https://example.com/original-image · License: License terms*
 ```
 
 다음 조건을 모두 지켜야 한다.
