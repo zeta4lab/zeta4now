@@ -17,12 +17,16 @@ from markdown_it.token import Token
 from PIL import Image, UnidentifiedImageError
 
 ARTICLE_PATH_RE = re.compile(
-    r"^news/(?P<topic>[^/]+)/(?P<year>[1-9]\d{3})/"
+    r"^news/(?:(?P<lang>en)/)?(?P<topic>(?!en/)[^/]+)/(?P<year>[1-9]\d{3})/"
     r"(?P<month>0[1-9]|1[0-2])/(?P<slug>[^/]+)\.md$"
 )
 FRONTMATTER_RE = re.compile(r"\A---\r?\n([\s\S]*?)\r?\n---\r?\n")
 ATTRIBUTION_TEXT_RE = re.compile(
     r"^사진:\s*(.*?)\s*·\s*출처:\s*(https://\S+)\s*·\s*라이선스:\s*(.*?)$",
+    re.IGNORECASE,
+)
+ATTRIBUTION_TEXT_RE_EN = re.compile(
+    r"^Photo:\s*(.*?)\s*·\s*Source:\s*(https://\S+)\s*·\s*License:\s*(.*?)$",
     re.IGNORECASE,
 )
 BARE_EXTERNAL_URL_RE = re.compile(
@@ -80,7 +84,23 @@ REVIEWED_DISCLOSURE = (
     "이 글은 공개 출처를 바탕으로 AI가 자동 생성한 초안을 검토해 발행했으며, "
     "중요한 판단 전에는 연결된 원문을 확인해야 합니다."
 )
+REVIEWED_DISCLOSURE_EN = (
+    "This article was drafted with AI from public sources and reviewed by the editor "
+    "before publication. Please verify the linked primary sources before making important decisions."
+)
 AI_DISCLOSURES = {AUTO_DISCLOSURE, REVIEWED_DISCLOSURE}
+AI_DISCLOSURES_BY_LANG = {
+    "ko": AI_DISCLOSURES,
+    "en": {REVIEWED_DISCLOSURE_EN},
+}
+REVIEWED_DISCLOSURE_BY_LANG = {
+    "ko": REVIEWED_DISCLOSURE,
+    "en": REVIEWED_DISCLOSURE_EN,
+}
+SOURCE_HEADING_BY_LANG = {
+    "ko": "출처",
+    "en": "Sources",
+}
 # 사람의 검토 없이 발행할 수 있는 자동 생성기. 그 밖의 AI 작성 문서는 데스크 검토 고지를 사용한다.
 AUTO_GENERATORS = {"zeta4s", "zeta4now-mcp"}
 
@@ -208,7 +228,9 @@ def has_invalid_bare_link(tokens: list[Token]) -> bool:
     return False
 
 
-def attribution_after(tokens: list[Token], inline_index: int) -> re.Match[str] | None:
+def attribution_after(
+    tokens: list[Token], inline_index: int, lang: str = "ko"
+) -> re.Match[str] | None:
     expected = ("paragraph_close", "paragraph_open", "inline", "paragraph_close")
     following = tokens[inline_index + 1 : inline_index + 5]
     if (
@@ -223,10 +245,11 @@ def attribution_after(tokens: list[Token], inline_index: int) -> re.Match[str] |
     children = attribution.children or []
     if [child.type for child in children] != ["em_open", "text", "em_close"]:
         return None
-    return ATTRIBUTION_TEXT_RE.fullmatch(children[1].content)
+    pattern = ATTRIBUTION_TEXT_RE_EN if lang == "en" else ATTRIBUTION_TEXT_RE
+    return pattern.fullmatch(children[1].content)
 
 
-def article_images(markdown: str) -> list[tuple[str, str, str, bool]]:
+def article_images(markdown: str, lang: str = "ko") -> list[tuple[str, str, str, bool]]:
     tokens = COMMONMARK.parse(markdown)
     if contains_html(tokens):
         raise ValueError("원시 HTML은 허용하지 않습니다")
@@ -261,7 +284,7 @@ def article_images(markdown: str) -> list[tuple[str, str, str, bool]]:
         alt = plain_alt(image_tokens[0]).strip()
         if not alt:
             raise ValueError("사진 대체 텍스트가 비어 있습니다")
-        attribution = attribution_after(tokens, index)
+        attribution = attribution_after(tokens, index, lang)
         attribution_valid = bool(
             attribution
             and attribution.group(1).strip()
@@ -279,7 +302,10 @@ def article_images(markdown: str) -> list[tuple[str, str, str, bool]]:
     return images
 
 
-def has_source_footer(markdown: str, require_disclosure: bool) -> bool:
+def has_source_footer(
+    markdown: str, require_disclosure: bool, lang: str = "ko"
+) -> bool:
+    expected_heading = SOURCE_HEADING_BY_LANG.get(lang, "출처")
     tokens = COMMONMARK.parse(markdown)
     source_headings = [
         token
@@ -290,7 +316,7 @@ def has_source_footer(markdown: str, require_disclosure: bool) -> bool:
         and token.level == 0
         and index + 1 < len(tokens)
         and tokens[index + 1].type == "inline"
-        and tokens[index + 1].content.strip() == "출처"
+        and tokens[index + 1].content.strip() == expected_heading
     ]
     if len(source_headings) != 1 or not source_headings[0].map:
         return False
@@ -338,7 +364,7 @@ def has_source_footer(markdown: str, require_disclosure: bool) -> bool:
         return False
     if not separator:
         return not require_disclosure
-    return disclosure.strip() in AI_DISCLOSURES
+    return disclosure.strip() in AI_DISCLOSURES_BY_LANG.get(lang, AI_DISCLOSURES)
 
 
 def relative_name(root: Path, candidate: Path) -> str:
@@ -1060,6 +1086,7 @@ def validate_article(
     path_match = ARTICLE_PATH_RE.fullmatch(name)
     if not path_match:
         return [f"{name}: 기사 경로 계약을 따르지 않습니다"]
+    path_lang = path_match.group("lang") or "ko"
     if article.is_symlink():
         return [f"{name}: 기사 심볼릭 링크는 허용하지 않습니다"]
     if article.stat().st_size > MAX_MARKDOWN_BYTES:
@@ -1084,6 +1111,15 @@ def validate_article(
     if not isinstance(metadata, dict):
         errors.append(f"{name}: front matter는 mapping이어야 합니다")
     else:
+        if path_lang == "en":
+            if metadata.get("lang") != "en":
+                errors.append(
+                    f"{name}: 영어 기사(news/en/...)는 front matter lang: en이 필요합니다"
+                )
+        elif "lang" in metadata and metadata.get("lang") != "ko":
+            errors.append(
+                f"{name}: 한국어 기사의 front matter lang은 생략하거나 ko여야 합니다"
+            )
         for field in required_strings:
             if not isinstance(metadata.get(field), str) or not metadata[field].strip():
                 errors.append(f"{name}: front matter {field} 값이 필요합니다")
@@ -1140,23 +1176,28 @@ def validate_article(
     if slug != path_match.group("slug"):
         errors.append(f"{name}: front matter slug와 파일명이 일치하지 않습니다")
     elif seen_slugs is not None:
-        previous = seen_slugs.setdefault(slug, name)
+        slug_key = f"{path_lang}:{slug}"
+        previous = seen_slugs.setdefault(slug_key, name)
         if previous != name:
             errors.append(f"{name}: slug가 {previous} 문서와 중복됩니다: {slug}")
     try:
         body = markdown[frontmatter_match.end() :] if frontmatter_match else markdown
-        images = article_images(body)
+        images = article_images(body, path_lang)
     except ValueError as error:
         return [*errors, f"{name}: {error}"]
     require_disclosure = (
         isinstance(metadata, dict) and metadata.get("generated_by") != "manual"
     )
-    if not has_source_footer(body, require_disclosure):
-        errors.append(f"{name}: ## 출처 섹션에 최소 1개의 HTTPS 원문 링크가 필요합니다")
+    expected_heading = SOURCE_HEADING_BY_LANG[path_lang]
+    expected_reviewed = REVIEWED_DISCLOSURE_BY_LANG[path_lang]
+    if not has_source_footer(body, require_disclosure, path_lang):
+        errors.append(
+            f"{name}: ## {expected_heading} 섹션에 최소 1개의 HTTPS 원문 링크가 필요합니다"
+        )
     elif (
         require_disclosure
         and metadata.get("generated_by") not in AUTO_GENERATORS
-        and REVIEWED_DISCLOSURE not in body.replace("\r\n", "\n").replace("\r", "\n")
+        and expected_reviewed not in body.replace("\r\n", "\n").replace("\r", "\n")
     ):
         errors.append(
             f"{name}: 데스크 발행 문서(generated_by: {metadata.get('generated_by')})는 "
@@ -1294,7 +1335,15 @@ def validate_repository(root: Path, base: Path | None = None) -> list[str]:
             continue
         elif suffix in ALLOWED_IMAGE_EXTENSIONS:
             media_parts = candidate.relative_to(news).parts
-            if len(media_parts) != 5:
+            valid_media_depth = (
+                (len(media_parts) == 5 and media_parts[0] != "en")
+                or (
+                    len(media_parts) == 6
+                    and media_parts[0] == "en"
+                    and media_parts[1] != "en"
+                )
+            )
+            if not valid_media_depth:
                 errors.append(
                     f"{relative_name(root, candidate)}: 사진은 기사 slug와 같은 이름의 디렉터리 바로 아래에 저장해야 합니다"
                 )

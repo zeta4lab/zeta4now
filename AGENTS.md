@@ -2,7 +2,7 @@
 
 이 저장소는 [Zeta4 Now](https://now.zeta4.net)에 공개되는 기사 Markdown의 원본이다. 원본은 공개 GitHub 저장소
 `zeta4lab/zeta4now`다.
-Claude, Codex, Gemini 등 대화형 에이전트는 이 지침을 따른다. 설명과 기사는 한국어로 쓰고, 코드 식별자와 front matter 키는 원문을 유지한다.
+Claude, Codex, Gemini 등 대화형 에이전트는 이 지침을 따른다. 운영 설명은 한국어로 쓰고, 한국어 기사는 한국어로, 영어 기사(`news/en/...`)는 영어로 쓴다. 코드 식별자와 front matter 키는 원문을 유지한다.
 
 ## 기본 발행 방식: 데스크 발행
 
@@ -20,8 +20,8 @@ Claude, Codex, Gemini 등 대화형 에이전트는 이 지침을 따른다. 설
 6. **PR** — `desk/<slug>` 브랜치에 `content: <제목>` 메시지로 커밋하고 `origin`(GitHub)에 push한 뒤 `main` 대상
    PR을 연다([PR 열기](#pr-열기)). PR 링크를 사용자에게 알린다. 사용자는 휴대폰에서 PR을 보고 직접 고칠 수도 있다.
 7. **머지** — 사용자가 머지를 명시적으로 승인하고 머지 직전 [로컬 검증](#검증)을 통과한 경우에만 squash merge한다.
-   머지 후 1~2분 안에 `https://now.zeta4.net/a/<slug>`에 반영되는지 확인한다.
-   처음 발행되는 기사는 머지 즉시 Bluesky에 자동 게시되므로, 여러 건을 낼 때는 간격을 둔다.
+   머지 후 1~2분 안에 한국어 기사는 `https://now.zeta4.net/a/<slug>`, 영어 기사는 `https://now.zeta4.net/en/a/<slug>`에 반영되는지 확인한다.
+   처음 발행되는 한국어 기사는 머지 즉시 Bluesky에 자동 게시되므로, 여러 건을 낼 때는 간격을 둔다. 영어 기사는 자동 게시되지 않으며 필요 시 관리 화면에서 수동으로 올린다.
 
 ## 기사의 관점: 요약보다 통찰
 
@@ -34,11 +34,12 @@ Claude, Codex, Gemini 등 대화형 에이전트는 이 지침을 따른다. 설
 
 ## 기사 형식
 
-경로는 `news/<topic>/<YYYY>/<MM>/<slug>.md`이며 [`templates/article.md`](templates/article.md)를 따른다.
+한국어 기사 경로는 `news/<topic>/<YYYY>/<MM>/<slug>.md`([`templates/article.md`](templates/article.md)), 영어 기사 경로는 `news/en/<topic>/<YYYY>/<MM>/<slug>.md`([`templates/article-en.md`](templates/article-en.md))다.
 
 - `title`: 그날 가장 중요한 변화를 구체적으로 담은 한 줄. 날짜나 "새뜸" 같은 반복 문구를 앞에 붙이지 않는다.
-- `slug`: `YYYY-MM-DD-<영문 소문자-하이픈 요약>`. 저장소 전체에서 고유해야 하며 파일명과 같다.
-- `topic`: 영문 소문자·숫자·하이픈 식별자. 가능하면 기존 주제(`ai`, `ai-data-engineering`, `zeta4`)를 재사용한다.
+- `slug`: `YYYY-MM-DD-<영문 소문자-하이픈 요약>`. 같은 언어 안에서 고유해야 하며 파일명과 같다. 한국어 기사의 영어 번역본이면 같은 `slug`를 써서 사이트에서 한↔영 전환 링크와 `hreflang`이 자동으로 연결되게 한다. 영어 단독 기사는 독립 `slug`를 쓴다.
+- `topic`: 영문 소문자·숫자·하이픈 식별자(`en`은 예약어라 주제로 쓸 수 없다). 가능하면 기존 주제(`ai`, `ai-data-engineering`, `politics`, `world`, `economy`, `culture`, `zeta4`)를 재사용한다.
+- `lang`: 영어 기사(`news/en/...`)는 `lang: en`이 필수다. 한국어 기사는 생략하거나 `lang: ko`를 쓴다.
 - `published_at`: 시간대가 있는 ISO 8601 시각(기본 KST `+09:00`). 연·월이 경로와 같아야 한다.
 - `summary`: 목록에 표시되는 1~2문장 요약. 고정 문구를 쓰지 않는다.
 - `tags`: 선택 문자열 목록.
@@ -60,14 +61,20 @@ tracking:
 
 `ongoing`이면 확인 일정이 하나 이상 있어야 한다. 더 확인할 일정이 없으면 `status: closed`로 바꾼다.
 
-본문은 `# 제목`으로 시작하고 `## 출처`에 HTTPS 원문 링크를 하나 이상 둔다. 에이전트가 작성한 기사는 마지막에
-아래의 검토 발행 고지를 그대로 둔다. 검증기는 자동 생성기(`zeta4s`, `zeta4now-mcp`)가 아닌 AI 작성 문서에
-이 고지를 요구한다.
+본문은 `# 제목`으로 시작하고 한국어 기사는 `## 출처`, 영어 기사는 `## Sources`에 HTTPS 원문 링크를 하나 이상 둔다. 에이전트가 작성한 기사는 마지막에 아래의 검토 발행 고지를 그대로 둔다. 검증기는 자동 생성기(`zeta4s`, `zeta4now-mcp`)가 아닌 AI 작성 문서에 이 고지를 요구한다.
 
 ```markdown
 ---
 
 이 글은 공개 출처를 바탕으로 AI가 자동 생성한 초안을 검토해 발행했으며, 중요한 판단 전에는 연결된 원문을 확인해야 합니다.
+```
+
+영어 기사(`lang: en`)는 다음 영문 고지를 사용한다.
+
+```markdown
+---
+
+This article was drafted with AI from public sources and reviewed by the editor before publication. Please verify the linked primary sources before making important decisions.
 ```
 
 문단과 목록 항목 안에서는 줄을 바꾸지 않고 한 줄로 쓴다. now.zeta4.net은 Markdown의 줄바꿈을 화면에서도 줄바꿈으로
