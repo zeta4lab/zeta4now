@@ -13,15 +13,12 @@ tags:
 summary: 구글이 Argon 전면 공개 2주 만에 후속 플래그십 Gemini 4 Carbon을 발표했다. Artificial Analysis 지수 v5.0의 59점 1위는 독립 평가로 확인되지만, 보안·안전성 수치는 구글 자체 발표다. 당분간은 Fairwind 보안 방어자만 쓸 수 있다.
 generated_by: claude
 model: claude-opus-5-5
-updated_at: 2026-11-14T14:26:00+09:00
+updated_at: 2026-12-01T09:10:00+09:00
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-11-14T14:26:00+09:00
-    note: 11월 10일 Carbon 일반 공개와 Artificial Analysis v5.0.1 재평가 결과(Carbon 60점 4위) 반영
-  checkpoints:
-    - date: 2026-12-01
-      note: 11월 30일 도입 가격 종료 뒤 실제 가격(입력 4달러·출력 20달러) 적용 여부와 Vertex AI·무료 등급 제공 여부 확인
+    at: 2026-12-01T09:10:00+09:00
+    note: 12월 1일 도입 가격 종료 뒤 입력 4달러·출력 20달러 인상 적용, Vertex AI 제공 확인 및 무료 등급 미제공 반영
 ---
 
 # 구글 Gemini 4 Carbon 공개…독립 지수 1위는 확인됐지만 나머지는 구글 발표뿐
@@ -82,12 +79,18 @@ API 도입 가격은 Argon과 같다. 100만 토큰당 입력 2달러, 출력 10
 
 11월 10일 글의 각주에서 구글은 Carbon의 도입 가격도 2026년 11월 30일에 끝나고 그 뒤 입력 4달러, 출력 20달러가 적용된다고 밝혔다. 일반 공개 20일 뒤에 값이 두 배가 된다는 뜻이고, 결국 Argon과 Carbon의 가격표는 상위 모델이 바뀌어도 같은 날 같은 폭으로 움직인다. 모델 등급 사이의 가격 차이가 아니라 출시 시기에 따른 할인이 가격을 정하고 있는 셈이다.
 
+2026년 12월 1일 Google AI Studio와 Google Cloud Model Garden(Vertex AI) 공식 가격표를 확인한 결과, 도입 가격 종료와 함께 예정대로 전 구간 요금이 두 배로 인상됐다. Gemini API(Google AI Studio) Standard 유료 등급은 12월 1일부터 100만 토큰당 입력 4.00달러, 출력(사고 토큰 포함) 20.00달러, 암묵적 컨텍스트 캐싱 0.20달러(명시적 캐싱 미지원)가 적용되며, Batch 유료 등급도 입력 2.00달러·출력 10.00달러·캐싱 0.10달러로 각각 두 배 올랐다([Google AI Studio 가격표](https://aistudio.google.com/docs/pricing)). 무료 등급(Free Tier)은 여전히 제공되지 않으며, 사고 토큰과 그라운딩 시스템 지시·함수 선언까지 모든 토큰이 과금 대상이다. Google Cloud Vertex AI(Model Garden)에서도 `Gemini 4 Carbon` 제공이 확인됐으며, 12월 1일부터 Standard Global 기준 입력 4.00달러·캐시 읽기 0.20달러·출력 20.00달러(Non-global 리전은 입력 4.40달러·캐시 0.22달러·출력 22.00달러)가 적용된다. 도입 할인에서 원래 제외됐던 `Gemini 4 Carbon Cyber Permissive` 변형 역시 동일한 4.00달러·20.00달러(Global) 기준을 따른다([Google Cloud Model Garden 가격표](https://cloud.google.com/model-garden/pricing), [Vertex AI 모델 문서](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-carbon)).
+
 ## 갱신 기록
 
 - 2026-11-14: 11월 10일 Gemini 4 Carbon 일반 공개, Artificial Analysis v5.0.1 재평가 결과(Carbon 60점 4위, Claude Fable 5.2 65점 1위, Argon 50점), 구글이 추가 공개한 안전성·성능 수치, 도입 가격 종료일(11월 30일) 반영
+- 2026-12-01: 12월 1일 도입 가격 종료 뒤 공식 가격표 인상 적용(Standard 입력 4달러·출력 20달러·캐싱 0.20달러, Batch 입력 2달러·출력 10달러), Vertex AI 제공 확인 및 무료 등급 미제공 유지 반영. 추적 종료
 
 ## 출처
 
+- [Gemini API Pricing — Google AI Studio (2026-12-01 확인)](https://aistudio.google.com/docs/pricing)
+- [Model Garden / Vertex AI Pricing — Google Cloud (2026-12-01 확인)](https://cloud.google.com/model-garden/pricing)
+- [Gemini 4 Carbon — Google Cloud Vertex AI 문서 (2026-12-01 확인)](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-carbon)
 - [Gemini 4 Carbon: our next frontier model — Google 공식 블로그(2026-10-28)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/)
 - [Gemini 4 Carbon — Artificial Analysis](https://artificialanalysis.ai/models/gemini-4-carbon)
 - [Gemini 4 Argon — Artificial Analysis](https://artificialanalysis.ai/ko/models/gemini-4-argon)
