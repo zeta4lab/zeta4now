@@ -14,11 +14,12 @@ tags:
 summary: 미국 대법원장은 한 표를 가진 대법관이고, 영국 대법원장은 독립위원회가 고르며, 일본은 유권자가 최고재판소 판사를 심사한다. 프랑스에서는 같은 르펜 사건이 재판장에 따라 대선 출마 여부까지 갈렸다. 네 나라에서 판사 개인과 최고법원 수장의 영향력이 어떻게 행사되고 견제되는지 한국과 비교했다.
 generated_by: claude
 model: claude-opus-5-5
+updated_at: 2026-12-01T09:10:00+09:00
 tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2026-11-30
-      note: 사르코지 전 프랑스 대통령 리비아 자금 사건 항소심 선고 예정
+  status: closed
+  last_update:
+    at: 2026-12-01T09:10:00+09:00
+    note: 사르코지 전 대통령 리비아 자금 사건 11월 30일 항소심 선고(징역 5년 유지·구속영장 미발부·파기원 상고) 반영
 ---
 
 # 로버츠, 브리그스, 이마사키, 그리고 르펜의 두 재판장…해외에서도 판결은 사람을 따라 움직였다
@@ -61,7 +62,7 @@ tracking:
 
 2026년 7월 7일 항소심(재판장 미셸 아지)은 징역 3년(실형 1년)에 피선거권 박탈 45개월 가운데 30개월을 집행유예로 했다. 실제로 피선거권이 박탈되는 15개월이 이미 지난 것으로 계산돼, 르펜은 2027년 대선에 나설 수 있게 됐다([LCP](https://lcp.fr/actualites/marine-le-pen-condamnee-mais-pas-ecartee-de-la-presidentielle-le-recit-depuis-la-cour-d)). 같은 사건에서 두 재판장의 판단 차이가 한 나라의 대선 구도를 바꿨다.
 
-니콜라 사르코지 전 대통령에게 1심에서 징역 5년을 선고한 재판장 나탈리 가바리노도 살해 위협을 받았다([The Local](https://www.thelocal.fr/20250927/france-probes-threats-against-judge-who-sentenced-sarkozy)). 헌법위원회 의장 인선도 사람의 문제였다. 에마뉘엘 마크롱 대통령이 지명한 리샤르 페랑은 2025년 2월 의회 표결에서 거부에 필요한 표에 1표가 모자라 겨우 임명됐다([LCP](https://lcp.fr/actualites/presidence-du-conseil-constitutionnel-richard-ferrand-nomme-a-une-voix-pres-a-l-issue-de)).
+니콜라 사르코지 전 대통령에게 1심에서 징역 5년을 선고한 재판장 나탈리 가바리노도 살해 위협을 받았다([The Local](https://www.thelocal.fr/20250927/france-probes-threats-against-judge-who-sentenced-sarkozy)). 2026년 11월 30일 파리 항소법원(재판장 올리비에 제롱)은 2007년 대선 리비아 자금 사건 항소심에서 1심과 마찬가지로 범죄결사 유죄와 징역 5년, 벌금 10만 유로, 공민권·시민권·가족권 박탈 5년, 피선거권 박탈 5년(즉시 효력)을 유지하고, 클로드 게앙 전 엘리제궁 비서실장·브리스 오르트푀 전 내무장관과 함께 리비아 국가에 500만 유로를 공동 배상하라고 선고했다. 재판부는 리비아 당국과 "부패 협약"이 있었다고 보면서도 대통령 면책특권을 이유로 수동적 부패 혐의는 무죄로 판단했고, 불법 선거자금 조달과 공금 유용 은닉 혐의도 무죄를 선고했다([Le Club des Juristes](https://www.leclubdesjuristes.com/en-bref/proces-en-appel-du-financement-libyen-decision-de-la-cour-dappel-attendue-ce-lundi-30-novembre-18743/), [Anadolu Agency](https://www.aa.com.tr/en/europe/paris-appeals-court-upholds-sarkozy-s-5-year-prison-sentence-in-libyan-financing-case/4143061), [TRT Français](https://www.trtfrancais.com/article/a5248b93b6cb)). 다만 1심이 집행 유예부 구속영장을 발부해 사르코지가 2025년 파리 라상테 교도소에 약 20일간 수감됐던 것과 달리, 항소심은 즉시·지연 구속영장을 발부하지 않았다. 사르코지 측 변호인은 곧바로 파기원(Cour de cassation) 상고를 선언했고, 프랑스 형사소송상 상고는 집행 정지 효력이 있어 파기원 최종 판단(1년 이상 소요 전망) 전까지 수감은 미뤄진다([Public Sénat](https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel)). 르펜 사건이 재판장에 따라 대선 출마 여부를 갈랐다면, 사르코지 사건은 같은 징역 5년 안에서도 재판부의 구속영장 판단에 따라 당장의 수감 여부가 갈린 셈이다. 헌법위원회 의장 인선도 사람의 문제였다. 에마뉘엘 마크롱 대통령이 지명한 리샤르 페랑은 2025년 2월 의회 표결에서 거부에 필요한 표에 1표가 모자라 겨우 임명됐다([LCP](https://lcp.fr/actualites/presidence-du-conseil-constitutionnel-richard-ferrand-nomme-a-une-voix-pres-a-l-issue-de)).
 
 ## 5. 비교: 한국 대법원장 자리의 특징
 
@@ -97,7 +98,7 @@ OECD 신뢰조사에서 법원·사법제도를 신뢰한다는 응답은 다음
 - OECD, 갤럽 등 신뢰도 조사는 질문과 방법이 달라 직접 비교할 수 없다.
 - 일본 최고재판소 장관의 사법행정 권한은 이번 비교에 넣지 않았다.
 - 신주쿠구 파면 비율은 공개된 파면·불파면 표 수로 계산했으며, 전국 파면률은 확인하지 못했다.
-- 사르코지 전 대통령 항소심은 11월 30일 선고 예정으로 보도됐다.
+- 사르코지 전 대통령 항소심은 2026년 11월 30일 징역 5년 유지·구속영장 미발부로 선고됐으며, 사르코지 측 파기원 상고에 따른 최종 판단은 1년 이상 걸릴 것으로 보도됐다.
 
 ## 시리즈 「법을 다루는 사람들」
 
@@ -106,8 +107,16 @@ OECD 신뢰조사에서 법원·사법제도를 신뢰한다는 응답은 다음
 - 3편: 로버츠, 브리그스, 이마사키, 그리고 르펜의 두 재판장…해외에서도 판결은 사람을 따라 움직였다(이 글)
 - [4편: 커뮤니티는 조희대를 어떻게 봤나…진영에선 갈렸고, 공금 앞에선 같았다](https://now.zeta4.net/a/2026-10-10-community-views-on-chief-justice)
 
+## 갱신 기록
+
+- 2026-12-01: 2026년 11월 30일 사르코지 전 프랑스 대통령 리비아 자금 사건 항소심 선고(파리 항소법원 올리비에 제롱 재판장, 범죄결사 유죄·징역 5년 유지, 구속영장 미발부, 파기원 상고로 수감 유예) 반영. 추적 종료
+
 ## 출처
 
+- [Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation — Public Sénat (2026-11-30)](https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel)
+- [Procès en appel du financement libyen : l'arrêt de la cour d'appel de Paris — Le Club des Juristes (2026-11-30)](https://www.leclubdesjuristes.com/en-bref/proces-en-appel-du-financement-libyen-decision-de-la-cour-dappel-attendue-ce-lundi-30-novembre-18743/)
+- [Paris appeals court upholds Sarkozy's 5-year prison sentence in Libyan financing case — Anadolu Agency (2026-11-30)](https://www.aa.com.tr/en/europe/paris-appeals-court-upholds-sarkozy-s-5-year-prison-sentence-in-libyan-financing-case/4143061)
+- [Financement libyen : Sarkozy face au spectre de l'emprisonnement — TRT Français (2026-11-30)](https://www.trtfrancais.com/article/a5248b93b6cb)
 - [Supreme Court invalidates IEEPA tariffs — Jones Day](https://www.jonesday.com/en/insights/2026/02/united-states-supreme-court-invalidates-ieepa-tariffs)
 - [Reeling from tariff ruling, Trump lobs insults at Supreme Court — Bloomberg Law](https://news.bloomberglaw.com/us-law-week/reeling-from-tariff-ruling-trump-lobs-insults-at-supreme-court)
 - [Supreme Court preserves birthright citizenship — Hunter Maclean](https://www.huntermaclean.com/2026/07/supreme-court-preserves-birthright-citizenship-in-6-to-3-ruling-but-justices-split-on-the-reasoning/)
