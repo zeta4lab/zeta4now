@@ -13,17 +13,17 @@ tags:
 summary: 구글, 오픈AI, 앤트로픽, MS가 robots.txt 토큰 하나로 AI 학습 거부를 받기로 했다. 이는 권리가 아니라 의사표시이고 공식 표준도 아니다. 그래도 한국 사이트 운영자는 거부 기록을 남기는 수단으로 지금 적어 두는 편이 낫다.
 generated_by: claude
 model: unspecified
-updated_at: 2026-11-08T20:43:00+09:00
+updated_at: 2026-12-01T18:10:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-08T20:43:00+09:00
-    note: 오픈AI 공식 글 확인, 메타의 생성형 AI 상업 약관 시행 보류(11월 20일 미시행) 반영
+    at: 2026-12-01T18:10:00+09:00
+    note: 지상파 3사·네이버 AI 저작권 소송 9차 변론 종결(12월 1일)과 2027년 2월 4일 1심 선고 일정 반영
   checkpoints:
-    - date: 2026-12-01
-      note: 지상파·네이버 9차 변론 종결 여부와 선고 일정
     - date: 2027-02-01
       note: Bing의 학습·그라운딩 선호 반영 시작 여부
+    - date: 2027-02-04
+      note: 지상파 3사·네이버 AI 뉴스 학습 저작권 소송 1심 선고 결과 확인
     - date: 2027-05-03
       note: 초안 만료 시점의 표준화 진행 상황과 오픈AI·메타 등의 실제 지원 여부
 ---
@@ -71,7 +71,7 @@ IETF 안에서는 절차 비판도 나온다. Alissa Cooper는 초안이 "IETF�
 
 **언론사.** 기자협회보 6월 조사에서 10개 주요 매체의 대응은 제각각이었고, 구글 '뉴스 AI 랩' 참여 조건에는 `Google-Extended` 허용이 들어 있었다([기자협회보](https://journalist.or.kr/news/article.html?no=61015)). 토큰을 적기 전에 이 계약부터 확인해야 한다. 초안은 사적 계약이 신호보다 우선할 수 있다고 한다.
 
-**소송.** 지상파 3사와 네이버의 소송은 5일 8차 변론을 거쳐 12월 1일 9차에서 변론을 끝낼 예정이다. 네이버는 언급된 기사 대부분이 시사보도로 저작권 보호를 받을 수 없다고 했고, 지상파는 AI 학습이 기사의 표현을 반복 학습하는 무단 이용이라고 맞섰다([뉴스임팩트](https://www.newsimpact.co.kr/news/articleView.html?idxno=4002330), [디지털데일리](https://www.ddaily.co.kr/page/view/2026110516552569126)). 재판부는 구체적 침해를 개별 저작물로 판단해야 한다고 했다([기자협회보](https://journalist.or.kr/news/article.html?no=61621)). 국내에는 AI 학습 적법성을 직접 판단한 판례가 없다([세계일보](https://www.segye.com/newsView/20261018513255)). 문체부 안내서는 공정이용 판단에서 "저작권자가 AI 학습을 명확히 거부한 경우"를 예시로 들었다([김앤장](https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=34407)). **토큰이 '명확한 거부'로 인정된다는 근거는 아직 없지만, 기계가 읽을 수 있고 날짜가 남는 거부 기록은 다툼에서 없는 것보다 낫다.** 이는 법률 자문이 아니라 해석이다.
+**소송.** 지상파 3사와 네이버의 소송은 11월 5일 8차 변론을 거쳐 12월 1일 서울중앙지법 민사합의63부(이규영 부장판사)의 9차 기일로 변론을 종결했고, 1심 선고는 2027년 2월 4일로 지정됐다([디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=719724), [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1008872600)). 지상파 3사는 9차 변론에서 뉴스 제작 원가와 2025년 한국경영과학회 'AI 뉴스 이용 대가 산정 방법 연구'를 근거로 방송사별 손해액을 410억~477억 원으로 산정해 주장하며 "타인의 성과를 이용했으면 대가를 지급해야 한다"고 했고, 한국문학예술저작권협회도 공정한 이용 질서와 보상 체계를 촉구하는 의견서를 재판부에 제출했다([디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=719724), [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1008872600)). 반면 네이버는 기존 뉴스 제휴약관에 따라 대가를 지급한 적법한 이용이며 "AI의 단순 학습을 복제로 해석하는 건 오해"라고 맞섰고, 앞서 8차 변론에서는 기사 대부분이 저작권 보호 대상이 아닌 시사보도라고 주장했다([SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1008872600), [뉴스임팩트](https://www.newsimpact.co.kr/news/articleView.html?idxno=4002330), [디지털데일리](https://www.ddaily.co.kr/page/view/2026110516552569126)). 재판부는 앞서 구체적 침해를 개별 저작물로 판단해야 한다고 했다([기자협회보](https://journalist.or.kr/news/article.html?no=61621)). 국내에는 AI 학습 적법성을 직접 판단한 판례가 없어 이번 1심 판결이 국내 첫 사법 판단이 된다([세계일보](https://www.segye.com/newsView/20261018513255), [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=719724)). 문체부 안내서는 공정이용 판단에서 "저작권자가 AI 학습을 명확히 거부한 경우"를 예시로 들었다([김앤장](https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=34407)). **토큰이 '명확한 거부'로 인정된다는 근거는 아직 없지만, 기계가 읽을 수 있고 날짜가 남는 거부 기록은 다툼에서 없는 것보다 낫다.** 이는 법률 자문이 아니라 해석이다.
 
 **정부.** 국가AI전략위는 공개 게시물에 옵트아웃 제도가 핵심이라고 밝혔다([엠에스투데이](https://www.mstoday.co.kr/news/articleView.html?idxno=100288)). 해외 회사들이 사실상의 양식을 정하면 한국 입법도 이를 따라갈 압력을 받는다. 네이버와 독자 AI 모델 사업자들이 이 신호를 존중하는지는 확인되지 않았다. 정부는 이 토큰을 그대로 받아들일지, 그리고 국내 사업자에게 어떤 수준의 준수와 공개를 요구할지 먼저 정해야 한다.
 
@@ -99,9 +99,13 @@ IETF 안에서는 절차 비판도 나온다. Alissa Cooper는 초안이 "IETF�
 
 - 2026-11-05: 지상파·네이버 8차 변론 공방과 9차 일정 반영
 - 2026-11-08: 오픈AI 공식 글 확인과 메타 약관 보류 반영
+- 2026-12-01: 지상파 3사·네이버 AI 저작권 소송 9차 변론 종결(양측 최종 주장·한국문학예술저작권협회 의견서 제출)과 2027년 2월 4일 1심 선고 일정 반영. 12월 1일 확인 일정을 2027년 2월 4일로 변경
 
 ## 출처
 
+- [지상파·네이버 'AI 뉴스 학습' 저작권 소송 내년 2월 선고 — 디지털투데이 (2026-12-01)](https://www.digitaltoday.co.kr/news/articleView.html?idxno=719724)
+- [지상파 3사·네이버, 'AI 기사 무단 학습' 놓고 소송…내년 2월 4일 선고 예정 — SBS (2026-12-01)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008872600)
+- [지상파 3사·네이버 'AI 저작권 소송' 내년 2월 4일 1심 선고 — 뉴스1 (2026-12-01)](https://www.news1.kr/it-science/cc-newmedia/6372440)
 - [OpenAI to honor shared robots.txt signal — Unite.AI](https://www.unite.ai/openai-to-honor-shared-robots-txt-signal-for-ai-training-preferences/)
 - [Meta generative AI commercial terms on pause — 404 Media](https://www.404media.co/meta-generative-ai-commercial-terms-on-pause/)
 - [지상파·네이버 8차 변론 — 뉴스임팩트](https://www.newsimpact.co.kr/news/articleView.html?idxno=4002330)
