@@ -1702,6 +1702,97 @@ model: none
         self.assertEqual(validate_repository(candidate, base), [])
         self.assertEqual(validate_immutable_media(base, candidate), [])
 
+    def english_article(
+        self,
+        slug: str = "2026-08-13-ai-daily",
+        image: str = "",
+        attribution: str = "",
+        lang_line: str = "lang: en\n",
+        heading: str = "Sources",
+        disclosure: str = (
+            "This article was drafted with AI from public sources and reviewed by the editor "
+            "before publication. Please verify the linked primary sources before making important decisions."
+        ),
+    ) -> str:
+        media = f"\n{image}\n\n{attribution}\n" if image else ""
+        return f"""---
+title: Daily AI Update
+slug: {slug}
+topic: ai
+{lang_line}published_at: 2026-08-13T06:00:00+09:00
+tags:
+  - AI
+summary: Key AI developments summarized from verified public sources.
+generated_by: claude
+model: claude-opus-5-5
+---
+
+# Daily AI Update
+
+Summary paragraph.
+{media}
+## {heading}
+
+- [Primary source](https://example.com/source)
+
+---
+
+{disclosure}
+"""
+
+    def test_accepts_english_article_with_same_slug_and_media(self) -> None:
+        temporary, root, ko_article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        ko_article.write_text(self.article(), encoding="utf-8")
+        en_article = root / "news/en/ai/2026/08/2026-08-13-ai-daily.md"
+        en_article.parent.mkdir(parents=True)
+        en_image = en_article.parent / "2026-08-13-ai-daily/photo.png"
+        en_image.parent.mkdir()
+        en_image.write_bytes(PNG_BYTES)
+        en_article.write_text(
+            self.english_article(
+                image="![Diagram](./2026-08-13-ai-daily/photo.png)",
+                attribution="*Photo: Author · Source: https://example.com/photo · License: CC BY 4.0*",
+            ),
+            encoding="utf-8",
+        )
+        self.assertEqual(validate_repository(root), [])
+
+    def test_rejects_english_article_without_lang_en_or_sources(self) -> None:
+        temporary, root, ko_article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        ko_article.write_text(self.article(), encoding="utf-8")
+        en_article = root / "news/en/ai/2026/08/2026-08-13-en-only.md"
+        en_article.parent.mkdir(parents=True)
+        en_article.write_text(
+            self.english_article(slug="2026-08-13-en-only", lang_line="", heading="출처"),
+            encoding="utf-8",
+        )
+        errors = validate_repository(root)
+        self.assertTrue(any("lang: en" in error for error in errors))
+        self.assertTrue(any("## Sources" in error for error in errors))
+
+    def test_rejects_duplicate_slug_within_english_and_en_as_topic(self) -> None:
+        temporary, root, ko_article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        ko_article.write_text(self.article(), encoding="utf-8")
+        first = root / "news/en/ai/2026/08/2026-08-13-dup.md"
+        second = root / "news/en/world/2026/08/2026-08-13-dup.md"
+        first.parent.mkdir(parents=True)
+        second.parent.mkdir(parents=True)
+        first.write_text(self.english_article(slug="2026-08-13-dup"), encoding="utf-8")
+        second.write_text(
+            self.english_article(slug="2026-08-13-dup").replace("topic: ai", "topic: world"),
+            encoding="utf-8",
+        )
+        errors = validate_repository(root)
+        self.assertTrue(any("중복됩니다" in error for error in errors))
+
+        bad_topic = root / "news/en/2026/08/2026-08-13-bad.md"
+        bad_topic.parent.mkdir(parents=True)
+        bad_topic.write_text(self.article(), encoding="utf-8")
+        self.assertTrue(any("경로 계약" in error for error in validate_repository(root)))
+
 
 if __name__ == "__main__":
     unittest.main()
