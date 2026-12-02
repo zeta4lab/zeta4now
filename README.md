@@ -7,14 +7,16 @@
 ## 문서 위치
 
 ```text
-news/<topic>/<YYYY>/<MM>/<slug>.md
+news/<topic>/<YYYY>/<MM>/<slug>.md         # 한국어(기본)
+news/en/<topic>/<YYYY>/<MM>/<slug>.md      # 영어 (lang: en 필수)
 ```
 
 모든 문서는 다음 값을 반드시 포함한다.
 
 - `title`: 제목
-- `slug`: 저장소 전체에서 고유한 문서 식별자
-- `topic`: 검색·분류에 사용하는 영문 소문자 또는 한글 식별자
+- `slug`: 같은 언어 안에서 고유한 문서 식별자(번역본은 같은 `slug`로 한↔영 연결)
+- `topic`: 검색·분류에 사용하는 영문 소문자 또는 한글 식별자(`en` 제외)
+- `lang`: 영어 기사(`news/en/...`)는 `en` 필수, 한국어 기사는 생략 또는 `ko`
 - `published_at`: 기사 경로의 연·월과 일치하며 시간대가 포함된 ISO 8601 발행 시각
 - `summary`: 목록에 표시할 요약
 - `tags`: 선택 태그 목록
@@ -26,9 +28,9 @@ news/<topic>/<YYYY>/<MM>/<slug>.md
 - `updated_at`: 발행 뒤 내용을 갱신한 시각. 시간대가 포함된 ISO 8601이며 `published_at`보다 앞설 수 없다.
 - `tracking`: 추적 기사 표시. `status`(`ongoing` 또는 `closed`)와 `checkpoints`(`date`: `YYYY-MM-DD`, `note`: 120자 이하) 목록을 둔다. `ongoing`이면 확인 일정이 하나 이상 있어야 한다. 추적 결과를 반영해 갱신했으면 `last_update`(`at`: 시간대가 포함된 ISO 8601, `note`: 120자 이하)를 둔다. `at`은 `updated_at`보다 늦을 수 없다.
 
-본문 끝에는 `## 출처`와 원문 링크를 둔다. AI가 작성한 문서는 그 뒤에 고지를 붙인다. 데스크 발행 문서는
+본문 끝에는 한국어 기사는 `## 출처`, 영어 기사는 `## Sources`와 원문 링크를 둔다. AI가 작성한 문서는 그 뒤에 고지를 붙인다. 데스크 발행 문서는
 "검토해 발행" 고지를, 검토 없이 발행한 자동 생성 문서는 자동 생성 고지를 사용한다. 구체적인 형식은
-[`templates/article.md`](templates/article.md)와 [`AGENTS.md`](AGENTS.md)를 따른다.
+[`templates/article.md`](templates/article.md), [`templates/article-en.md`](templates/article-en.md)와 [`AGENTS.md`](AGENTS.md)를 따른다.
 
 ## 사진과 동영상
 
