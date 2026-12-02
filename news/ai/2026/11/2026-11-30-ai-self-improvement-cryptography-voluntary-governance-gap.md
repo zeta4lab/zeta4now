@@ -13,11 +13,13 @@ tags:
   - 영란은행
   - 페이페이리
   - AI거버넌스
+updated_at: 2026-12-02T09:07:00+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-02T09:07:00+09:00
+    note: 월터 아이작슨 팟캐스트 페이페이 리 편(12월 1일) 공개 확인. 실제 녹음일이 AMD 합류 8개월 전(3월 10일)임을 반영
   checkpoints:
-    - date: 2026-12-01
-      note: 월터 아이작슨 팟캐스트 페이페이 리 국방 AI 인터뷰 전문 공개 및 업계 반향 확인
     - date: 2026-12-31
       note: OpenAI·Anthropic 이론 암호해독 연구 공개 여부 및 국정원 암호 키 관리 가이드라인 발표 확인
     - date: 2027-06-30
@@ -42,7 +44,7 @@ model: gemini-4-neon-high
 |---|---|---|---|---|
 | 능력 가속 (RSI) | 코라이 카부크추오글루 구글 딥마인드 수장 (2026.11.29 FT 보도) | 제미나이 4(Argon·Carbon·Hydrogen·Neon) 도약과 빠른 출시 주기의 동력으로 재귀적 자기개선(RSI) 지목, "인간 감독은 절대 포기 안 해" | RSI는 먼 미래의 연구 과제가 아니라 상용 모델 출시 속도를 좌우하는 현업 공정으로 진입 | AI가 자체 개선 속도를 높일수록 외부 검증 주기보다 모델 배포 주기가 빨라짐 |
 | 암호·수학 비대칭 | 스콧 애런슨·UCL 머독·영란은행 베일리 총재 (2026.11.26 FSR · 11.28 가디언) | 리만 가설·VP≠VNP 증명 릴레이 직후 "연구소가 암호학 폭탄을 쥐고 있을 가능성" 경고, 영란은행 "핵심 금융사는 PQC 전환 앞당겨야" | 암호 위협은 2032~2035년 양자컴퓨터(Q-Day) 문제라는 가정이 AI 수학 돌파구로 흔들림 | 실제 돌파구 수위를 정부·은행이 검증할 공적 채널 부재, 침묵 자체가 루머·불안 증폭 |
-| 윤리·군사 금기 | 페이페이 리 스탠퍼드 교수·AMD 수석과학자 (2026.11.29 포천 선공개, 12.1 방송) | "AI가 국방·군사에 쓰이지 않을 것이란 상상은 비현실적, 전쟁은 AI를 쓸 것" | 2018년 프로젝트 메이븐 반대 당시 "AI 무기화는 원칙에 깊이 반한다"던 대표 학자의 선회 | 2025년 구글의 무기 금지 조항 삭제에 이어 민간 내부의 자율 윤리 저지선 약화 |
+| 윤리·군사 금기 | 페이페이 리 스탠퍼드 교수·AMD 수석과학자 (2026.11.29 포천 선공개, 12.1 공개·3.10 녹음) | "AI가 국방·군사에 쓰이지 않을 것이란 상상은 비현실적, 전쟁은 AI를 쓸 것" | 2018년 프로젝트 메이븐 반대 당시 "AI 무기화는 원칙에 깊이 반한다"던 대표 학자의 선회 | 2025년 구글의 무기 금지 조항 삭제에 이어 민간 내부의 자율 윤리 저지선 약화 |
 | 인프라·자율규제 | 빌 게이츠 MS 공동창업자 (2026.11.04 FT 서밋 발언, 11.28~29 재확산) | 병원·은행·전력망 SW 교체에 최우선 추진 시 약 5년 소요, 경쟁자 간 자율규제는 작동 불가·제3자 감사 필요 | AI 기업들의 자율 안전 서약과 오픈웨이트 확산만으로 방어가 공격을 따라잡을 것이란 낙관 | 미국조차 의무 심사 부재, "얼마나 많은 대형 사고가 나야 정부가 움직일지"만 남음 |
 
 출처: [Financial Times](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1), [MLQ.ai](https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/), [OfficeChai](https://officechai.com/ai/googles-koray-kavukcuoglu-attributes-companys-recent-ai-progress-to-rsi/), [The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos), [영란은행 금융안정보고서](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), [Fortune](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/), [Windows Latest](https://www.windowslatest.com/2026/11/28/better-than-any-human-being-microsoft-co-founder-bill-gates-admits-ai-coding-starting-with-claude-code-beats-every-human-and-wants-the-us-to-decide-if-open-source-ai-should-even-be-allowed/).
@@ -96,6 +98,8 @@ flowchart TD
 
 이 발언의 무게는 페이페이 리 개인의 이력에서 나온다. 그는 2018년 구글 클라우드 AI 수석과학자 시절 미 국방부 드론 영상 분석 사업 '프로젝트 메이븐'에 대한 내부 반발이 터졌을 때 뉴욕타임스에 "AI를 무기화한다고 생각하는 어떤 프로젝트에도 참여하는 것은 내 원칙에 깊이 반한다"고 밝혔고, 구글은 결국 계약을 연장하지 않았다([Fortune](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/)). 그로부터 8년 뒤인 2026년 11월 16일, 그가 공동 창업한 월드 랩스(World Labs)가 82억 달러 규모 주식 거래로 AMD에 인수 완료되며 그는 AMD 수석과학자 겸 부사장으로 합류했다([Fortune](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/)). 구글 자체는 이미 2025년 AI 원칙에서 무기 활용 금지 조항을 삭제했다([Fortune](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/)). 이 글은 페이페이 리의 선회를 개인의 변절이 아니라 **실리콘밸리 자율 윤리 시대의 공식 종료**로 해석한다. 2018년에는 내부 직원 반발과 스타 학자의 원칙 선언만으로 국방 계약을 멈출 수 있었지만, 2026년 말에는 글로벌 지정학 충돌과 수천억 달러 자본 경쟁 속에서 민간 연구소나 연구자 개인의 선의가 무기화·군사화의 저지선 역할을 하지 못한다.
 
+12월 1일 정식 공개된 월터 아이작슨 팟캐스트 *The Builders* 8화(애플 팟캐스트 기준 40분 2초)에서는 시점과 관련해 한 가지 중요한 사실이 추가로 확인됐다. 공식 에피소드 안내문은 이 인터뷰가 **2026년 3월 10일 녹음됐다("Interview taped March 10, 2026")**고 명시하며 페이페이 리를 AMD 합류 전 직함인 월드 랩스 공동창업자 겸 CEO로 소개한다([Apple Podcasts](https://podcasts.apple.com/us/podcast/fei-fei-li-taught-ai-to-see-now-she-wants-it-to-understand/id6820674378?i=1000805011504)). 즉 국방 AI 불가피론은 11월 16일 AMD 인수·합류 이후의 입장 선회가 아니라 그보다 8개월 앞서 나온 발언이다. 공개 이후 테크·암호화폐 매체 등에서는 그의 발언을 자율무기 옹호가 아니라 이중용도 기술의 지정학적 현실을 인정한 발언으로 해석했고([Crypto Briefing](https://cryptobriefing.com/fei-fei-li-ai-warfare-inevitable/)), 12월 2일 오전까지 구글·AMD·주요 AI 안전 기관의 공식 반박이나 정책 변경 발표는 확인되지 않았다. 발언 시점이 3월이었다는 사실이 AMD 합류와 직접 연결할 근거는 줄이지만, 2018년 프로젝트 메이븐 반대와 대비되는 인식 변화가 이미 올해 초 학계·스타트업 진영 안에서도 자리 잡고 있었음을 보여 준다는 점에서 자율 윤리 저지선 약화라는 이 글의 판단은 달라지지 않는다. 이는 해석이다.
+
 같은 주말 다시 화제가 된 빌 게이츠의 11월 4일 FT 서밋 발언은 이 지점을 가장 직설적으로 짚는다. 게이츠는 클로드 코드(Claude Code)를 기점으로 AI 코딩 능력이 모든 인간을 넘어섰고, 특히 안전장치와 모니터링을 제거할 수 있는 오픈웨이트 모델이 병원·은행·전력망의 복잡한 레거시 소프트웨어 취약점을 공격하면 "오는 줄도 모르게 당할 수 있다"고 경고했다([Windows Latest](https://www.windowslatest.com/2026/11/28/better-than-any-human-being-microsoft-co-founder-bill-gates-admits-ai-coding-starting-with-claude-code-beats-every-human-and-wants-the-us-to-decide-if-open-source-ai-should-even-be-allowed/)). 핵심은 그의 진단이다. 첫째, 핵심 인프라 소프트웨어를 전면 교체하는 데는 최우선 과제로 삼아도 **약 5년**이 걸린다. 둘째, 업계 자율규제가 가능하냐는 질문에 그는 "아니다. 참여자가 너무 많고 서로 경쟁자이기 때문"이라고 잘라 말하며, 폐쇄형 모델조차 제3자 감사가 필요하고 결국 정부가 개입해야 한다고 강조했다([Windows Latest](https://www.windowslatest.com/2026/11/28/better-than-any-human-being-microsoft-co-founder-bill-gates-admits-ai-coding-starting-with-claude-code-beats-every-human-and-wants-the-us-to-decide-if-open-source-ai-should-even-be-allowed/)). 딥마인드 수장이 "인간 감독을 유지하겠다"고 약속한 바로 그 주말, 한 세대 앞선 빅테크 창업자는 "경쟁자들끼리의 자율 감독은 작동하지 않는다"고 못 박은 셈이다.
 
 ## 한국에 남는 과제: 2031년 양자 시계를 넘어 'AI 속도'에 맞춘 암호 민첩성과 공적 검증 창구를 세워야 한다
@@ -113,9 +117,16 @@ flowchart TD
 - Anthropic과 OpenAI가 최근 공개한 `VP ≠ VNP` 증명 및 행렬곱 지수 관련 린(Lean) 증명 코드는 자동 형식 검증은 통과했으나 인간 수학계의 정식 동료 심사(peer review)가 완료되지 않았으며, 본 기사에서 코드 원문을 직접 검증하지는 못했다.
 - 한국 국가정보원·금융위원회·금융보안원이 이번 11월 영란은행 금융안정보고서와 AI 암호학 돌파구 경고에 대응해 국내 핵심 금융기관의 2031년 PQC 전환 기한을 추가로 앞당길 계획이 있는지, 혹은 미국·영국 AI 안전연구소와 비공개 사전 경보 채널을 운영 중인지에 대해서는 공식 입장을 확인하지 못했다.
 - 본문 중 11월 마지막 주말의 세 사안을 '프런티어 연구소 자율 통제 모델의 구조적 파산'으로 연결한 분석, 딥마인드의 RSI 가속과 인간 감독 선언 사이의 구조적 긴장 평가, 페이페이 리의 발언을 민간 자율 윤리 시대의 종료로 해석한 대목, 그리고 한국의 PQC·사전 검증·국방 AI 감사 과제 제언은 확인된 1차 사실에 근거한 이 글의 해석과 판단이다.
+- (갱신) 12월 1일 공개된 *The Builders* 8화 음성·영상 전체 녹취록은 직접 청취하지 못했으며, 정식 공개일(12월 1일)·분량(40분 2초)·실제 녹음일(2026년 3월 10일)은 애플 팟캐스트 공식 에피소드 메타데이터로 확인했다.
+
+## 갱신 기록
+
+- 2026-12-02: 월터 아이작슨 팟캐스트 페이페이 리 편(8화, 12월 1일) 정식 공개 및 실제 녹음일(2026년 3월 10일·AMD 합류 8개월 전) 확인 반영, 12월 1일 확인 일정 제거
 
 ## 출처
 
+- [Fei-Fei Li Taught AI to See. Now She Wants It to Understand the World (The Builders, Ep. 8) — Apple Podcasts (2026-12-01)](https://podcasts.apple.com/us/podcast/fei-fei-li-taught-ai-to-see-now-she-wants-it-to-understand/id6820674378?i=1000805011504)
+- [Fei-Fei Li says keeping AI out of warfare is not realistic — Crypto Briefing (2026-11-29)](https://cryptobriefing.com/fei-fei-li-ai-warfare-inevitable/)
 - [Google DeepMind chief says recent leap in AI capabilities is fuelled by self-improvement — Financial Times (2026-11-29)](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1)
 - [DeepMind's Kavukcuoglu credits self-improving AI for Google's Gemini run — MLQ.ai (2026-11-29)](https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/)
 - [Google's Koray Kavukcuoglu Attributes Company's Recent AI Progress To RSI — OfficeChai (2026-11-29)](https://officechai.com/ai/googles-koray-kavukcuoglu-attributes-companys-recent-ai-progress-to-rsi/)
