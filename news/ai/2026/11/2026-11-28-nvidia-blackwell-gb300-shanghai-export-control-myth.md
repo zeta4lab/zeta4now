@@ -15,11 +15,15 @@ tags:
   - HBM
   - 데이터센터
   - 한국
+updated_at: 2026-12-03T09:10:00+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-03T09:10:00+09:00
+    note: 황 1일 하원 12시간 증언서 '칩 전용 증거 없음' 기존 입장 후퇴·규제 법안 반대 완화(몰레나 위원장) 및 테터 2일 출석 반영
   checkpoints:
-    - date: 2026-12-03
-      note: 젠슨 황 CEO 하원 3개 위원회 인터뷰(1일)·상원 은행위 공개 청문회(3일)에서 상하이 GB300 반입과 칩 위치 추적 법안 논의
+    - date: 2026-12-04
+      note: 상원 은행위 공개 청문회(미국 시각 3일) 및 황·테터 하원 녹취록 공개에서 상하이 GB300·칩 위치 추적 법안 논의
     - date: 2026-12-23
       note: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치(Savings Clause) 종료
     - date: 2026-12-31
@@ -72,7 +76,9 @@ model: gemini-4-neon
 
 이 글은 상하이 GB300 보도가 워싱턴 내부의 수출통제 노선 갈등을 사실상 종결짓는 촉매가 될 것이라고 본다. 그동안 트럼프 행정부 내부에서는 중국향 칩 판매에 유연한 백악관·상무부 일각과 강경한 재무부·국가안보회의(NSC) 사이의 불협화음이 노출됐다. 알자지라와 애틀랜틱카운슬에 따르면 스콧 베선트 재무장관은 상무부가 메가스피드 블랙리스트 등재를 수개월간 미뤘다고 공개 비판했고, 11월 16일 발표된 BIS 원격 접근 잠정최종규칙(IFR)조차 상무부 보도자료에 "재무부와 NSC가 작성하고 지시했다"는 이례적 문구가 박혔다([알자지라](https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/), [BIS 보도자료](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology)).
 
-그러나 GB300 랙이 상하이 은행 담보 서류에 등장하면서 '덩치가 커서 통제된다'거나 '기업 자율 준수로 충분하다'는 주장은 의회 청문회장에서 방어하기 어려워졌다. 젠슨 황 CEO는 12월 1일 하원 외교위·정보위·중국특위 합동 비공개 속기 인터뷰에 출석하고, 2일에는 팀 테터 엔비디아 법무책임자가 증언하며, 3일 오전 10시(미 동부시각)에는 상원 은행위원회 공개 청문회에 단독 증인으로 선다([엔가젯](https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)). 하워드 러트닉 상무장관 역시 12월 의회 증언 요구를 받은 상태다([애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)).
+그러나 GB300 랙이 상하이 은행 담보 서류에 등장하면서 '덩치가 커서 통제된다'거나 '기업 자율 준수로 충분하다'는 주장은 의회 청문회장에서 방어하기 어려워졌다. 실제로 12월 1일(미국 시각) 하원 외교위원회와 미·중 전략경쟁특위(정보위는 하루 전 불참)의 약 12시간 비공개 선서 속기 인터뷰에서 젠슨 황 CEO는 2025년 5월 "AI 칩 전용(diversion)의 증거가 없다"던 기존 입장에서 후퇴했다. 하원 외교위가 공개한 '핵심 요점 5가지'에 따르면 황은 칩 밀반입 보도를 봤고 이를 부인하지 않으며 "복잡한 문제"라고 불렀다. 2025년 발언을 유지하는지 묻는 위원회의 거듭된 질의에는 답을 피한 채 엔비디아의 수출통제 준수 절차만 강조했다([하원 외교위](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee)). 존 몰레나 중국특위 위원장도 성명에서 "황이 칩 밀반입은 '가짜 뉴스'라는 오랜 주장을 접었고, 칩 밀반입을 막는 법안에 대한 반대를 완화하기 시작했다"며 이달 국방수권법(NDAA)에 초당적 수출통제 법안을 반드시 포함해야 한다고 밝혔다([하원 중국특위](https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china)).
+
+같은 증언에서 황은 상하이 창장 삼각주 프로젝트 사장으로 등재된 캉웨이(앨리스 황의 남편으로 지목된 인물)를 알지 못한다고 답했고, 메가스피드에 판 AI 칩 물량·실사·매출·거래 중단 사유 등 핵심 사항을 기억하지 못한다며 수출통제 준수와 고객 실사 책임을 팀 테터 법무책임자에게 돌렸다([하원 외교위](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee)). 테터 법무책임자는 2일 하원 외교위·중국특위 비공개 인터뷰에 출석했고, 상원 은행위원회는 1일 밤 하워드 러트닉 상무장관에게 소환장을 발부하겠다고 밝혔다([PBS NewsHour(AP)](https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang), [LA타임스](https://www.latimes.com/politics/story/2026-12-01/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated)). 황의 상원 은행위 공개 청문회는 미국 시각 3일 예정돼 있다. 이 글이 진단한 '물리적 방어선의 붕괴'가 선서 증언장에서 공식 확인되면서, NDAA에 칩 위치 추적·수출통제 법안을 묶어 넣으려는 의회의 동력은 한층 강해졌다. 이는 해석이다.
 
 의회가 준비 중인 해법은 행정부 재량에 의존하던 수출통제를 법률로 못 박는 것이다. 미국혁신재단(FAI)과 애틀랜틱카운슬 분석에 따르면, 미 의회는 12월 중 처리할 2027 회계연도 국방수권법(NDAA)에 칩 수출통제 핵심 법안들을 묶어 넣으려 하고 있다([미국혁신재단](https://policygradients.thefai.org/p/congress-is-about-to-tighten-chip), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)). 그중 가장 통과 가능성이 높은 **칩보안법(Chip Security Act)**은 하원 외교위원회를 만장일치로 통과했고, 톰 코튼 공화당 상원의원은 황 CEO 복귀 직후에도 "나의 칩보안법을 포함한 초당적 칩 수출통제 법안을 압도적으로 통과시킬 것"이라고 공언했다([미국혁신재단](https://policygradients.thefai.org/p/congress-is-about-to-tighten-chip), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)).
 
@@ -111,9 +117,18 @@ flowchart LR
 - 상하이에서 발견된 특정 GB300 NVL72 랙 내부에 탑재된 HBM3E가 SK하이닉스 제품인지 삼성전자·마이크론 제품인지는 확인하지 못했다. SK하이닉스의 GB300용 12단 HBM3E 초기 주력 공급은 2025년 3월 트렌드포스 보도에 근거한다.
 - 빌 포스터 하원의원의 "물론 할 수 있다" 발언은 MIT 테크놀로지 리뷰 원문이 아니라 이를 인용·정리한 AI 거버넌스 보도로 확인했다.
 - 상하이 GB300 사건이 제3국 유통망의 정상화를 드러낸다는 진단, 칩 위치 추적·연산 KYC로의 비가역적 전환 전망, 그리고 한국 데이터센터·HBM 공급망의 감사 부담과 대응 과제는 이 글의 해석과 판단이다.
+- (갱신) 12월 1일(미국 시각) 황 CEO의 하원 비공개 인터뷰 전체 녹취록은 주중 공개 예정으로 한국 시각 12월 3일 오전 현재 공개되지 않았다. 따라서 비공개 신문 안에서 상하이 GB300 담보 보도나 칩보안법 위치 핑 조항이 구체적으로 어떻게 문답됐는지는 녹취록 원문과 3일(미국 시각) 상원 공개 청문회에서 추가로 확인해야 한다. 2일 테터 법무책임자 인터뷰 결과도 아직 공개되지 않았다.
+
+## 갱신 기록
+
+- 2026-12-03: 12월 1일(미국 시각) 젠슨 황 CEO 하원 외교·중국특위 12시간 비공개 선서 인터뷰 결과(칩 밀반입 사실상 인정·2025년 발언 후퇴·규제 법안 반대 완화·캉웨이 부인·테터 지목), 2일 테터 법무책임자 하원 출석, 상원 은행위 러트닉 장관 소환장 발부 발표 반영. 12월 3일 확인 일정을 12월 4일(상원 공개 청문회 및 하원 녹취록 공개)로 조정
 
 ## 출처
 
+- [Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee — 하원 외교위 (2026-12-01)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee)
+- [Moolenaar: "Jensen Huang Has Been Very Naive About the Challenge We Face From China" — 하원 중국특위 (2026-12-01)](https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china)
+- [Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated — LA타임스 (2026-12-01)](https://www.latimes.com/politics/story/2026-12-01/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated)
+- [Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang — PBS NewsHour(AP, 2026-12-02)](https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang)
 - [Additions to the Entity List (91 FR 76148) — 미국 연방관보 (2026-11-25 게재, 11-23 시행)](https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list)
 - [BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology — 미국 상무부 산업안보국 (2026-11-16)](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology)
 - [Addressing Remote Access to Advanced Semiconductors (RIN 0694-AK50) — 미국 상무부 산업안보국 (2026-11-16)](https://www.bis.gov/media/documents/rin-0694-ak50.pdf)
