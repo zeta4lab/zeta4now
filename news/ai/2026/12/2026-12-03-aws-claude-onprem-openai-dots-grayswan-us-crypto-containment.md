@@ -15,11 +15,13 @@ tags:
   - 양자내성암호
   - 엔비디아
   - 에이전트보안
+updated_at: 2026-12-06T04:30:00+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-06T04:30:00+09:00
+    note: 젠슨 황 상원 공개 청문회 칩 밀반입 공개 인정·플릿 인텔리전스 도입 시인·러트닉 소환장 승인(3일) 및 하원 녹취록 공개(4일) 반영
   checkpoints:
-    - date: 2026-12-04
-      note: 엔비디아 젠슨 황 CEO 미 상원 은행위원회 공개 청문회(12월 3일 예정) 증언 및 칩 우회 유출 후속 조치 확인
     - date: 2027-03-31
       note: AWS Greenlight·Claude Managed Agents 정식 출시 및 OpenAI Dots 전용 이메일·실시간 회의 기능 확대 여부 확인
     - date: 2027-12-31
@@ -94,6 +96,8 @@ model: gemini-4-neon-high
 - **27일 준비에도 "기억 안 남" 일관과 133억 달러 계약**: 황 CEO는 27일간 청문회를 준비하고도 싱가포르 메가스피드(Megaspeed)에 판매한 AI 칩 수량, 매출, 자회사 유무, 실사 내역, 거래 중단 사유를 모두 "기억나지 않는다" 또는 "모른다"고 답했고, 모든 수출통제·고객 실사·메가스피드 사안의 책임을 **팀 테터(Tim Teter) 법무총괄**(12월 2일 하원 비공개 출석)에게 돌렸다([미 하원 외교위 요약본](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee), [TechCrunch 청문회 보도](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)). 그러나 TechCrunch는 황 CEO가 지난 10월 블룸버그에 메가스피드 GPU 배치를 "하나하나 다 세어 봤다"고 말했던 점과, 이번 주 보도에서 메가스피드가 대중국 수출통제 대상 엔비디아 하드웨어 계약 **133억 달러**를 기록한 사실이 드러난 점을 대조하며 미국외교협회(CFR) 크리스 맥과이어 선임연구원의 "두 진술이 동시에 참일 수는 없다"는 비판을 전했다([TechCrunch 청문회 보도](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)).
 - **보안 인가 기억 상실과 중국 내 비감시 기기 접근**: 황 CEO는 자신이 현행 보안 인가(security clearance)를 갖고 있는지, 어떤 등급인지, 보안 인가 보유 중 혼외 관계를 의무 신고했는지조차 기억나지 않는다고 답했으며, 최소 한 차례 중국에서 비공개 엔비디아 사업 정보가 담긴 스마트폰과 PC에 중국 스파이 의혹을 받는 전 메가스피드 임원 앨리스 황이 **감시 없이 접근할 수 있었다**고 시인했다([미 하원 외교위 요약본](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee), [TechCrunch 청문회 보도](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)). 브라이언 매스트 하원 외교위원장은 "고의적 맹목(willful blindness)"이라고 직격했고, 존 물레나어 중국특위 위원장은 "엔비디아가 국가안보를 진지하게 여기지 않는다는 점이 명백하다"고 비판했으며, 마코 루비오 국무장관도 12월 2일 오전 "칩이 가지 말아야 할 곳에 갔다면 왜, 어떻게 갔는지 책임을 묻고 재발을 막아야 한다"고 가세했다([TechCrunch 청문회 보도](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)). 황 CEO는 곧바로 **12월 3일 미 상원 은행위원회 공개 청문회**에 선다([TechCrunch 청문회 보도](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)).
 
+**후속 확인(12월 2~4일):** 예정대로 12월 3일(현지시각) 미 상원 은행위원회 공개 청문회에 출석한 젠슨 황 CEO는 "유감스럽게도 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 믿는다"며 칩 우회 유출을 공개 선서 증언으로 처음 인정했다([TechPolicy.Press 녹취록](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/), [The Guardian](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china)). 그는 고객사의 고객 단계까지 칩 신원과 위치를 확인하는 자체 기술 **'플릿 인텔리전스(Fleet Intelligence)'**를 만들어 고객에게 적용하기 시작했으며 "칩 위치를 감시할 새 기술이 필요하다"고 증언했다. 상원 은행위는 청문회 말미에 하워드 러트닉 상무장관이 12월 17일 공개 청문회에 불출석할 경우 위원장이 소환장을 발부하도록 사전 승인하는 동의안을 통과시켰다([TechPolicy.Press 녹취록](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)). 앞서 2일 하원 외교위가 공개한 팀 테터 법무총괄 인터뷰 요약본에서는 엔비디아가 메가스피드·앨리스 황 네트워크 거래를 막고도 동남아 유통 OEM에는 판매 차단을 통보하지 않았을 수 있다는 점이 드러났고, 4일 하원 외교위·중국특위는 황 CEO의 1일 비공개 인터뷰 전체 녹취록("기억나지 않는다" 138회·"모른다" 122회)을 공개하며 연내 수출통제 법안 통과를 촉구했다([하원 외교위 테터 요약본](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee), [하원 외교위 황 녹취록 공개](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)). 공급사의 구두 해명이 끝나고 하드웨어 위치 검증과 의회 강제 조사로 넘어가는 흐름이 이 글의 진단대로 확인됐다. 이는 해석이다.
+
 ```mermaid
 flowchart TD
   A["2026년 12월 2일: 모델·공급사 자율 신뢰의 붕괴"] --> B1["독립 안전 평가: Gray Swan"]
@@ -124,12 +128,21 @@ flowchart TD
 ## 확인하지 못한 것
 
 - 미국 국가안보국(`nsa.gov`)의 12월 2일자 공동 성명 페이지는 취재 시점 접근 차단(HTTP 403)으로 직접 열람하지 못했고, 동일 공동 성명을 전문 게재한 미국 사이버보안인프라보안국(`cisa.gov`) 공식 원문과 Reuters(CNA) 보도를 대조해 문구와 사실관계를 확인했다.
-- 미 하원 외교위원회·중국특별위원회가 12월 1일 진행한 젠슨 황 엔비디아 CEO 비공개 청문회의 전체 속기록과 12월 2일 팀 테터(Tim Teter) 법무총괄 청문회 결과는 취재 시점 아직 공개되지 않았으며, 하원 외교위 공식 5대 요약 보도자료와 TechCrunch 보도를 기준으로 작성했다. 또한 메가스피드의 133억 달러 규모 엔비디아 하드웨어 계약 수치는 TechCrunch가 인용한 보도 내용을 통해 확인했으며 별도 원계약서는 열람하지 못했다.
+- 미 하원 외교위원회·중국특별위원회가 12월 1일 진행한 젠슨 황 엔비디아 CEO 비공개 청문회의 전체 속기록과 12월 2일 팀 테터(Tim Teter) 법무총괄 청문회 결과는 취재 시점 아직 공개되지 않았으며, 하원 외교위 공식 5대 요약 보도자료와 TechCrunch 보도를 기준으로 작성했다. 또한 메가스피드의 133억 달러 규모 엔비디아 하드웨어 계약 수치는 TechCrunch가 인용한 보도 내용을 통해 확인했으며 별도 원계약서는 열람하지 못했다. (12월 6일 갱신: 황 CEO 인터뷰 편집본 녹취록 전문은 12월 4일 공개됐고 테터 인터뷰는 12월 2일 하원 외교위 5대 요약본이 공개됐으나 테터 전체 녹취록은 아직 미공개다.)
 - AWS가 공개한 **Trainium3SR**의 정식 출시(GA) 일정과 시간당·토큰당 과금 단가, **AWS AI Factories** 온프레미스 클로드의 최소 계약 규모·도입 비용, 그리고 **Amazon Ergo**의 세부 벤치마크 전체 원표와 라이선스 허용 사용 정책(AUP) 조항 전문은 12월 2일 발표 페이지에서 전부 확인하지 못했다.
 - OpenAI **ChatGPT Wallet**의 한국을 포함한 미국 외 지역 출시 일정과 국내 카드사 제휴 계획은 12월 2일 OpenAI 공식 발표에 명시되지 않아 확인하지 못했다.
 - 본문 중 12월 1일 오후~2일의 네 사건을 '모델 내부 신뢰에서 외부 봉인 공학으로의 전환'으로 묶은 분석, AWS Greenlight와 Ergo 자체 호스팅 책임 고지를 모델 정렬 한계의 공식 인정으로 읽은 해석, Trainium3SR·구글 TPU 유통 확대를 단일 HBM GPU 종말의 신호로 본 평가, 그리고 한국의 망분리·결제 에이전트·암호 민첩성·반도체 대응 과제 제언은 확인된 1차 사실 위에 세운 이 글의 해석과 판단이다.
 
+## 갱신 기록
+
+- 2026-12-06: 12월 3일(현지시각) 젠슨 황 CEO 미 상원 은행위 공개 청문회 증언(칩 밀반입 공개 인정·'플릿 인텔리전스' 도입 시인·러트닉 상무장관 17일 불출석 시 소환장 사전 승인), 2일 하원 외교위 테터 인터뷰 요약본(OEM 판매 차단 미통보 시인), 4일 하원 황 인터뷰 녹취록 전문 공개 반영. 12월 4일 확인 일정 제거
+
 ## 출처
+
+- [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview — U.S. House Foreign Affairs Committee (2026-12-04)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
+- [Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee — U.S. House Foreign Affairs Committee (2026-12-02)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)
+- [Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee — TechPolicy.Press (2026-12-03)](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)
+- [Jensen Huang accused of having ‘sold out’ US during tense Senate hearing — The Guardian (2026-12-03)](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china)
 
 - [AWS and Anthropic bring Claude on-premises via AI Factories — Amazon / AWS (2026-12-02)](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
 - [Introducing Amazon Ergo: A fast, cost-effective open-weights model — Amazon Frontier Model Research (2026-12-01)](https://www.aboutamazon.com/amazon-ergo)
