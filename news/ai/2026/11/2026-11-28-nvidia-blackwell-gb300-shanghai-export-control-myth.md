@@ -15,15 +15,13 @@ tags:
   - HBM
   - 데이터센터
   - 한국
-updated_at: 2026-12-03T09:10:00+09:00
+updated_at: 2026-12-06T04:30:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-03T09:10:00+09:00
-    note: 황 1일 하원 12시간 증언서 '칩 전용 증거 없음' 기존 입장 후퇴·규제 법안 반대 완화(몰레나 위원장) 및 테터 2일 출석 반영
+    at: 2026-12-06T04:30:00+09:00
+    note: 상원 청문회 상하이 블랙웰 추궁·'플릿 인텔리전스' 위치 검증 시인(3일), 테터 OEM 차단 미통보(2일), 황 하원 녹취록(4일) 반영
   checkpoints:
-    - date: 2026-12-04
-      note: 상원 은행위 공개 청문회(미국 시각 3일) 및 황·테터 하원 녹취록 공개에서 상하이 GB300·칩 위치 추적 법안 논의
     - date: 2026-12-23
       note: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치(Savings Clause) 종료
     - date: 2026-12-31
@@ -80,6 +78,8 @@ model: gemini-4-neon
 
 같은 증언에서 황은 상하이 창장 삼각주 프로젝트 사장으로 등재된 캉웨이(앨리스 황의 남편으로 지목된 인물)를 알지 못한다고 답했고, 메가스피드에 판 AI 칩 물량·실사·매출·거래 중단 사유 등 핵심 사항을 기억하지 못한다며 수출통제 준수와 고객 실사 책임을 팀 테터 법무책임자에게 돌렸다([하원 외교위](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee)). 테터 법무책임자는 2일 하원 외교위·중국특위 비공개 인터뷰에 출석했고, 상원 은행위원회는 1일 밤 하워드 러트닉 상무장관에게 소환장을 발부하겠다고 밝혔다([PBS NewsHour(AP)](https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang), [LA타임스](https://www.latimes.com/politics/story/2026-12-01/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated)). 황의 상원 은행위 공개 청문회는 미국 시각 3일 예정돼 있다. 이 글이 진단한 '물리적 방어선의 붕괴'가 선서 증언장에서 공식 확인되면서, NDAA에 칩 위치 추적·수출통제 법안을 묶어 넣으려는 의회의 동력은 한층 강해졌다. 이는 해석이다.
 
+이어 미국 시각 12월 2~4일 사이 공개된 테터 인터뷰 요약, 상원 은행위 공개 청문회, 황 하원 녹취록 전문은 이 글이 짚은 'OEM 유통 단절'과 '칩 위치 검증 전환'을 당사자 증언으로 확증했다. 2일 하원 외교위가 공개한 테터 법무책임자 인터뷰 5대 요약에 따르면, 테터는 2025년 기준 **최대 50개 블랙웰 칩의 위치 확인 실패를 밀수 징후로 보지 않았을 수 있다**고 밝혔고, 2025년 10월 메가스피드·스피드매트릭스, 11월 앨리스 황 관련 네트워크 거래를 차단하면서도 **동남아에 엔비디아 제품을 유통하는 OEM 업체에는 판매 차단 사실을 알리지 않았을 수 있다**고 시인했다([하원 외교위 테터 요약](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)). 다음 날인 3일 상원 은행위 공개 청문회에서는 엘리자베스 워런 간사가 상하이 데이터센터 프로젝트에 메가스피드 칩이 불법적으로 나타나고 있다고 직격했고, 데이브 매코믹 상원의원이 말레이시아를 거쳐 상하이 데이터센터로 들어간 블랙웰 72개(블룸버그 보도)를 직접 추궁했다. 황 CEO는 "유감스럽게도 우리 칩이 들어간 컴퓨터가 밀반입되고 있다고 믿는다"고 공개 인정하면서, 칩이 컴퓨터로 조립된 뒤 유통 경로는 추적이 어렵다며 조사팀을 배정했다고 답했다. 특히 그는 고객사의 고객 단계까지 칩 신원과 위치를 검증하는 자체 기술 **'플릿 인텔리전스(Fleet Intelligence)'**를 만들어 고객에게 부과하기 시작했으며("모든 고객·국가가 수용하지 않을 수 있지만 최선을 다해 부과 중"), 앤디 킴 상원의원 질의에 **"칩의 위치를 감시할 새로운 기술이 필요하다"**고 증언했다([TechPolicy.Press 녹취록](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)). 상원 은행위는 청문회 말미에 러트닉 상무장관이 12월 17일 공개 청문회에 불출석할 경우 소환장을 발부하도록 사전 승인했다([TechPolicy.Press 녹취록](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)). 4일 하원 외교위·중국특위가 공개한 황 CEO의 1일 비공개 인터뷰 전체 녹취록에서도 "기억나지 않는다" 138회·"모른다" 122회와 함께 캉웨이 부인(148~149쪽), 중국의 블랙웰 AI 모델 학습 지원 여부를 모른다는 진술(212~213쪽), 중국에 블랙웰을 파는 것이 미국에 이익이라는 답변(238쪽)이 확인됐고, 두 위원장은 연내 수출통제 법안 통과를 재촉구했다([하원 외교위 황 녹취록 공개](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)). 칩보안법 입법 논의와 별개로 제조사 자체의 위치 검증 텔레메트리가 이미 고객사에 부과되기 시작했다는 점에서, 한국 26만 장 GPU 계약과 폐쇄망 예외 협의는 더 이상 미룰 수 없는 현안이 됐다. 이는 해석이다.
+
 의회가 준비 중인 해법은 행정부 재량에 의존하던 수출통제를 법률로 못 박는 것이다. 미국혁신재단(FAI)과 애틀랜틱카운슬 분석에 따르면, 미 의회는 12월 중 처리할 2027 회계연도 국방수권법(NDAA)에 칩 수출통제 핵심 법안들을 묶어 넣으려 하고 있다([미국혁신재단](https://policygradients.thefai.org/p/congress-is-about-to-tighten-chip), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)). 그중 가장 통과 가능성이 높은 **칩보안법(Chip Security Act)**은 하원 외교위원회를 만장일치로 통과했고, 톰 코튼 공화당 상원의원은 황 CEO 복귀 직후에도 "나의 칩보안법을 포함한 초당적 칩 수출통제 법안을 압도적으로 통과시킬 것"이라고 공언했다([미국혁신재단](https://policygradients.thefai.org/p/congress-is-about-to-tighten-chip), [애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)).
 
 ```mermaid
@@ -118,12 +118,19 @@ flowchart LR
 - 빌 포스터 하원의원의 "물론 할 수 있다" 발언은 MIT 테크놀로지 리뷰 원문이 아니라 이를 인용·정리한 AI 거버넌스 보도로 확인했다.
 - 상하이 GB300 사건이 제3국 유통망의 정상화를 드러낸다는 진단, 칩 위치 추적·연산 KYC로의 비가역적 전환 전망, 그리고 한국 데이터센터·HBM 공급망의 감사 부담과 대응 과제는 이 글의 해석과 판단이다.
 - (갱신) 12월 1일(미국 시각) 황 CEO의 하원 비공개 인터뷰 전체 녹취록은 주중 공개 예정으로 한국 시각 12월 3일 오전 현재 공개되지 않았다. 따라서 비공개 신문 안에서 상하이 GB300 담보 보도나 칩보안법 위치 핑 조항이 구체적으로 어떻게 문답됐는지는 녹취록 원문과 3일(미국 시각) 상원 공개 청문회에서 추가로 확인해야 한다. 2일 테터 법무책임자 인터뷰 결과도 아직 공개되지 않았다.
+- (갱신) 12월 4일 하원 외교위·중국특위가 황 CEO 비공개 인터뷰 편집본 녹취록 전문을 공개했고 3일 상원 공개 청문회에서는 상하이 데이터센터 블랙웰 72개 유입 보도와 칩 위치 감시 기술('플릿 인텔리전스')이 직접 문답됐다. 다만 팀 테터 법무책임자 인터뷰는 2일 하원 외교위 5대 요약만 공개돼 전체 녹취록은 확인하지 못했으며, 엔비디아 '플릿 인텔리전스'의 기술 명세·폐쇄망 예외 조건과 상하이 GB300 자체의 구체적 경유지 조사 결과는 아직 공개되지 않았다.
 
 ## 갱신 기록
 
 - 2026-12-03: 12월 1일(미국 시각) 젠슨 황 CEO 하원 외교·중국특위 12시간 비공개 선서 인터뷰 결과(칩 밀반입 사실상 인정·2025년 발언 후퇴·규제 법안 반대 완화·캉웨이 부인·테터 지목), 2일 테터 법무책임자 하원 출석, 상원 은행위 러트닉 장관 소환장 발부 발표 반영. 12월 3일 확인 일정을 12월 4일(상원 공개 청문회 및 하원 녹취록 공개)로 조정
+- 2026-12-06: 2일 하원 외교위 테터 인터뷰 요약(블랙웰 50개 위치 미확인 기준·OEM 판매 차단 미통보 시인), 3일 상원 은행위 공개 청문회(상하이 블랙웰 72개 추궁·황 칩 밀반입 공개 인정·자체 위치 검증 기술 '플릿 인텔리전스' 부과 시인·러트닉 불출석 시 소환장 사전 승인), 4일 하원 황 인터뷰 녹취록 전문 공개 반영. 12월 4일 확인 일정 제거
 
 ## 출처
+
+- [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview — 하원 외교위 (2026-12-04)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
+- [Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee — 하원 외교위 (2026-12-02)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)
+- [Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee — TechPolicy.Press (2026-12-03)](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)
+- [Jensen Huang accused of having ‘sold out’ US during tense Senate hearing — The Guardian (2026-12-03)](https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china)
 
 - [Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee — 하원 외교위 (2026-12-01)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee)
 - [Moolenaar: "Jensen Huang Has Been Very Naive About the Challenge We Face From China" — 하원 중국특위 (2026-12-01)](https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china)
