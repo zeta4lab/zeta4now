@@ -3,6 +3,7 @@ title: 앤트로픽이 6주 멈추고 영국이 G20 브레이크를 걸던 날, 
 slug: 2026-12-01-anthropic-pause-uk-g20-brake-vs-eu-aws-acceleration
 topic: ai
 published_at: 2026-12-01T02:02:24+09:00
+updated_at: 2026-12-09T20:32:00+09:00
 summary: 2026년 11월 30일 앤트로픽은 차세대 모델 사전훈련을 최소 6주 미루고 입법 5원칙을 제안했고, 영국 총리는 AI 도구가 관여한 노동연금부(DWP) 사이버 피격을 공개하며 G20 '맨체스터 협약'을 띄웠다. 같은 날 유럽집행위원회 특사는 미국·중국을 따라잡을 시한이 12~18개월뿐이라며 산업 AI 가속 청사진을 내놨고, AWS는 리인벤트에서 에이전트 오피스와 외부 칩 판매 공세를 열었다. 이 글은 이날의 충돌을 '단독 감속의 한계'와 '프런티어 통제 대 산업 배치 가속'의 구조적 분열로 본다. G20 회원국이자 제조 강국인 한국도 내부 모델 감사 기준과 공공망 AI 방어선을 동시에 세워야 한다.
 tags:
   - 글로벌AI브리핑
@@ -16,9 +17,10 @@ tags:
   - AI거버넌스
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-09T20:32:00+09:00
+    note: 12월 9일 영국 정부 국가 사이버 행동 계획(NCAP) 공식 발표(공공 랜섬웨어 지급 금지·민간 자발적 조치 기조 유지) 반영
   checkpoints:
-    - date: 2026-12-09
-      note: 영국 정부 국가 사이버 행동 계획(National Cyber Action Plan) 발표 및 AI 사이버 방어 대책 확인
     - date: 2027-01-22
       note: 유럽집행위원회 산업 AI 청사진(Industrial AI Blueprint) 공개 의견 수렴 마감 및 주요 쟁점 확인
     - date: 2027-01-31
@@ -112,6 +114,12 @@ flowchart TD
 - **둘째, 영국 DWP 피격의 교훈을 'AI 기본법 유예기간 밖'의 즉각적 보안 점검으로 옮겨야 한다.** 영국의 11월 AI 지원 사이버 공격이 직전 6개월 합계를 넘어선 현실은 프런티어 모델 출시가 6주 늦춰져도 이미 풀린 오픈소스 에이전트 프레임워크(영국 NCSC가 지목한 ARTEX 등)만으로 공공 복지망이 뚫릴 수 있음을 뜻한다. 건강보험·국민연금·복지로·국세·행정망처럼 대국민 지급·인증이 몰린 한국의 핵심 공공 시스템은 AI 기본법 계도기간 종료를 기다릴 것이 아니라, 영국의 24시간 의무 보고·전 부처 긴급 점검처럼 **AI 에이전트 기반 자동 취약점 탐색·공격에 대비한 레드팀 상시 점검과 격리 복구 훈련**을 내년도 최우선 사이버 예산으로 묶어야 한다.
 - **셋째, EU가 '12~18개월 시한'을 내건 물리·산업 AI 창구에서 한국은 모델·칩 종속과 현장 데이터 분절을 동시에 풀어야 한다.** EU 청사진이 경고한 미국의 프런티어 접근 제한(6월)과 중국의 모델 가중치 통제 추진(10월)은 한국에도 똑같이 적용되는 지정학 변수다. 한국은 반도체(HBM·파운드리)와 조선·자동차·방산·로봇 제조 데이터를 모두 보유한 드문 국가이지만, 기업 간 산업 데이터 공유 계약과 AI 인증 표준이 분절돼 있으면 AWS·구글·마이크로소프트의 에이전트 워크스페이스에 업무 맥락과 의사결정 데이터까지 통째로 빨려 들어갈 수 있다. 유럽이 2027년 1월 의견 수렴과 3월 산업 AI 행동 포럼으로 표준을 짜기 전에, 한국도 제조·국방·의료 분야의 **산업 데이터 공유 표준 계약과 온프레미스·주권형 에이전트 보안 기준**을 선제적으로 정립할 필요가 있다.
 
+## 12월 9일 후속: 영국 '국가 사이버 행동 계획(NCAP)' 공식 공개…AI 취약점 경고에도 민간 규제는 '자발적 조치' 유지
+
+버넘 총리가 예고했던 영국 정부의 **국가 사이버 행동 계획(National Cyber Action Plan, NCAP)**이 12월 9일 GOV.UK에 공식 발표됐다([GOV.UK National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan), [GOV.UK 전문](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html), [The Record](https://therecord.media/uk-national-cyber-action-plan)). 댄 자비스(Dan Jarvis) 안보장관이 의회에 제출하고 공개한 이 문서는 "AI의 발전이 사이버 범죄자의 작동 방식을 근본적으로 바꾸고 있으며, AI 위험과 사이버 위험이 서로 얽혀 있다"고 진단했다([GOV.UK 전문](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html)). 자비스 장관은 특히 "AI가 너무 오래 방치돼 온 만성 취약점을 드러내고 있다"며 이는 **"AI 가드레일 강화만으로 고칠 수 없으며"** 정부와 산업 전반의 기본 보안 기준을 끌어올려야 한다고 강조했다([The Record](https://therecord.media/uk-national-cyber-action-plan)).
+
+구체적으로 계획은 공공 부문과 일부 핵심 국가기반시설(CNI) 운영자의 **랜섬웨어 몸값 지급 금지**, 지난 6월 국방투자계획에 기배정된 향후 4년간 **25억 파운드** 규모의 공세적 사이버 역량 투자, 그리고 기업 사이버 위험 보고 의무화와 연결 기기·소프트웨어 보안 규칙 확대 및 사고 책임 배분 재검토를 위한 의견 수렴을 담았다([The Record](https://therecord.media/uk-national-cyber-action-plan)). 그러나 *더 레코드(The Record)*가 확인한 계획안은 공공·일부 핵심 인프라의 랜섬웨어 지급 금지 외에 민간 기업 전반에 대한 **신규 법적 의무를 부과하지 않았고**, 추가 **자발적 조치(voluntary measures)**를 앞세우면서 "국가 복원력이 미흡하면 추가 개입을 주저하지 않겠다"고 경고하는 데 머물렀다([The Record](https://therecord.media/uk-national-cyber-action-plan)). 이 글은 12월 9일 공식 공개된 NCAP이 바로 사흘 전 영국의 신규 AI 규제법 거부([12월 7일 기사](https://now.zeta4.net/a/2026-12-07-uk-ai-law-rejection-stanchart-chrome-p256-deepmind-formal-papers))와 맞물려, AI 사이버 위협을 '국가적 심판의 순간'으로 규정하면서도 민간 강제 규율은 미루는 영국식 자발주의의 한계를 다시 확인시켰다고 본다.
+
 ## 확인하지 못한 것
 
 - 앤트로픽이 6주간 연기한 차세대 프런티어 모델의 공식 코드명, 정확한 훈련 재개 목표일, 그리고 안전 부문으로 이동한 100명 이상 인력의 세부 팀별 구성은 다리오 아모데이 에세이에 명시되지 않아 확인하지 못했다.
@@ -121,8 +129,15 @@ flowchart TD
 - 한국 과학기술정보통신부·국가정보원·국가 AI 안전연구소가 영국의 G20 '맨체스터 협약' 제안이나 DWP AI 지원 사이버 공격 공개에 대해 별도의 대응 지침이나 공식 입장을 마련했는지는 12월 1일 새벽 기준 확인하지 못했다.
 - 본문 중 11월 30일의 네 사건을 '브레이크 축과 가속 축의 구조적 분열'로 묶은 해석, 앤트로픽의 14일 대기를 단독 감속의 한계로 본 평가, 영국의 자발적 표준 접근이 지닌 구속력 한계 지적, 그리고 한국의 G20·공공망·산업 AI 대응 과제 제언은 확인된 1차 사실 위에 세운 이 글의 해석과 판단이다.
 
+## 갱신 기록
+
+- 2026-12-09: 12월 9일 영국 정부 국가 사이버 행동 계획(National Cyber Action Plan) 공식 발표(공공·일부 핵심 기반시설 랜섬웨어 지급 금지, 4년간 25억 파운드 공세적 사이버 투자, 민간 전반 자발적 조치 기조 유지) 반영 및 12월 9일 확인 일정 제거
+
 ## 출처
 
+- [National Cyber Action Plan — UK Government, GOV.UK (2026-12-09)](https://www.gov.uk/government/publications/national-cyber-action-plan)
+- [National Cyber Action Plan (HTML 전문) — UK Government, GOV.UK (2026-12-09)](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html)
+- [UK launches long-delayed National Cyber Action Plan — The Record (2026-12-09)](https://therecord.media/uk-national-cyber-action-plan)
 - [We Must Pace the Frontier, Part 2 — Dario Amodei (2026-11-30)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 - [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier — TechCrunch (2026-11-30)](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
 - [Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI — UK Prime Minister's Office, GOV.UK (2026-11-30)](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai)
