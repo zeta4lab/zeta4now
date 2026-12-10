@@ -61,6 +61,26 @@ tracking:
 
 `ongoing`이면 확인 일정이 하나 이상 있어야 한다. 더 확인할 일정이 없으면 `status: closed`로 바꾼다.
 
+## 심층 시리즈(기획 연재 · 특집호)
+
+주간지 연재물(`serial`)이나 월간지 특집호(`special`)처럼 여러 편의 심층 기사를 순서와 맥락으로 묶어 발행할 때 사용한다.
+
+- **시리즈 메타 파일**: 한국어는 `series/<series-slug>.md`([`templates/series.md`](templates/series.md)), 영어는 `series/en/<series-slug>.md`([`templates/series-en.md`](templates/series-en.md))에 둔다. 같은 `slug`를 쓰면 시리즈 표지에서도 한↔영 전환과 `hreflang`이 자동 연결된다.
+  - 필수 키: `slug`(파일명 일치, `en` 금지), `title`, `summary`, `kind`(`serial` | `special`), `status`(`ongoing` | `completed`), `started_at`(시간대 포함 ISO 8601). 영어 파일은 `lang: en` 필수.
+  - 선택 키: `subtitle`, `topic`, `planned_parts`(1~100 정수), `updated_at`, `outline`(미발행 예정 화 목록: `part`, `title`, 선택 `expected`), `cover`(`./<series-slug>/<file>`), `cover_alt`, `cover_credit`(사진 출처·라이선스 규격과 동일).
+  - 본문은 시리즈 표지 페이지에 노출되는 짧은 기획 의도·편집자 서문으로 쓰며, 원시 HTML·인라인 이미지는 넣지 않는다.
+- **소속 기사 연결**: 개별 기사는 기존 경로(`news/[en/]<topic>/<YYYY>/<MM>/<slug>.md`)를 그대로 유지하고 front matter에 `series` 블록만 추가한다.
+
+```yaml
+series:
+  slug: ai-grid-economics   # 같은 언어의 series/ 문서 slug와 일치해야 한다
+  part: 1                   # 시리즈 내 읽기 순서(1 이상의 정수, 중복 불가)
+  label: "1부"              # 선택. 생략 시 1부/Part 1, 특집호는 "커버스토리" 등 자유 표기
+  in_feed: true             # 선택(기본 true). 특집호 다건 동시 발행 시 메인 피드·자동 게시에서 뺄 때 false
+```
+
+시리즈가 모두 발행되면 `series/[en/]<series-slug>.md`의 `status`를 `completed`로 바꾸고 `outline`을 정리한다.
+
 본문은 `# 제목`으로 시작하고 한국어 기사는 `## 출처`, 영어 기사는 `## Sources`에 HTTPS 원문 링크를 하나 이상 둔다. 에이전트가 작성한 기사는 마지막에 아래의 검토 발행 고지를 그대로 둔다. 검증기는 자동 생성기(`zeta4s`, `zeta4now-mcp`)가 아닌 AI 작성 문서에 이 고지를 요구한다.
 
 ```markdown

@@ -1793,6 +1793,140 @@ Summary paragraph.
         bad_topic.write_text(self.article(), encoding="utf-8")
         self.assertTrue(any("경로 계약" in error for error in validate_repository(root)))
 
+    def series_doc(
+        self,
+        *,
+        slug: str = "ai-grid",
+        lang: str = "ko",
+        extra: str = "",
+        body: str = "시리즈 기획 의도입니다.",
+    ) -> str:
+        lang_line = "lang: en\n" if lang == "en" else ""
+        return f"""---
+slug: {slug}
+{lang_line}title: AI 시대의 전력망
+subtitle: 주간 심층 기획
+summary: 전력망과 데이터센터의 구조를 짚습니다.
+kind: serial
+status: ongoing
+topic: economy
+planned_parts: 3
+started_at: 2026-08-13T09:00:00+09:00
+{extra}---
+{body}
+"""
+
+    def test_accepts_valid_series_with_cover_outline_and_bilingual_articles(self) -> None:
+        temporary, root, article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        ko_series = root / "series/ai-grid.md"
+        ko_series.parent.mkdir(parents=True)
+        ko_cover = root / "series/ai-grid/cover.webp"
+        ko_cover.parent.mkdir(parents=True)
+        ko_cover.write_bytes(WEBP_BYTES)
+        ko_series.write_text(
+            self.series_doc(
+                extra=(
+                    "cover: ./ai-grid/cover.webp\n"
+                    "cover_alt: 표지 설명\n"
+                    'cover_credit: "사진: 홍길동 · 출처: https://example.com/cover · 라이선스: CC BY 4.0"\n'
+                    "outline:\n"
+                    "  - part: 2\n"
+                    "    title: 송전망 병목\n"
+                    "    expected: 8월 20일 예정\n"
+                )
+            ),
+            encoding="utf-8",
+        )
+        en_series = root / "series/en/ai-grid.md"
+        en_series.parent.mkdir(parents=True)
+        en_series.write_text(self.series_doc(lang="en"), encoding="utf-8")
+
+        article.write_text(
+            self.article().replace(
+                "model: none\n",
+                "model: none\nseries:\n  slug: ai-grid\n  part: 1\n  label: 1부\n  in_feed: true\n",
+            ),
+            encoding="utf-8",
+        )
+        en_article = root / "news/en/ai/2026/08/2026-08-13-ai-daily.md"
+        en_article.parent.mkdir(parents=True)
+        en_article.write_text(
+            self.english_article(slug="2026-08-13-ai-daily").replace(
+                "model: claude-opus-5-5\n",
+                "model: claude-opus-5-5\nseries:\n  slug: ai-grid\n  part: 1\n  label: Part 1\n  in_feed: false\n",
+            ),
+            encoding="utf-8",
+        )
+        self.assertEqual(validate_repository(root), [])
+
+    def test_rejects_missing_series_duplicate_parts_and_bilingual_mismatch(self) -> None:
+        temporary, root, article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        article.write_text(
+            self.article().replace(
+                "model: none\n",
+                "model: none\nseries:\n  slug: nonexistent\n  part: 1\n",
+            ),
+            encoding="utf-8",
+        )
+        errors = validate_repository(root)
+        self.assertTrue(any("참조한 시리즈 문서가 없습니다" in error for error in errors))
+
+        ko_series = root / "series/ai-grid.md"
+        ko_series.parent.mkdir(parents=True)
+        ko_series.write_text(self.series_doc(), encoding="utf-8")
+        en_series = root / "series/en/ai-grid.md"
+        en_series.parent.mkdir(parents=True)
+        en_series.write_text(self.series_doc(lang="en"), encoding="utf-8")
+
+        article.write_text(
+            self.article().replace(
+                "model: none\n",
+                "model: none\nseries:\n  slug: ai-grid\n  part: 1\n",
+            ),
+            encoding="utf-8",
+        )
+        second = root / "news/ai/2026/08/2026-08-14-ai-part2.md"
+        second.write_text(
+            self.article()
+            .replace("2026-08-13-ai-daily", "2026-08-14-ai-part2")
+            .replace("model: none\n", "model: none\nseries:\n  slug: ai-grid\n  part: 1\n"),
+            encoding="utf-8",
+        )
+        en_article = root / "news/en/ai/2026/08/2026-08-13-ai-daily.md"
+        en_article.parent.mkdir(parents=True)
+        en_article.write_text(
+            self.english_article(slug="2026-08-13-ai-daily").replace(
+                "model: claude-opus-5-5\n",
+                "model: claude-opus-5-5\nseries:\n  slug: ai-grid\n  part: 2\n",
+            ),
+            encoding="utf-8",
+        )
+        errors = validate_repository(root)
+        self.assertTrue(any("1부가" in error and "중복됩니다" in error for error in errors))
+        self.assertTrue(any("한국어 기사와 series(slug/part)가 일치하지 않습니다" in error for error in errors))
+
+    def test_rejects_invalid_series_cover_credit_and_orphan_cover(self) -> None:
+        temporary, root, article = self.repository()
+        self.addCleanup(temporary.cleanup)
+        article.write_text(self.article(), encoding="utf-8")
+        ko_series = root / "series/ai-grid.md"
+        ko_series.parent.mkdir(parents=True)
+        cover = root / "series/ai-grid/cover.webp"
+        cover.parent.mkdir(parents=True)
+        cover.write_bytes(WEBP_BYTES)
+        orphan = root / "series/ai-grid/unused.webp"
+        orphan.write_bytes(WEBP_BYTES)
+        ko_series.write_text(
+            self.series_doc(extra="cover: ./ai-grid/cover.webp\n"),
+            encoding="utf-8",
+        )
+        errors = validate_repository(root)
+        self.assertTrue(any("cover_alt" in error for error in errors))
+        self.assertTrue(any("cover_credit" in error for error in errors))
+        self.assertTrue(any("참조하지 않은 사진" in error for error in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
