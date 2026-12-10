@@ -13,6 +13,10 @@ tags:
 summary: AKS 실전 이전 가이드 5회 연재의 2회. kubenet은 2028년 3월 31일 은퇴한다. 이전은 명령 한 줄이지만 되돌릴 수 없고 모든 노드풀이 동시에 다시 만들어진다. 전제 조건, 네트워크 정책 처리, IP 대역 설계, Cilium으로의 2단계 전환을 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-migration
+  part: 2
+  label: 2편
 ---
 
 # kubenet에서 Azure CNI Overlay로…되돌릴 수 없는 한 번의 명령, 전후에 확인할 것

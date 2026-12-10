@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 2회. 컨트롤 플레인(kube-apiserver, etcd, kube-scheduler, kube-controller-manager)과 노드(kubelet, 컨테이너 런타임, kube-proxy)의 역할을 정리하고, Deployment 하나를 적용했을 때 Pod이 실행되기까지의 순서를 kind 클러스터에서 직접 추적한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 2
+  label: 2편
 ---
 
 # kubectl apply 한 번에 부품 다섯 개가 움직인다…API 서버·etcd·스케줄러·컨트롤러·kubelet의 분업

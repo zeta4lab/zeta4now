@@ -13,6 +13,10 @@ tags:
 summary: AKS 실전 이전 가이드 5회 연재의 3회. AKS의 pod 관리 ID 애드온은 2025년 9월로 지원이 끝났다. 앱의 SDK 버전에 따라 병행 배포, 이전용 사이드카, 코드 수정 가운데 경로를 고르고, 페더레이션 자격 증명을 만들고, 기존 구성을 지우는 순서를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-migration
+  part: 3
+  label: 3편
 ---
 
 # pod 관리 ID에서 워크로드 ID로…지원 끝난 구성을 걷어내는 세 가지 경로

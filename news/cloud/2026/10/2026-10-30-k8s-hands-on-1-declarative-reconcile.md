@@ -10,6 +10,10 @@ tags:
 summary: Docker는 써 봤지만 쿠버네티스는 처음인 개발자를 위한 7회 실습 연재의 첫 편. 컨테이너가 늘어나면 생기는 문제, 선언형 설정과 조정 루프(reconciliation)라는 핵심 원리, 노트북에 kind로 실습 클러스터를 만드는 방법을 다룬다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 1
+  label: 1편
 ---
 
 # 쿠버네티스는 명령을 실행하지 않고 상태를 맞춘다…지운 Pod이 되살아나는 이유

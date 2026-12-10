@@ -17,6 +17,10 @@ tracking:
   checkpoints:
     - date: 2026-12-01
       note: Kubernetes 1.34 지원 종료(11월) 반영과 1.38 preview 출시 여부 확인
+series:
+  slug: aks-migration
+  part: 4
+  label: 4편
 ---
 
 # AKS 2027년 6월 강제 업그레이드 대비…취소도 롤백도 없는 업그레이드를 피하는 법

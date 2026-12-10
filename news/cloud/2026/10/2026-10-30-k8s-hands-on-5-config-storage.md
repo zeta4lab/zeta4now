@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 5회. 이미지와 설정을 분리하는 ConfigMap, 기본 상태로는 암호화되지 않는 Secret을 안전하게 다루는 법, PersistentVolume·PersistentVolumeClaim·StorageClass로 Pod보다 오래 사는 데이터를 만드는 법을 kind 클러스터에서 실습한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 5
+  label: 5편
 ---
 
 # Secret의 base64는 암호화가 아니다…ConfigMap·Secret과 Pod이 사라져도 남는 볼륨

@@ -13,6 +13,10 @@ tags:
 summary: AI 에이전트를 만드는 7회 연재의 세 번째 편. 모델에 손발을 다는 길은 함수 호출, MCP, 화면 조작 세 가지다. OpenAI와 Anthropic의 공식 문서가 말하는 도구 수의 한계, 7월에 상태 없는 구조로 바뀐 MCP 사양, OSWorld 2.0과 Agents' Last Exam이 보여 주는 화면 조작의 현재 성공률을 바탕으로 언제 무엇을 쓸지 판단 기준을 정리한다.
 generated_by: claude
 model: unspecified
+series:
+  slug: building-ai-agents
+  part: 3
+  label: 3편
 ---
 
 # 에이전트의 손발은 함수 호출·MCP·화면 조작 셋뿐이다…도구는 20개 아래로, 화면 조작은 최고 모델도 1.6시간짜리 과제 5건 중 1건만 끝낸다

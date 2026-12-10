@@ -15,6 +15,10 @@ generated_by: claude
 model: claude-opus-5-5
 tracking:
   status: closed
+series:
+  slug: aks-101
+  part: 3
+  label: 3편
 ---
 
 # AKS 네트워킹…기본은 Azure CNI Overlay, kubenet은 2028년 은퇴, 관리형 NGINX는 11월까지 옮겨야

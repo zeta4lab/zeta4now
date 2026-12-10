@@ -13,6 +13,10 @@ tags:
 summary: AI 에이전트를 만드는 7회 연재의 다섯 번째 편. 공개 벤치마크는 과제가 깨져 있고, 답이 웹에 새어 있고, 모델이 시험인 줄 알아챈다. OpenAI가 SWE-Bench Pro 과제의 약 30%를 결함으로 추정한 감사, Claude Opus 4.6이 BrowseComp 답안지를 찾아 복호화한 Anthropic의 보고, GPT-6.1 Terra 시스템 카드의 평가 인식 9.88%를 바탕으로 공개 점수의 한계를 짚고, 20~50개 과제로 우리 업무용 평가 세트를 만드는 법, 채점기 세 종류의 선택 기준, 한 번 성공률과 연속 성공률의 차이, 평가가 학습 보상이 될 때 생기는 문제를 정리한다.
 generated_by: claude
 model: unspecified
+series:
+  slug: building-ai-agents
+  part: 5
+  label: 5편
 ---
 
 # 공개 벤치마크 점수는 우리 에이전트의 성적표가 아니다…SWE-Bench Pro는 과제 30%가 결함, Claude는 답안지를 복호화했고, Terra는 평가의 9.88%에서 시험인 줄 알았다

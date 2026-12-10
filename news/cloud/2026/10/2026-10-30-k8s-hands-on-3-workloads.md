@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 3회. Pod·ReplicaSet·Deployment의 관계와 롤링 업데이트 설정, 일부러 잘못된 이미지로 배포한 뒤 롤백하는 실습, 그리고 Job·CronJob·StatefulSet·DaemonSet을 언제 쓰는지 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 3
+  label: 3편
 ---
 
 # Pod을 직접 만들지 마라…Deployment로 롤링 업데이트하고 잘못된 배포를 되돌리는 법

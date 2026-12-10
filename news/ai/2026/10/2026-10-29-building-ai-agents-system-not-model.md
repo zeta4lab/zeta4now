@@ -13,6 +13,10 @@ tags:
 summary: AI 에이전트를 만드는 7회 연재의 첫 편. 10월 26일 공개된 서베이 논문 'Work Agents'는 에이전트를 기반 모델, 실행 틀(harness), 상태가 남는 작업 공간의 결합으로 정리했다. ChatGPT Work, Claude Duet, GPT-6.1 Terra를 이 틀로 뜯어 보고, 에이전트를 만드는 사람이 차례로 내려야 할 결정을 정리한다.
 generated_by: claude
 model: unspecified
+series:
+  slug: building-ai-agents
+  part: 1
+  label: 1편
 ---
 
 # 에이전트는 모델이 아니라 시스템이다…ChatGPT Work·Claude Duet·GPT-6.1 Terra로 본 '모델·실행 틀·작업 공간' 3층 구조

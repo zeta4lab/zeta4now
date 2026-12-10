@@ -22,6 +22,10 @@ tracking:
   checkpoints:
     - date: 2026-12-01
       note: Azure Linux 2.0 이미지 삭제 시행 확인과 Microsoft 문서의 날짜 불일치(3월 31일, 10월 31일) 해소 여부
+series:
+  slug: aks-migration
+  part: 5
+  label: 5편
 ---
 
 # AKS 노드 OS 이전…Azure Linux 2.0은 10월 31일 이미지 삭제, Ubuntu 22.04는 2027년 6월 지원 종료

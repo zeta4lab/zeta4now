@@ -11,6 +11,10 @@ tags:
 summary: Azure Kubernetes Service(AKS)를 처음 쓰는 개발자를 위한 6회 연재의 첫 편. AKS가 대신 운영하는 부분과 사용자가 끝까지 책임지는 부분, Free·Standard·Premium 티어와 AKS Automatic의 차이, 버전 지원 정책과 2027년 6월부터 시작되는 강제 업그레이드를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-101
+  part: 1
+  label: 1편
 ---
 
 # AKS가 맡는 것과 내가 맡는 것…컨트롤 플레인은 Microsoft, 노드와 업그레이드 결정은 사용자

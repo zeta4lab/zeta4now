@@ -18,6 +18,10 @@ tracking:
   last_update:
     at: 2026-11-05T22:25:00+09:00
     note: 이미지 삭제 시행 미확인, Microsoft 문서의 삭제일 불일치(3월 31일, 10월 31일) 안내
+series:
+  slug: aks-101
+  part: 2
+  label: 2편
 ---
 
 # AKS 클러스터와 노드풀 만들기…시스템 풀 분리, 가용 영역, 노드 OS, 자동 확장
