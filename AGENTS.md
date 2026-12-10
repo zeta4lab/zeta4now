@@ -64,6 +64,7 @@ tracking:
 ## 심층 시리즈(기획 연재 · 특집호)
 
 주간지 연재물(`serial`)이나 월간지 특집호(`special`)처럼 여러 편의 심층 기사를 순서와 맥락으로 묶어 발행할 때 사용한다.
+시리즈 기획 발제부터 한·영 동시 집필, 표지·목차 갱신, 완결 처리까지의 상세 실무 절차는 공용 스킬 [`.agents/skills/zeta4now-series/SKILL.md`](.agents/skills/zeta4now-series/SKILL.md)를 따른다.
 
 - **시리즈 메타 파일**: 한국어는 `series/<series-slug>.md`([`templates/series.md`](templates/series.md)), 영어는 `series/en/<series-slug>.md`([`templates/series-en.md`](templates/series-en.md))에 둔다. 같은 `slug`를 쓰면 시리즈 표지에서도 한↔영 전환과 `hreflang`이 자동 연결된다.
   - 필수 키: `slug`(파일명 일치, `en` 금지), `title`, `summary`, `kind`(`serial` | `special`), `status`(`ongoing` | `completed`), `started_at`(시간대 포함 ISO 8601). 영어 파일은 `lang: en` 필수.
