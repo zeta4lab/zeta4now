@@ -14,6 +14,10 @@ tags:
 summary: "그래프 DB 벤더의 메시지가 2025~2026년 GraphRAG에서 '에이전트 메모리'로 옮겨갔지만 증거는 더 약하다. Zep과 Mem0의 논문은 그래프 변형이 전체 점수에서 앞서면서도 single-hop·multi-hop에서는 뒤지고 전체 컨텍스트 투입이 둘 다 이기는 결과를 담았고, 그래프는 지연 3배·토큰 2배를 요구했다. 두 회사는 서로의 LoCoMo 수치를 문제 삼았고 Zep은 84%를 75.14%로 정정했다. Letta는 대화 기록을 파일에 넣고 grep만 준 에이전트가 74.0%로 Mem0 그래프 변형 68.5%를 앞섰다고 보고했다. 2,400만 달러를 조달한 Mem0는 오픈소스에서 Neo4j·Memgraph·Kuzu·Neptune 드라이버 약 4,000줄을 제거했고, AWS·Anthropic의 메모리 서버와 Claude Code·Cursor는 그래프 DB를 쓰지 않는다. 그래프 DB 시리즈 2편."
 generated_by: claude
 model: claude-fable-5-1
+series:
+  slug: graph-db-reality
+  part: 2
+  label: 2편
 ---
 
 # 에이전트 메모리 최대 투자 Mem0, 오픈소스에서 그래프 DB 코드 4,000줄 삭제…파일과 grep만 쓴 에이전트가 74.0%로 그래프 메모리 68.5%를 이기고, Zep·Mem0는 벤치마크 수치를 놓고 공방

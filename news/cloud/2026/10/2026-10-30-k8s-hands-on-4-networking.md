@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 4회. 쿠버네티스 네트워크 모델, Service의 종류와 클러스터 DNS, 기능 추가가 멈춘 Ingress와 2026년 3월 지원이 끝난 Ingress NGINX, 그 대안인 Gateway API, 그리고 NetworkPolicy를 정리하고 서비스 두 개를 이름으로 연결하는 실습을 한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 4
+  label: 4편
 ---
 
 # Pod IP는 믿지 말고 Service 이름을 불러라…ClusterIP·DNS부터 Ingress 이후의 Gateway API까지

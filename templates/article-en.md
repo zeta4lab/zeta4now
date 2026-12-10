@@ -10,6 +10,12 @@ tags:
 summary: Google released Gemini 3.7 Flash, pushing enterprises to compete on cost by routing requests to models matched to task difficulty.
 generated_by: claude
 model: claude-opus-5-5
+# Optional: include only for articles belonging to a series or special issue.
+# series:
+#   slug: ai-grid-economics
+#   part: 1
+#   label: "Part 1"
+#   in_feed: true
 # Optional: include only for tracking stories with upcoming milestones.
 # updated_at: 2026-08-15T09:00:00+09:00
 # tracking:

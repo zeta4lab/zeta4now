@@ -13,6 +13,10 @@ tags:
 summary: AI 에이전트를 만드는 7회 연재의 두 번째 편. 에이전트는 한 과제에 모델을 수십 번 부르므로 100만 토큰당 가격보다 과제 하나를 끝내는 데 드는 돈과 시간이 중요하다. OpenAI·Anthropic·Inception의 공식 요금표, GPT-6.1 Terra의 '작업당 9분의 1' 주장, 디퓨전 모델 Mercury 3, 단계별 모델 라우팅 연구로 모델 고르는 기준을 정리한다.
 generated_by: claude
 model: unspecified
+series:
+  slug: building-ai-agents
+  part: 2
+  label: 2편
 ---
 
 # 에이전트의 두뇌는 토큰 단가가 아니라 '과제 1건 비용'으로 고른다…Terra·Opus 5.5·Mercury 3 요금표와 단계별 라우팅

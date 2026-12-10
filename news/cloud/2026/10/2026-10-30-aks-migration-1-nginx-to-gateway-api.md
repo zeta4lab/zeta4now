@@ -18,6 +18,10 @@ tracking:
   checkpoints:
     - date: 2026-12-01
       note: 관리형 NGINX 지원 종료(11월) 이후 기존 클러스터 처리에 대한 공식 안내 확인
+series:
+  slug: aks-migration
+  part: 1
+  label: 1편
 ---
 
 # AKS 관리형 NGINX에서 Gateway API로…11월 지원 종료 전 무중단 이전 절차

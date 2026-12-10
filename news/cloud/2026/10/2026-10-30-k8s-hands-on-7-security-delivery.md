@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 마지막 7회. RBAC와 ServiceAccount로 권한을 최소화하고 Pod Security Standards로 위험한 Pod을 막는 법, Helm과 Kustomize로 매니페스트를 패키징하고 Argo CD·Flux로 Git을 배포의 기준으로 삼는 GitOps를 정리한 뒤, 쿠버네티스를 고르지 않는 편이 나은 경우를 짚는다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 7
+  label: 7편
 ---
 
 # kubectl을 손에서 놓는 것이 마지막 단계다…RBAC·Pod 보안·Helm·GitOps, 그리고 쿠버네티스가 필요 없는 경우

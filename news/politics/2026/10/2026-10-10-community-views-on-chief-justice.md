@@ -12,6 +12,10 @@ tags:
 summary: 에펨코리아와 클리앙에서 9월부터 10월 9일까지 조희대 대법원장을 다룬 글을 살폈다. 재제청 갈등에서는 진영에 따라 평가가 정반대로 갈렸지만, 업무추진비 문제와 정치인의 과격한 발언에는 두 곳 모두 비판적이었다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: people-of-the-law
+  part: 4
+  label: 4편
 ---
 
 # 커뮤니티는 조희대를 어떻게 봤나…진영에선 갈렸고, 공금 앞에선 같았다

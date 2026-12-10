@@ -15,6 +15,10 @@ tags:
 summary: "측정 가능한 성과가 가장 자주 나오는 곳은 LLM과 무관한 그래프 ML이다. Wiz는 Amazon Neptune에 수천억 개 관계를 저장해 20여 리전에서 운영하고, 남아공 Capitec은 Memgraph로 하루 350만 건을 스코어링하며, Delivery Hero는 Neptune으로 차단 사기를 32% 늘렸다. 반면 Spotify(+46%), Pinterest(+2.5%) 같은 웹스케일 추천 GNN은 상용 그래프 DB가 아닌 자체 그래프 컴퓨트 위에서 돌고, Revolut과 카카오뱅크는 그래프 없이 사기 탐지 성과를 냈다. 시장은 양극화됐다. Neo4j는 ARR 2억 달러를 넘겼지만 IPO는 없고, TigerGraph는 인원을 70% 줄였으며, Kuzu는 Apple 인수 뒤 저장소가 아카이브됐다. PostgreSQL 19와 Spanner, Oracle은 그래프 질의를 범용 DB 기능으로 흡수하고 있다. 그래프 DB 시리즈 3편(끝)."
 generated_by: claude
 model: claude-fable-5-1
+series:
+  slug: graph-db-reality
+  part: 3
+  label: 3편
 ---
 
 # 그래프 DB가 값을 한 곳은 사기 탐지와 클라우드 보안…Wiz는 Neptune에 수천억 관계, Capitec은 하루 350만 건, 그러나 TigerGraph 430→130명·Kuzu는 Apple 인수 뒤 아카이브, PostgreSQL 19가 그래프 질의를 흡수

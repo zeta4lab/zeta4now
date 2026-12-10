@@ -10,6 +10,10 @@ tags:
 summary: 「쿠버네티스 손으로 익히기」 6회. requests와 limits가 스케줄링과 OOMKilled에 미치는 영향, liveness·readiness·startup probe의 차이, metrics-server와 HPA로 하는 자동 확장을 정리하고, 일부러 세 가지 방식으로 고장 낸 Pod을 get→describe→logs 순서로 진단한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: k8s-hands-on
+  part: 6
+  label: 6편
 ---
 
 # Pending·CrashLoopBackOff·ImagePullBackOff를 고치는 순서…자원 요청량, 헬스 체크, 자동 확장까지

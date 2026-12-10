@@ -13,6 +13,10 @@ tags:
 summary: AKS 입문 6회 연재의 4회. 사람의 클러스터 접근(Entra ID와 Azure RBAC, 로컬 계정 끄기), 클러스터와 kubelet의 관리 ID, pod가 Azure 자원에 접근하는 워크로드 ID, Key Vault 시크릿, 배포 안전장치와 Defender for Containers, 노드 OS 보안 패치를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-101
+  part: 4
+  label: 4편
 ---
 
 # AKS ID와 보안…로컬 계정을 끄고 Entra ID로, pod 인증은 워크로드 ID로, 시크릿은 Key Vault로

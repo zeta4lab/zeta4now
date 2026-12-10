@@ -13,6 +13,10 @@ tags:
 summary: AKS 입문 6회 연재의 마지막 회. Managed Prometheus와 Container Insights의 로그 비용 조절, maxSurge·드레인 시간으로 무중단 업그레이드 하기, 2027년 6월부터의 강제 업그레이드 대비, 비용 분석 애드온·Spot·클러스터 정지, Azure Backup으로 워크로드 백업하기를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-101
+  part: 6
+  label: 6편
 ---
 
 # AKS 운영과 비용…로그 비용 조절, 무중단 업그레이드, 비용 분석, 백업까지

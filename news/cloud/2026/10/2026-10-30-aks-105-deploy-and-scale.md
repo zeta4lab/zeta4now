@@ -13,6 +13,10 @@ tags:
 summary: AKS 입문 6회 연재의 5회. ACR에서 이미지를 받는 원리, HPA·KEDA·VPA를 언제 어떻게 섞어 쓰는지, Flux 기반 GitOps와 Automated Deployments, Azure Disk·Files CSI 스토리지, GPU 노드풀과 KAITO를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+series:
+  slug: aks-101
+  part: 5
+  label: 5편
 ---
 
 # AKS 앱 배포와 확장…ACR 연결부터 HPA·KEDA·VPA, GitOps, 스토리지와 GPU까지

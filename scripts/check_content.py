@@ -20,6 +20,10 @@ ARTICLE_PATH_RE = re.compile(
     r"^news/(?:(?P<lang>en)/)?(?P<topic>(?!en/)[^/]+)/(?P<year>[1-9]\d{3})/"
     r"(?P<month>0[1-9]|1[0-2])/(?P<slug>[^/]+)\.md$"
 )
+SERIES_PATH_RE = re.compile(
+    r"^series/(?:(?P<lang>en)/)?(?P<slug>(?!en$)[^/]+)\.md$"
+)
+SERIES_SLUG_RE = re.compile(r"^[a-z0-9가-힣][a-z0-9가-힣_-]{0,179}$")
 FRONTMATTER_RE = re.compile(r"\A---\r?\n([\s\S]*?)\r?\n---\r?\n")
 ATTRIBUTION_TEXT_RE = re.compile(
     r"^사진:\s*(.*?)\s*·\s*출처:\s*(https://\S+)\s*·\s*라이선스:\s*(.*?)$",
@@ -964,6 +968,30 @@ def inspect_image_content(candidate: Path) -> tuple[str | None, bool]:
 TRACKING_STATUSES = {"ongoing", "closed"}
 MAX_TRACKING_CHECKPOINTS = 20
 MAX_TRACKING_NOTE_LENGTH = 120
+SERIES_KINDS = {"serial", "special"}
+SERIES_STATUSES = {"ongoing", "completed"}
+MAX_SERIES_OUTLINE = 50
+MAX_SERIES_SUBTITLE_LENGTH = 120
+MAX_SERIES_LABEL_LENGTH = 40
+MAX_SERIES_OUTLINE_TITLE_LENGTH = 120
+MAX_SERIES_OUTLINE_EXPECTED_LENGTH = 60
+SERIES_FRONTMATTER_KEYS = {
+    "slug",
+    "lang",
+    "title",
+    "subtitle",
+    "summary",
+    "kind",
+    "status",
+    "topic",
+    "planned_parts",
+    "cover",
+    "cover_alt",
+    "cover_credit",
+    "started_at",
+    "updated_at",
+    "outline",
+}
 
 
 def checkpoint_date(value: object) -> date | None:
@@ -1075,11 +1103,315 @@ def validate_tracking(
     return errors
 
 
+def validate_article_series(
+    name: str,
+    series: object,
+) -> tuple[list[str], tuple[str, int] | None]:
+    """기사 front matter의 series 참조(slug, part, label, in_feed)를 검사한다."""
+    if not isinstance(series, dict):
+        return [f"{name}: front matter series는 mapping이어야 합니다"], None
+    errors: list[str] = []
+    unknown = set(series) - {"slug", "part", "label", "in_feed"}
+    if unknown:
+        errors.append(
+            f"{name}: front matter series에 알 수 없는 키가 있습니다: "
+            + ", ".join(sorted(map(str, unknown)))
+        )
+    series_slug = series.get("slug")
+    if (
+        not isinstance(series_slug, str)
+        or not series_slug.strip()
+        or series_slug == "en"
+        or not SERIES_SLUG_RE.fullmatch(series_slug)
+    ):
+        errors.append(f"{name}: front matter series.slug 형식이 올바르지 않습니다")
+        series_slug = None
+    part = series.get("part")
+    if not isinstance(part, int) or isinstance(part, bool) or part < 1 or part > 1000:
+        errors.append(f"{name}: front matter series.part는 1 이상의 정수여야 합니다")
+        part = None
+    if "label" in series:
+        label = series["label"]
+        if not isinstance(label, str) or not label.strip():
+            errors.append(f"{name}: front matter series.label은 비어 있지 않은 문자열이어야 합니다")
+        elif len(label.strip()) > MAX_SERIES_LABEL_LENGTH:
+            errors.append(
+                f"{name}: front matter series.label은 {MAX_SERIES_LABEL_LENGTH}자를 넘을 수 없습니다"
+            )
+    if "in_feed" in series and not isinstance(series["in_feed"], bool):
+        errors.append(f"{name}: front matter series.in_feed는 boolean이어야 합니다")
+    ref = (series_slug, part) if series_slug is not None and part is not None else None
+    return errors, ref
+
+
+def validate_series_body(markdown: str) -> list[str]:
+    """시리즈 서문 본문에 원시 HTML, 잘못된 링크, 인라인 이미지가 없는지 검사한다."""
+    tokens = COMMONMARK.parse(markdown)
+    if contains_html(tokens):
+        return ["원시 HTML은 허용하지 않습니다"]
+    if any(
+        token.type == "image"
+        for parent in tokens
+        for token in (parent.children or [])
+    ):
+        return ["시리즈 서문에는 인라인 이미지를 넣을 수 없으며 표지는 front matter cover로 지정해야 합니다"]
+    if any(
+        token.type == "link_open"
+        and not valid_article_link(str(token.attrGet("href") or ""))
+        for parent in tokens
+        for token in (parent.children or [])
+    ):
+        return ["링크는 문서 내부 앵커 또는 유효한 HTTPS URL이어야 합니다"]
+    if has_invalid_bare_link(tokens):
+        return ["bare 외부 URL과 이메일 주소는 허용하지 않으며 HTTPS 링크를 사용해야 합니다"]
+    return []
+
+
+def validate_series_doc(
+    root: Path,
+    series_file: Path,
+    referenced_series_images: set[Path] | None = None,
+    valid_series: dict[tuple[str, str], str] | None = None,
+) -> list[str]:
+    errors: list[str] = []
+    name = relative_name(root, series_file)
+    path_match = SERIES_PATH_RE.fullmatch(name)
+    if not path_match:
+        return [f"{name}: 시리즈 경로 계약을 따르지 않습니다"]
+    path_lang = path_match.group("lang") or "ko"
+    path_slug = path_match.group("slug")
+    if series_file.is_symlink():
+        return [f"{name}: 시리즈 심볼릭 링크는 허용하지 않습니다"]
+    if series_file.stat().st_size > MAX_MARKDOWN_BYTES:
+        return [f"{name}: Markdown 크기가 {MAX_MARKDOWN_BYTES}바이트를 초과합니다"]
+
+    try:
+        markdown = series_file.read_text(encoding="utf-8")
+    except UnicodeDecodeError:
+        return [f"{name}: Markdown은 UTF-8이어야 합니다"]
+    frontmatter_match = FRONTMATTER_RE.match(markdown)
+    if not frontmatter_match:
+        return [f"{name}: 시리즈 문서는 front matter가 필요합니다"]
+    try:
+        metadata = yaml.safe_load(frontmatter_match.group(1))
+    except (yaml.YAMLError, ValueError):
+        return [f"{name}: front matter YAML이 올바르지 않습니다"]
+    if not isinstance(metadata, dict):
+        return [f"{name}: front matter는 mapping이어야 합니다"]
+
+    unknown = set(metadata) - SERIES_FRONTMATTER_KEYS
+    if unknown:
+        errors.append(
+            f"{name}: front matter에 알 수 없는 키가 있습니다: "
+            + ", ".join(sorted(map(str, unknown)))
+        )
+
+    slug = metadata.get("slug")
+    if (
+        not isinstance(slug, str)
+        or slug == "en"
+        or not SERIES_SLUG_RE.fullmatch(slug)
+    ):
+        errors.append(f"{name}: front matter slug 형식이 올바르지 않습니다")
+    elif slug != path_slug:
+        errors.append(f"{name}: front matter slug와 파일명이 일치하지 않습니다")
+    elif valid_series is not None:
+        key = (path_lang, slug)
+        previous = valid_series.setdefault(key, name)
+        if previous != name:
+            errors.append(f"{name}: 시리즈 slug가 {previous} 문서와 중복됩니다: {slug}")
+
+    if path_lang == "en":
+        if metadata.get("lang") != "en":
+            errors.append(
+                f"{name}: 영어 시리즈(series/en/...)는 front matter lang: en이 필요합니다"
+            )
+    elif "lang" in metadata and metadata.get("lang") != "ko":
+        errors.append(
+            f"{name}: 한국어 시리즈의 front matter lang은 생략하거나 ko여야 합니다"
+        )
+
+    for field in ("title", "summary"):
+        if not isinstance(metadata.get(field), str) or not metadata[field].strip():
+            errors.append(f"{name}: front matter {field} 값이 필요합니다")
+
+    if "subtitle" in metadata and metadata["subtitle"] is not None:
+        subtitle = metadata["subtitle"]
+        if not isinstance(subtitle, str) or not subtitle.strip():
+            errors.append(f"{name}: front matter subtitle은 비어 있지 않은 문자열이어야 합니다")
+        elif len(subtitle.strip()) > MAX_SERIES_SUBTITLE_LENGTH:
+            errors.append(
+                f"{name}: front matter subtitle은 {MAX_SERIES_SUBTITLE_LENGTH}자를 넘을 수 없습니다"
+            )
+
+    kind = metadata.get("kind")
+    if kind not in SERIES_KINDS:
+        errors.append(f"{name}: front matter kind는 serial 또는 special이어야 합니다")
+
+    status = metadata.get("status")
+    if status not in SERIES_STATUSES:
+        errors.append(
+            f"{name}: front matter status는 ongoing 또는 completed여야 합니다"
+        )
+
+    if "topic" in metadata and metadata["topic"] is not None:
+        topic = metadata["topic"]
+        if (
+            not isinstance(topic, str)
+            or topic == "en"
+            or not re.fullmatch(r"[a-z0-9가-힣][a-z0-9가-힣_-]*", topic)
+        ):
+            errors.append(f"{name}: front matter topic 형식이 올바르지 않습니다")
+
+    if "planned_parts" in metadata and metadata["planned_parts"] is not None:
+        planned = metadata["planned_parts"]
+        if not isinstance(planned, int) or isinstance(planned, bool) or planned < 1 or planned > 100:
+            errors.append(
+                f"{name}: front matter planned_parts는 1~100 사이의 정수여야 합니다"
+            )
+
+    started_at = metadata.get("started_at")
+    started = aware_datetime(started_at)
+    if started is None:
+        errors.append(
+            f"{name}: front matter started_at은 시간대가 있는 ISO 8601이어야 합니다"
+        )
+
+    updated_at = metadata.get("updated_at")
+    updated = aware_datetime(updated_at) if updated_at is not None else None
+    if updated_at is not None and updated is None:
+        errors.append(
+            f"{name}: front matter updated_at은 시간대가 있는 ISO 8601이어야 합니다"
+        )
+    if started and updated and updated < started:
+        errors.append(
+            f"{name}: front matter updated_at은 started_at보다 앞설 수 없습니다"
+        )
+
+    if "outline" in metadata and metadata["outline"] is not None:
+        outline = metadata["outline"]
+        if not isinstance(outline, list):
+            errors.append(f"{name}: front matter outline은 목록이어야 합니다")
+        elif len(outline) > MAX_SERIES_OUTLINE:
+            errors.append(
+                f"{name}: front matter outline은 {MAX_SERIES_OUTLINE}개를 넘을 수 없습니다"
+            )
+        else:
+            seen_outline_parts: set[int] = set()
+            for index, item in enumerate(outline, start=1):
+                item_label = f"{name}: outline {index}번째 항목"
+                if not isinstance(item, dict):
+                    errors.append(f"{item_label}은 mapping이어야 합니다")
+                    continue
+                extra_keys = set(item) - {"part", "title", "expected"}
+                if extra_keys:
+                    errors.append(
+                        f"{item_label}에 알 수 없는 키가 있습니다: "
+                        + ", ".join(sorted(map(str, extra_keys)))
+                    )
+                item_part = item.get("part")
+                if (
+                    not isinstance(item_part, int)
+                    or isinstance(item_part, bool)
+                    or item_part < 1
+                    or item_part > 1000
+                ):
+                    errors.append(f"{item_label}의 part는 1 이상의 정수여야 합니다")
+                elif item_part in seen_outline_parts:
+                    errors.append(f"{item_label}의 part({item_part})가 중복됩니다")
+                else:
+                    seen_outline_parts.add(item_part)
+                item_title = item.get("title")
+                if not isinstance(item_title, str) or not item_title.strip():
+                    errors.append(f"{item_label}의 title 값이 필요합니다")
+                elif len(item_title.strip()) > MAX_SERIES_OUTLINE_TITLE_LENGTH:
+                    errors.append(
+                        f"{item_label}의 title은 {MAX_SERIES_OUTLINE_TITLE_LENGTH}자를 넘을 수 없습니다"
+                    )
+                if "expected" in item and item["expected"] is not None:
+                    expected = item["expected"]
+                    if not isinstance(expected, str) or not expected.strip():
+                        errors.append(f"{item_label}의 expected는 비어 있지 않은 문자열이어야 합니다")
+                    elif len(expected.strip()) > MAX_SERIES_OUTLINE_EXPECTED_LENGTH:
+                        errors.append(
+                            f"{item_label}의 expected는 {MAX_SERIES_OUTLINE_EXPECTED_LENGTH}자를 넘을 수 없습니다"
+                        )
+
+    cover = metadata.get("cover")
+    if cover is not None:
+        if not isinstance(cover, str) or not cover.strip():
+            errors.append(f"{name}: front matter cover는 문자열이어야 합니다")
+        else:
+            raw_cover = cover.strip()
+            if (
+                any(character.isspace() for character in raw_cover)
+                or any(marker in raw_cover for marker in ("?", "#"))
+                or re.search(r"%(?![0-9A-Fa-f]{2})", raw_cover)
+            ):
+                errors.append(
+                    f"{name}: 표지 경로에 공백, 쿼리, 프래그먼트 또는 잘못된 인코딩을 사용할 수 없습니다"
+                )
+            else:
+                try:
+                    decoded = unquote(raw_cover, encoding="utf-8", errors="strict")
+                except UnicodeDecodeError:
+                    errors.append(
+                        f"{name}: 표지 경로는 올바른 UTF-8 percent encoding을 사용해야 합니다"
+                    )
+                    decoded = ""
+                if decoded:
+                    parts = decoded.split("/")
+                    if (
+                        len(parts) != 3
+                        or parts[:2] != [".", path_slug]
+                        or not parts[-1]
+                        or "\\" in decoded
+                        or "\0" in decoded
+                    ):
+                        errors.append(
+                            f"{name}: 표지 경로는 ./{path_slug}/<file> 형식이어야 합니다"
+                        )
+                    else:
+                        image = series_file.parent / path_slug / parts[-1]
+                        if referenced_series_images is not None:
+                            referenced_series_images.add(image)
+                        if image.suffix.lower() not in ALLOWED_IMAGE_EXTENSIONS:
+                            errors.append(
+                                f"{name}: 표지 형식은 webp, jpg, jpeg 또는 png여야 합니다"
+                            )
+                        elif not image.is_file() or image.is_symlink():
+                            errors.append(
+                                f"{name}: 참조한 표지 파일이 없거나 심볼릭 링크입니다: {decoded}"
+                            )
+                        elif not is_valid_image_file(image):
+                            errors.append(
+                                f"{relative_name(root, image)}: 확장자와 일치하는 유효한 사진 파일이 아닙니다"
+                            )
+        cover_alt = metadata.get("cover_alt")
+        if not isinstance(cover_alt, str) or not cover_alt.strip():
+            errors.append(f"{name}: cover를 지정하면 cover_alt 대체 텍스트가 필요합니다")
+        cover_credit = metadata.get("cover_credit")
+        pattern = ATTRIBUTION_TEXT_RE_EN if path_lang == "en" else ATTRIBUTION_TEXT_RE
+        if not isinstance(cover_credit, str) or not pattern.fullmatch(cover_credit.strip()):
+            errors.append(
+                f"{name}: cover를 지정하면 cover_credit에 제작자·HTTPS 출처·라이선스를 표시해야 합니다"
+            )
+    elif metadata.get("cover_alt") is not None or metadata.get("cover_credit") is not None:
+        errors.append(f"{name}: cover 없이 cover_alt 또는 cover_credit만 지정할 수 없습니다")
+
+    body = markdown[frontmatter_match.end() :]
+    for body_error in validate_series_body(body):
+        errors.append(f"{name}: {body_error}")
+
+    return errors
+
+
 def validate_article(
     root: Path,
     article: Path,
     referenced_images: set[Path] | None = None,
     seen_slugs: dict[str, str] | None = None,
+    article_series_refs: list[tuple[str, str, str, str, int]] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     name = relative_name(root, article)
@@ -1173,6 +1505,13 @@ def validate_article(
             errors.extend(
                 validate_tracking(name, metadata["tracking"], published, updated)
             )
+        if "series" in metadata and metadata["series"] is not None:
+            series_errors, series_ref = validate_article_series(name, metadata["series"])
+            errors.extend(series_errors)
+            if series_ref is not None and article_series_refs is not None:
+                article_series_refs.append(
+                    (name, path_lang, slug or path_match.group("slug"), series_ref[0], series_ref[1])
+                )
     if slug != path_match.group("slug"):
         errors.append(f"{name}: front matter slug와 파일명이 일치하지 않습니다")
     elif seen_slugs is not None:
@@ -1267,17 +1606,17 @@ def validate_repository(root: Path, base: Path | None = None) -> list[str]:
     news = root / "news"
     if not news.is_dir() or news.is_symlink():
         return ["news 디렉터리가 없거나 심볼릭 링크입니다"]
-    previously_published_images = (
-        {
-            existing.relative_to(base)
-            for existing in (base / "news").rglob("*")
-            if existing.is_file()
-            and not existing.is_symlink()
-            and existing.suffix.lower() in ALLOWED_IMAGE_EXTENSIONS
-        }
-        if base and (base / "news").is_dir()
-        else set()
-    )
+    previously_published_images: set[Path] = set()
+    if base:
+        for base_dir in (base / "news", base / "series"):
+            if base_dir.is_dir():
+                for existing in base_dir.rglob("*"):
+                    if (
+                        existing.is_file()
+                        and not existing.is_symlink()
+                        and existing.suffix.lower() in ALLOWED_IMAGE_EXTENSIONS
+                    ):
+                        previously_published_images.add(existing.relative_to(base))
 
     for candidate in root.rglob("*"):
         relative = candidate.relative_to(root)
@@ -1314,13 +1653,114 @@ def validate_repository(root: Path, base: Path | None = None) -> list[str]:
 
     referenced_images: set[Path] = set()
     seen_slugs: dict[str, str] = {}
+    article_series_refs: list[tuple[str, str, str, str, int]] = []
     for article in news.rglob("*"):
         if article.suffix.lower() != ".md":
             continue
         if article.is_file() and not article.is_symlink():
             errors.extend(
-                validate_article(root, article, referenced_images, seen_slugs)
+                validate_article(
+                    root,
+                    article,
+                    referenced_images,
+                    seen_slugs,
+                    article_series_refs,
+                )
             )
+
+    referenced_series_images: set[Path] = set()
+    valid_series: dict[tuple[str, str], str] = {}
+    series_dir = root / "series"
+    if series_dir.is_symlink():
+        errors.append("series 디렉터리는 심볼릭 링크일 수 없습니다")
+    elif series_dir.exists() and not series_dir.is_dir():
+        errors.append("series 경로는 디렉터리여야 합니다")
+    elif series_dir.is_dir():
+        for series_file in series_dir.rglob("*"):
+            if series_file.suffix.lower() != ".md":
+                continue
+            if series_file.is_file() and not series_file.is_symlink():
+                errors.extend(
+                    validate_series_doc(
+                        root,
+                        series_file,
+                        referenced_series_images,
+                        valid_series,
+                    )
+                )
+        for candidate in series_dir.rglob("*"):
+            if candidate.is_symlink():
+                errors.append(
+                    f"{relative_name(root, candidate)}: 심볼릭 링크는 허용하지 않습니다"
+                )
+                continue
+            if not candidate.is_file():
+                continue
+            suffix = candidate.suffix.lower()
+            if suffix == ".md" or is_video_file(candidate):
+                continue
+            if suffix in ALLOWED_IMAGE_EXTENSIONS:
+                media_parts = candidate.relative_to(series_dir).parts
+                valid_media_depth = (
+                    (len(media_parts) == 2 and media_parts[0] != "en")
+                    or (
+                        len(media_parts) == 3
+                        and media_parts[0] == "en"
+                        and media_parts[1] != "en"
+                    )
+                )
+                if not valid_media_depth:
+                    errors.append(
+                        f"{relative_name(root, candidate)}: 표지 사진은 시리즈 slug와 같은 이름의 디렉터리 바로 아래에 저장해야 합니다"
+                    )
+                    continue
+                if not is_valid_image_file(candidate):
+                    errors.append(
+                        f"{relative_name(root, candidate)}: 확장자와 일치하는 유효한 사진 파일이 아닙니다"
+                    )
+                series_doc = candidate.parent.parent / f"{candidate.parent.name}.md"
+                if not series_doc.is_file():
+                    errors.append(
+                        f"{relative_name(root, candidate)}: 대응하는 시리즈 파일이 없습니다"
+                    )
+                elif (
+                    candidate not in referenced_series_images
+                    and candidate.relative_to(root) not in previously_published_images
+                ):
+                    errors.append(
+                        f"{relative_name(root, candidate)}: 대응하는 시리즈에서 참조하지 않은 사진입니다"
+                    )
+            else:
+                errors.append(
+                    f"{relative_name(root, candidate)}: 시리즈 미디어 디렉터리에는 webp, jpg, jpeg 또는 png만 저장할 수 있습니다"
+                )
+
+    seen_series_parts: dict[tuple[str, str, int], str] = {}
+    article_series_by_slug: dict[str, dict[str, tuple[str, int, str]]] = {}
+    for article_name, article_lang, article_slug, series_slug, part in article_series_refs:
+        if (article_lang, series_slug) not in valid_series:
+            errors.append(
+                f"{article_name}: 참조한 시리즈 문서가 없습니다: series/{'en/' if article_lang == 'en' else ''}{series_slug}.md"
+            )
+        part_key = (article_lang, series_slug, part)
+        previous = seen_series_parts.setdefault(part_key, article_name)
+        if previous != article_name:
+            errors.append(
+                f"{article_name}: 시리즈 '{series_slug}'의 {part}부가 {previous} 문서와 중복됩니다"
+            )
+        article_series_by_slug.setdefault(article_slug, {})[article_lang] = (
+            series_slug,
+            part,
+            article_name,
+        )
+    for lang_map in article_series_by_slug.values():
+        if "ko" in lang_map and "en" in lang_map:
+            ko_slug, ko_part, _ko_name = lang_map["ko"]
+            en_slug, en_part, en_name = lang_map["en"]
+            if (ko_slug, ko_part) != (en_slug, en_part):
+                errors.append(
+                    f"{en_name}: 같은 slug의 한국어 기사와 series(slug/part)가 일치하지 않습니다"
+                )
 
     for candidate in news.rglob("*"):
         if candidate.is_symlink():
@@ -1374,22 +1814,22 @@ def validate_repository(root: Path, base: Path | None = None) -> list[str]:
 
 def validate_immutable_media(base: Path, candidate: Path) -> list[str]:
     errors: list[str] = []
-    base_news = base / "news"
-    if not base_news.is_dir():
-        return errors
-    for existing in base_news.rglob("*"):
-        if not existing.is_file() or existing.is_symlink():
+    for base_dir in (base / "news", base / "series"):
+        if not base_dir.is_dir():
             continue
-        if existing.suffix.lower() not in ALLOWED_IMAGE_EXTENSIONS:
-            continue
-        relative = existing.relative_to(base)
-        proposed = candidate / relative
-        if not proposed.is_file() or proposed.is_symlink():
-            errors.append(f"{relative.as_posix()}: 발행된 사진은 삭제할 수 없습니다")
-        elif not cmp(existing, proposed, shallow=False):
-            errors.append(
-                f"{relative.as_posix()}: 발행된 사진은 같은 경로에서 덮어쓸 수 없습니다"
-            )
+        for existing in base_dir.rglob("*"):
+            if not existing.is_file() or existing.is_symlink():
+                continue
+            if existing.suffix.lower() not in ALLOWED_IMAGE_EXTENSIONS:
+                continue
+            relative = existing.relative_to(base)
+            proposed = candidate / relative
+            if not proposed.is_file() or proposed.is_symlink():
+                errors.append(f"{relative.as_posix()}: 발행된 사진은 삭제할 수 없습니다")
+            elif not cmp(existing, proposed, shallow=False):
+                errors.append(
+                    f"{relative.as_posix()}: 발행된 사진은 같은 경로에서 덮어쓸 수 없습니다"
+                )
     return errors
 
 

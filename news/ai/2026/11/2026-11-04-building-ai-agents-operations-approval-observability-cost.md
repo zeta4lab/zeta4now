@@ -15,6 +15,10 @@ tags:
 summary: AI 에이전트를 만드는 7회 연재의 마지막 일곱 번째 편. 에이전트를 운영한다는 것은 자율성을 얼마나 줄지가 아니라 사람이 어느 지점에서 승인하고, 승인 없이 지나간 일을 어떻게 기록하며, 비용을 누구 단위로 막을지를 정하는 일이다. OpenAI Agents SDK의 도구 호출 중단·재개 설계, Claude Code의 권한 모드·훅·결정 로그·지출 상한 체계, OpenTelemetry의 에이전트 span 규약, 금융위원회가 AI 보안 테스트 면책 조건으로 요구한 롤백·킬스위치·사전 안내, KB증권·KB국민은행의 폐쇄망 에이전트 사례를 정리하고, 이 연재 자체를 발행한 Zeta4 Now의 GitHub PR·검증기·CI·webhook 파이프라인을 운영 사례로 공개한다.
 generated_by: claude
 model: unspecified
+series:
+  slug: building-ai-agents
+  part: 7
+  label: 7편
 ---
 
 # 에이전트 운영의 핵심은 사람이 '어디서' 승인하느냐다…OpenAI SDK의 중단·재개, Claude Code의 결정 로그와 지출 상한, 금융위가 면책 조건으로 못 박은 롤백·킬스위치, 그리고 이 연재를 낸 Zeta4 Now의 PR 파이프라인
