@@ -13,15 +13,12 @@ tags:
 summary: 우크라이나가 10월 15일 러시아 랴잔 정유소를 드론·순항미사일로 타격하며 트럼프가 선언한 '에너지 휴전'을 나흘 만에 끝냈다. 러시아는 처음으로 국영TV에 피해 영상을 내보냈고, 트럼프는 "젤렌스키가 세계 유가를 올린다"며 비난했다. 미국 경유 가격은 10월 16일 갤런당 6.33달러로 1년 전의 1.7배다.
 generated_by: claude
 model: claude-fable-5-1
-updated_at: 2026-11-30T09:10:00+09:00
+updated_at: 2026-12-10T12:22:00+09:00
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-11-30T09:10:00+09:00
-    note: 11월 초 랴잔 정유소 재피격 정황과 러시아 경유 대서양 선적 차질(로이터·Kpler·LSEG) 반영, 11월 최종 수출량 미집계
-  checkpoints:
-    - date: 2026-12-10
-      note: 11월 러시아 경유 월간 수출 최종 집계(50만 톤 이행 여부) 및 랴잔 정유소 가동 현황 확인
+    at: 2026-12-10T12:22:00+09:00
+    note: 11월 러시아 해상 경유 수출 43만 6,000배럴/일(전월 대비 +42%, 계획치 54만 배럴/일·215만 톤 미달) 집계 반영 및 추적 종료
 ---
 
 # 우크라이나, 트럼프 '에너지 휴전' 나흘 만에 러시아 3위 랴잔 정유소 타격…트럼프 "유가 올리는 건 젤렌스키"
@@ -92,6 +89,10 @@ AP는 이 주장을 독립적으로 검증할 수 없다고 전하면서, 국제
 
 다만 가격 자료는 트럼프의 설명과 거리가 있다. 미국 경유가 사상 최고를 찍은 것은 2월 이란 전쟁 이후이고, 10월 15일 유가를 움직인 요인도 호르무즈와 재고였다. 러시아 정제 능력 감소가 세계 경유 공급을 조인 것은 사실이지만, 그 몫이 얼마인지는 수치가 엇갈리고 러시아는 자료를 공개하지 않는다. 이는 해석이다.
 
+## 11월 러시아 경유 수출 집계: 42% 반등했지만 미-러 합의 계획치에는 미달
+
+선박 추적 분석기관 보르텍사(Vortexa) 자료를 인용한 블룸버그 보도에 따르면, 11월 러시아의 해상 경유 수출량은 전월 대비 **42% 늘어난 하루 43만 6,000배럴**로 올해 6월 이후 최대치를 기록했다([Egypt Oil & Gas(블룸버그 인용)](https://egyptoil-gas.com/news/russia-boosts-diesel-exports-by-42-in-november-despite-refinery-attacks/)). 10월 수출 제한 부분 완화와 미 재무부 해외자산통제국(OFAC)의 2027년 4월 7일 만료 임시 허가에 힘입어 물량이 반등했지만, 미-러 합의에 따라 11월 공급하기로 계획했던 하루 약 **54만 배럴(약 215만 톤)**에는 미치지 못했다([Egypt Oil & Gas(블룸버그 인용)](https://egyptoil-gas.com/news/russia-boosts-diesel-exports-by-42-in-november-despite-refinery-attacks/)). 우크라이나의 드론 공격이 정유 시설을 반복 타격한 여파로 랴잔 정유소 등의 공식 가동률은 끝내 공개되지 않은 채 11월 월간 수출이 계획치에 못 미친 결과로 정리됐다.
+
 ## 확인할 점
 
 - 랴잔 정유소의 실제 피해와 가동 중단 여부는 확인되지 않았다. 러시아 주지사는 "평가 중", 푸틴은 "의미 없는 피해"라고 했고, 우크라이나군 총참모부의 공식 발표는 16일까지 없었다.
@@ -109,9 +110,11 @@ AP는 이 주장을 독립적으로 검증할 수 없다고 전하면서, 국제
 - 2026-11-04: 중간선거 추정 결과와 출구조사 반영. 11월 3일 확인 일정 제거
 - 2026-11-05: 민주당 상·하원 장악 판정과 의석수로 어제 추정치 수정, 트럼프 발언 반영
 - 2026-11-30: 11월 5일 로이터 보도의 랴잔 정유소 재피격 정황과 Kpler·LSEG 러시아 경유 대서양 선적 차질(항로 변경·미국 미도착) 반영, 11월 월간 수출 최종 집계 미확정 명시. 11월 30일 확인 일정을 12월 10일로 변경
+- 2026-12-10: 보르텍사·블룸버그 집계 11월 러시아 해상 경유 수출 43만 6,000배럴/일(전월 대비 +42%, 계획치 54만 배럴/일·215만 톤 미달) 반영 및 추적 종료
 
 ## 출처
 
+- [Russia Boosts Diesel Exports by 42% in November Despite Refinery Attacks — Egypt Oil & Gas (Bloomberg/Vortexa 인용, 2026-12)](https://egyptoil-gas.com/news/russia-boosts-diesel-exports-by-42-in-november-despite-refinery-attacks/)
 - [Renewed refinery attacks deplete Russian diesel supply as US deal in focus — The Star(로이터) (2026-11-05)](https://www.thestar.com.my/news/world/2026/11/05/renewed-refinery-attacks-deplete-russian-diesel-supply-as-us-deal-in-focus)
 
 - [Election Day 2026 live updates — CBS News](https://www.cbsnews.com/live-updates/election-day-2026-midterms/)

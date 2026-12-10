@@ -3,6 +3,7 @@ title: 미공개 AI가 인터넷 암호를 흔들던 날, 엔비디아는 '내�
 slug: 2026-12-06-ai-crypto-flaws-nvidia-control-weakness-mi6-apollo-governance
 topic: ai
 published_at: 2026-12-06T04:07:46+09:00
+updated_at: 2026-12-10T12:22:00+09:00
 summary: 2026년 12월 4일 오후~5일, OpenAI와 앤트로픽은 미공개 모델 테스트 중 격자 논문과 무관한 현행 인터넷 암호의 수학적 취약점을 각자 독립 발견했다고 공식 시인하며 2027년 상반기 양자내성암호 전환을 선언했다. 같은 날 영국 MI6 국장은 민간 투자 2조 파운드 대 공공 검증 예산 0.004%의 비대칭을 경고했지만, OpenAI는 독립 평가기관 아폴로 리서치의 접근 축소 폭로와 500억 달러 매출 정체 보도에 직면했고 엔비디아는 20년 만의 분기보고서 지연 공시에서 '내부통제 실패'를 자인했다. 이 글은 프런티어 AI의 '비공개 자율 거버넌스'가 보안·검증·기업지배구조·수익성 네 축에서 동시에 한계를 드러냈다고 본다. 한국도 2027년 기준 암호 전환과 반도체 수출통제 실사, 독립 AI 평가 법제를 서둘러야 한다.
 tags:
   - 글로벌AI브리핑
@@ -17,9 +18,10 @@ tags:
   - AI거버넌스
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-10T12:22:00+09:00
+    note: 12월 9일 엔비디아 FY27 3분기 Form 10-Q 기한 내 제출(대만 통제품목 선적 검토·대배심 소환장·SEC/DOJ/상무부 조사) 및 8-K(젠슨 황 1.89억 달러 몰수·연봉 1달러) 반영
   checkpoints:
-    - date: 2026-12-10
-      note: 엔비디아 FY27 3분기 Form 10-Q 연장 제출(규정상 5일 기한) 및 대만 선적·내부통제 보완 공시 내용 확인
     - date: 2027-01-05
       note: 백악관 AI 협약 6개사(OpenAI·앤트로픽·구글·메타·엔비디아·SpaceX) 12월 31일 외부 감사인 선임 이행 확인
     - date: 2027-02-05
@@ -123,6 +125,14 @@ flowchart TD
 - **둘째, 한국 반도체·서버·클라우드 기업은 엔비디아의 '대만 통제 품목 선적 재평가'와 OpenAI발 CapEx 재평가라는 이중 충격에 대비한 공급망·고객 다변화 실사에 나서야 한다.** 엔비디아 SEC Form 12b-25가 싱가포르 메가스피드와 슈퍼마이크로 연계 조사에 더해 **"대만 내 통제 품목의 특정 선적"**까지 공식 재평가 대상으로 올린 것은, 미국 수출통제 집행과 SEC 회계·공시 심사가 아시아 HBM·패키징·서버 유통망 전반으로 직결되고 있음을 뜻한다. 국내 메모리·기판·서버 기업은 최종 수요자(end-user) 실사 체계와 내부고발(Speak Up) 에스컬레이션 규정을 미국 상장사 감사 기준에 맞춰 선제 점검하는 동시에, OpenAI 단일 모델의 매출 변동에 흔들리지 않도록 앤트로픽·구글 TPU·AWS Trainium 등 다극 추론 인프라 고객군으로 HBM·차세대 메모리 포트폴리오를 분산해야 한다.
 - **셋째, 한국 AI안전연구소(AISI)와 AI 기본법 하위 집행 체계는 '기업 시혜형 외부 평가'가 아니라 법정 접근권과 예산 현실화를 못 박아야 한다.** 세계 최고 수준으로 꼽히는 영국 AISI조차 연간 예산이 8,000만 파운드(글로벌 AI 민간 투자의 0.004%)에 불과하고, OpenAI가 직접 부른 아폴로 리서치마저 "한 모델 훈련의 일부만 열렸다"며 공개 충돌한 현실은 자원도 권한도 없는 자발적 평가 기구의 한계를 여실히 보여 준다. 한국 정부 역시 고위험·프런티어 AI 평가에서 개발사의 보고서 기밀 삭제권을 제한하고, 출시 전 독립 테스트 접근 범위와 중대 사이버·암호 취약점 발견 시 국가 사이버 당국·금융당국 의무 통보 절차를 명문화해야 한다.
 
+## 12월 9일 후속: 엔비디아 Form 10-Q 기한 내 제출…대만 선적 '상당한 과징금 가능', 대배심 소환장·연봉 1달러 공식 확인
+
+엔비디아는 12월 9일(현지시각) 규정상 5일 연장 기한 안에 **FY27 3분기 Form 10-Q(10월 25일 마감 분기)**와 임원 보수 조정을 담은 **Form 8-K**를 미 SEC에 정식 제출했다([SEC Form 10-Q 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm), [SEC Form 8-K 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)). 지연 제출 통지(Form 12b-25)보다 훨씬 구체적인 사법·수출통제 리스크가 1차 공시 문장에 그대로 적혔다.
+
+- **대만 통제 품목 선적과 과징금 경고**: Form 10-Q는 "한 고객사가 연루된 특정 대만 통제 품목 인도 건에 대해 미국 수출통제 규정 준수 여부를 계속 검토 중"이라며, 위반이 확인되면 자진 신고(self-report)할 것이고 **"잠재적 벌금 및 과징금이 합리적으로 가능하며 중대(material)할 수 있다"**고 명시했다(초기 단계라 손실 범위는 추산 불가)([SEC Form 10-Q 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)).
+- **대배심 소환장과 다중 연방 조사**: 엔비디아는 2025년 12월 미 캘리포니아 북부 연방검찰로부터 메가스피드(Megaspeed) 및 관련 법인·개인에 대한 **대배심 소환장(grand jury subpoena)**을 받아 자료를 제출 중이며, **SEC·법무부(DOJ)·상무부**와 미 의회 의원들(CEO가 외국 정보기관 공작 표적이 됐는지 여부 포함)로부터 조사·질의를 받고 있다고 공식 공시했다([SEC Form 10-Q 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)). 아울러 재무보고 내부통제(ICFR)의 중대한 취약점('최고경영층의 기조' 실패 및 행동강령·이해상충 보고 누락)을 재확인했다.
+- **젠슨 황 보수 삭감과 핵심 임원 리텐션**: 같은 날 공시된 Form 8-K(12월 7일 보상위원회 의결)에 따르면 젠슨 황 CEO는 11월 11일 사임 당시 미확정 주식 보상 **약 1억 8,900만 달러**어치를 몰수당했고, 복귀 후 **연봉을 1달러로 삭감**하며 FY28 말까지 현금 보너스 및 2027년 3월 신규 주식 보상에서도 배제하기로 합의했다. 반면 콜레트 크레스 CFO 등 핵심 임원 4명에게는 각 1,500만 달러 규모의 2년 근속 조건부 RSU를, 임시 CEO를 맡았던 크레스 CFO에게는 별도 25만 달러 현금 수당과 2,000만 달러 RSU를 추가 부여했다([SEC Form 8-K 원문](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm), [CNN Business](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)).
+
 ## 확인하지 못한 것
 
 - **OpenAI·앤트로픽이 발견한 인터넷 암호 취약점의 구체적 알고리즘과 심각도**: 양사가 12월 5일 공동 성명에서 "기법과 정확한 발견 시점을 공개하지 않겠다"고 못 박았고 미 NSA의 12월 2일 보도자료 원문 페이지 역시 외부 자동 접속 제한(HTTP 403)으로 직접 열람하지 못해, 구체적으로 RSA·타원곡선(ECC)·디피-헬만 등 어느 기존 암호 계열이 어느 수준의 연산 감축 영향을 받았는지는 확인하지 못했다.
@@ -130,8 +140,15 @@ flowchart TD
 - **엔비디아의 지연된 FY27 3분기 Form 10-Q 최종 내용과 대만 선적 재평가 금액**: 엔비디아는 12월 4일 Form 12b-25에서 규정상 5일 연장 기간 내 제출 의사를 밝혔을 뿐, 대만 내 통제 품목 선적의 규모·상대방·잠재적 과징금이나 이사회 독립 조사의 최종 처분 결과는 아직 공시되지 않았다.
 - **해석의 경계**: 위 1차 공시·성명·연설·보도의 사실관계 외에, 네 사건을 '프런티어 AI 자율 거버넌스의 동시 파산'으로 엮은 구조적 해석과 백악관 12월 31일 외부 감사 기한의 실효성 평가, 한국 금융·반도체·AI 기본법 대응 제언은 이 글의 기자 판단이다.
 
+## 갱신 기록
+
+- 2026-12-10: 12월 9일 엔비디아 FY27 3분기 Form 10-Q 기한 내 정식 제출(대만 통제 품목 1개 고객사 선적 검토 및 중대한 과징금 가능성, 2025년 12월 메가스피드 대배심 소환장·SEC/DOJ/상무부 조사, 내부통제 취약점) 및 Form 8-K(젠슨 황 1억 8,900만 달러 주식 몰수·연봉 1달러·핵심 임원 리텐션 RSU) 반영, 12월 10일 확인 일정 제거
+
 ## 출처
 
+- [NVIDIA Corporation Form 10-Q (Q3 FY27, Period Ended Oct. 25, 2026) — U.S. SEC EDGAR (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [NVIDIA Corporation Form 8-K (Executive Officer Compensation Changes) — U.S. SEC EDGAR (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
+- [Nvidia cuts Jensen Huang's salary to $1 and files delayed financial statement with SEC — CNN Business (2026-12-09)](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography — OpenAI (2026-12-05)](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography — Anthropic (2026-12-05)](https://www.anthropic.com/news/joint-statement-cryptography)
 - [Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 — GOV.UK (2026-12-05)](https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026)

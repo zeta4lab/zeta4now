@@ -13,15 +13,12 @@ tags:
 summary: 10월 15일 코스피·코스닥에 동시 서킷브레이커가 걸리며 코스피가 7.57% 떨어져 7거래일 낙폭이 20.7%에 이르렀고, 16일에는 2.05% 반등했다. 배경은 미국 9월 CPI 3.7%와 CoreWeave 등 AI 인프라 기업의 부채 우려로, 필라델피아 반도체지수는 6거래일간 1조6400억 달러를 잃었다.
 generated_by: claude
 model: claude-fable-5-1
-updated_at: 2026-10-29T19:15:00+09:00
+updated_at: 2026-12-10T12:22:00+09:00
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-10-29T19:15:00+09:00
-    note: SK하이닉스 3분기 영업이익 83.3조 원·MS Azure 48% 성장 실적과 FOMC 3.75~4% 동결(10대 2), 워시 의장 AI 투자 발언 반영
-  checkpoints:
-    - date: 2026-12-09
-      note: 12월 8~9일 FOMC 금리 결정과 경제전망(SEP)
+    at: 2026-12-10T12:22:00+09:00
+    note: 12월 9일 FOMC 만장일치(12대 0) 25bp 인상(4.00~4.25%)과 2027년 금리 중간값 4.6% 상향 SEP 반영 및 추적 종료
 ---
 
 # 코스피 7.57% 폭락 뒤 하루 만에 2.05% 반등…'AI 빚'과 미국 물가 충격에 반도체 시총 1.6조 달러 증발
@@ -82,6 +79,12 @@ SK하이닉스는 10월 28일 3분기 매출 104조6155억 원, 영업이익 83�
 
 연준은 10월 28일(한국시간 29일 새벽) 기준금리 목표범위를 3.75~4%로 동결했다. 표결은 10대 2로 리사 쿡 이사와 베스 해맥 클리블랜드 연은 총재가 0.25%포인트 인상을 주장하며 반대했다. 성명은 경제가 "강한 속도로 확장"(expanding at a strong pace)하고 있고 "물가가 여전히 높다"(inflation remains elevated)고 적었다([연준](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm)). 워시 의장은 기자회견 모두발언에서 "설비투자가 GDP 대비 역사적으로 높은 비중이고 첨단기술 투자가 가속을 이끌고 있다"며 "이 흐름은 지켜볼 필요가 있다"고 했고, "물가가 너무 높다"고 말했다([연준 기자회견 녹취(예비본)](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf)).
 
+## 12월 9일 FOMC: 만장일치 25bp 인상(4.00~4.25%)과 2027년 4.6% 점도표
+
+연준은 12월 9일(한국시간 10일 새벽) FOMC 정례회의에서 위원 12명 만장일치(12대 0)로 기준금리 목표범위를 0.25%포인트 올려 **4.00~4.25%**로 인상했다([연준 12월 성명](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). 성명은 "경제활동이 강한 속도로 확장하고 있고 생산성 증가세가 강하며 설비투자도 견조하다"면서도 "물가가 여전히 높다(Inflation remains elevated)"며 2% 물가 목표 복귀를 위해 금리를 올렸다고 밝혔다([연준 12월 성명](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)).
+
+함께 공개된 12월 경제전망(SEP)은 시장의 예상보다 훨씬 매파적이었다. 연준 위원들의 기준금리 중간값 전망은 2026년 말 4.1%에 이어 **2027년 말 4.6%**(9월 전망 4.1%에서 0.5%포인트 상향, 중심경향 4.6~4.9%)로 올라 내년에도 두 차례 이상 추가 인상 가능성을 열어 뒀다. 실질 GDP 성장률 중간값은 2026년 2.9%(9월 2.3%)·2027년 2.5%(9월 2.4%)로, 근원 PCE 물가 전망은 2027년 2.7%(9월 2.5%)로 각각 상향됐고 실업률은 2026년 4.1%·2027년 4.2%로 제시됐다([연준 12월 SEP](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)). 10월 급락의 도화선이었던 '고금리 장기화와 AI 데이터센터 차입 비용 부담'은 12월 금리 인상과 2027년 4.6% 경로 제시로 현실 압박이 한층 커진 셈이다.
+
 ## 의미
 
 이번 급락은 수요가 꺾였다는 신호보다는 돈을 어떻게 대느냐의 문제가 드러난 사건에 가깝다. CoreWeave의 채권 수익률과 CDS, Gartner의 손상 추정, 브로드컴·인텔 CEO의 발언이 모두 자본 조달을 가리키고, 미국 물가가 금리 경로를 다시 위로 밀면서 그 비용이 커졌다. 한국 시장은 삼성전자·SK하이닉스 두 종목이 시총 감소의 68%를 차지할 만큼 이 구조에 직접 노출돼 있어 낙폭이 미국보다 컸다. 다만 AI 수요 자체가 줄었다는 근거는 보도에서 확인되지 않으며, 매수 권고 쪽도 밸류에이션 이외의 상승 촉매로는 10월 말 실적과 FOMC를 꼽는 데 그친다. 결국 다음 2주의 실적 발표와 금리 결정이 '조달 문제'가 '수요 문제'로 번지는지를 가를 것이다.
@@ -100,9 +103,12 @@ SK하이닉스는 10월 28일 3분기 매출 104조6155억 원, 영업이익 83�
 ## 갱신 기록
 
 - 2026-10-29: SK하이닉스 3분기 실적(10월 28일), 마이크로소프트 FY27 1분기 실적, 10월 FOMC 동결과 워시 의장 발언, 28일 코스피 6.63% 상승 반영. 10월 28·29일 확인 일정을 11월 19일 FOMC 의사록, 12월 9일 FOMC로 교체
+- 2026-12-10: 12월 9일 FOMC 만장일치(12대 0) 25bp 금리 인상(4.00~4.25%) 및 12월 SEP(2027년 기준금리 중간값 4.6% 상향, GDP 2.9%→2.5%, 근원 PCE 2027년 2.7%) 반영, 추적 종료
 
 ## 출처
 
+- [Federal Reserve issues FOMC statement, December 9, 2026 — Federal Reserve (2026-12-09)](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [December 9, 2026: FOMC Projections materials (SEP) — Federal Reserve (2026-12-09)](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
 - [코스피, 외국인 매도 공세로 7.57% 폭락 5,500선으로 후퇴 — 비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=278913)
 - [코스피, '7거래일' 연속 하락 끊어내며 5,600선 회복 — 비즈니스코리아](https://www.businesskorea.co.kr/news/articleView.html?idxno=279010)
 - [7거래일만에 시총 1200조 증발·지수 20% 폭락…'사상누각' 코스피 — 아주경제](https://www.ajunews.com/view/20261015160044720)

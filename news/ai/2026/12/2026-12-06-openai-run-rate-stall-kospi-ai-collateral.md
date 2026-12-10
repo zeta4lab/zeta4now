@@ -3,6 +3,7 @@ title: OpenAI 매출이 두 달째 멈추자 코스피가 뉴욕보다 먼저 5%
 slug: 2026-12-06-openai-run-rate-stall-kospi-ai-collateral
 topic: ai
 published_at: 2026-12-06T03:55:00+09:00
+updated_at: 2026-12-10T12:22:00+09:00
 summary: OpenAI의 연환산 매출이 9월과 11월 말 모두 약 500억 달러에 머물렀다는 WSJ 보도에 12월 4일 코스피는 5.01%, 그날 밤 나스닥은 2.37% 떨어졌고, 같은 날 엔비디아는 내부통제의 중대한 취약점을 이유로 분기보고서 제출을 미뤘다. 이 글은 이번 급락이 AI 수요가 꺼졌다는 신호가 아니라, 수천억 달러의 주문이 회사가 스스로 정의하는 숫자 하나에 담보로 잡혀 있고 그 사슬의 맨 끝이 한국이라는 사실을 확인한 날이라고 본다.
 tags:
   - OpenAI
@@ -14,9 +15,10 @@ tags:
   - 연환산매출
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-10T12:22:00+09:00
+    note: 12월 9일 엔비디아 10-Q 연장 기한 내 제출(대만 선적 중대 과징금 가능성·메가스피드 대배심 소환장·SEC/DOJ/상무부 조사) 및 8-K(젠슨 황 연봉 1달러) 반영
   checkpoints:
-    - date: 2026-12-10
-      note: 엔비디아 10월 25일 마감 분기 10-Q 연장 기한(12월 9일) 내 제출 여부와 추가 공시 내용
     - date: 2027-01-01
       note: 12월 수출입동향의 반도체 수출액과 비중(50% 이상 유지 전망 검증)
 generated_by: claude
@@ -61,6 +63,8 @@ flowchart LR
 
 이날 정규장의 7.81% 하락은 공시 전에 일어났다. OpenAI 보도로 4% 안팎 빠진 데다 제출 지연을 미리 전한 세마포 보도가 겹쳤다([Motley Fool](https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/)). 엔비디아의 문제는 칩이 아니라 경영진과 통제 체계에 있고, 한국 AI 인프라가 젠슨 황 한 사람에게 걸려 있다는 우려([Zeta4 Now 11월 9일 기사](https://now.zeta4.net/a/2026-11-09-nvidia-huang-probe-korea-gpu-dependence))는 이제 공시 문서로 확인됐다.
 
+엔비디아는 12월 9일 연장 기한 안에 10월 25일 마감 분기 Form 10-Q와 임원 보수 변경 Form 8-K를 정식 제출했다([SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm), [SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)). 과거 재무제표 재작성(restatement)은 없었지만, 공시에는 한 고객사가 연루된 대만 통제 품목 인도 건의 수출통제 검토와 관련해 "잠재적 과징금이 합리적으로 가능하며 중대(material)할 수 있다"는 경고와 함께, 2025년 12월 캘리포니아 북부 연방검찰의 메가스피드 대배심 소환장 수령 및 SEC·법무부·상무부·의회 조사 사실이 공식 명시됐다([SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)). Form 8-K에서는 젠슨 황 CEO가 11월 11일 사임 당시 약 1억 8,900만 달러 규모의 미확정 주식을 몰수당했고 복귀 후 FY28 말까지 연봉을 1달러로 낮추며 현금 보너스·신규 주식 보상에서도 제외된다고 공시했다([SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm), [CNN Business](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)).
+
 ## 코스피가 먼저, 더 크게 맞은 이유
 
 한국의 11월 수출 1,216억 4,000만 달러 가운데 반도체가 629억 8,000만 달러로 51.8%였다([서울경제](https://www.sedaily.com/article/20121272), [Zeta4 Now 12월 1일 기사](https://now.zeta4.net/a/2026-12-01-korea-1-trillion-export-hollow-ai-boom)). 한국 증시는 이제 이 사슬 전체에 걸린 레버리지 투자처럼 움직인다. 뉴욕이 문을 열기도 전에 코스피가 나스닥의 두 배 넘게 빠진 이유다.
@@ -69,8 +73,15 @@ flowchart LR
 
 그래서 이 글의 전망은 이렇다. 이번 급락에도 앞으로 몇 달의 반도체 수출은 꺾이지 않는다. 12월 수출에서도 반도체 비중은 50% 위에 머물 것이다. 주가가 매일 값을 매기는 것은 2028년 이후, 장기계약이 끝난 뒤의 주문이고, 그 주문의 담보가 바로 OpenAI의 런레이트 같은 숫자다. 한국의 진짜 위험은 당장의 주문 취소가 아니다. 수출의 절반을 맡긴 사슬의 담보를 한국 누구도 들여다볼 수 없다는 데 있다. 정부와 투자자가 반도체 수출 증가율 대신 OpenAI 상장 서류의 감사받은 숫자, 오라클·코어위브의 차입 조건, 엔비디아의 10-Q를 선행지표로 봐야 하는 이유다.
 
+## 갱신 기록
+
+- 2026-12-10: 12월 9일 엔비디아 FY27 3분기 Form 10-Q 연장 기한 내 제출(대만 통제 품목 선적 검토 및 중대 과징금 가능성, 메가스피드 대배심 소환장·SEC/DOJ/상무부 조사) 및 Form 8-K(젠슨 황 미확정 주식 1억 8,900만 달러 몰수·연봉 1달러) 반영, 12월 10일 확인 일정 제거
+
 ## 출처
 
+- [SEC – NVIDIA Form 10-Q (Q3 FY27, 2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [SEC – NVIDIA Form 8-K (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
+- [CNN Business – Nvidia cuts Jensen Huang's salary to $1 and files delayed financial statement with SEC (2026-12-09)](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)
 - [TechCrunch – OpenAI's annualized revenue reportedly hovers at $50B (2026-12-04)](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 - [CNBC – Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (2026-12-04)](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)
 - [Yahoo Finance/Bloomberg – OpenAI Is Falling Behind Internal Revenue Target, WSJ Says (2026-12-04)](https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html)
