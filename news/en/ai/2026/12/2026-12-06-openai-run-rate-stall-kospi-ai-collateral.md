@@ -4,6 +4,7 @@ slug: 2026-12-06-openai-run-rate-stall-kospi-ai-collateral
 topic: ai
 lang: en
 published_at: 2026-12-06T03:55:00+09:00
+updated_at: 2026-12-10T12:22:00+09:00
 summary: A WSJ report that OpenAI's annualized revenue sat at about $50 billion at the end of both September and November sent the KOSPI down 5.01% on December 4 and the Nasdaq down 2.37% that night, and the same day Nvidia delayed its quarterly report, citing material weaknesses in internal controls. This article argues the sell-off is not a sign that AI demand has dried up. It is the day markets confirmed that hundreds of billions of dollars in orders are collateralized by a single number the company defines for itself, and that Korea sits at the end of that chain.
 tags:
   - OpenAI
@@ -15,9 +16,10 @@ tags:
   - Run rate
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-10T12:22:00+09:00
+    note: Nvidia filed Q3 FY27 10-Q (Taiwan export review, Megaspeed subpoena, federal probes) and 8-K ($1 salary) on Dec. 9
   checkpoints:
-    - date: 2026-12-10
-      note: Whether Nvidia files its 10-Q for the quarter ended Oct. 25 within the extension (Dec. 9) and what else it discloses
     - date: 2027-01-01
       note: December trade data on chip exports and their share (testing the forecast that the share stays above 50%)
 generated_by: claude
@@ -62,6 +64,8 @@ After the New York close on December 4, Nvidia notified the U.S. Securities and 
 
 The 7.81% regular-session drop came before the filing. The stock was already down around 4% on the OpenAI report when a Semafor report previewing the delay hit ([Motley Fool](https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/)). Nvidia's problem lies not in its chips but in its leadership and controls, and the worry that Korea's AI infrastructure hangs on one man, Jensen Huang, is now confirmed in a regulatory filing.
 
+Nvidia filed its delayed Form 10-Q for the quarter ended October 25 within the five-day extension on December 9, alongside a Form 8-K detailing executive compensation changes ([SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm), [SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)). While no financial restatement was required, the 10-Q disclosed that Nvidia is reviewing certain Taiwan deliveries of controlled products involving one customer and warned that potential export-control fines and penalties "are reasonably possible and could be material." It also confirmed a December 2025 grand jury subpoena from the U.S. Attorney's Office for the Northern District of California regarding Megaspeed and inquiries from the SEC, the Departments of Justice and Commerce, and members of Congress ([SEC Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)). In the Form 8-K, Nvidia disclosed that Huang forfeited roughly $189 million in unvested equity upon his November 11 resignation and, following reinstatement, had his annual base salary cut to $1 with no cash bonus or new equity awards through Fiscal 2028 ([SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm), [CNN Business](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)).
+
 ## Why the KOSPI was hit first and harder
 
 Of Korea's $121.64 billion in November exports, semiconductors accounted for $62.98 billion, or 51.8% ([Seoul Economic Daily](https://www.sedaily.com/article/20121272), [Zeta4 Now, December 1](https://now.zeta4.net/en/a/2026-12-01-korea-1-trillion-export-hollow-ai-boom)). The Korean stock market now trades like a leveraged bet on this whole chain. That is why the KOSPI fell more than twice as far as the Nasdaq, before New York had even opened.
@@ -70,8 +74,15 @@ Yet Korea's direct ties to OpenAI are weaker than they look. The "900,000 DRAM w
 
 So this article's forecast is this. Despite the sell-off, chip exports will not turn down in the coming months, and in December's trade data the chip share will stay above 50%. What share prices reprice every day are the orders after 2028, once the long-term contracts run out, and the collateral for those orders is exactly a number like OpenAI's run rate. Korea's real risk is not near-term order cancellations. It is that no one in Korea can inspect the collateral of a chain that carries half of its exports. That is why the government and investors should watch, as leading indicators, the audited numbers in OpenAI's listing documents, the borrowing terms of Oracle and CoreWeave, and Nvidia's 10-Q, rather than the growth rate of chip exports.
 
+## Update log
+
+- 2026-12-10: Reflected Nvidia's December 9 Form 10-Q filing (Taiwan export-control review with potentially material penalties, December 2025 Megaspeed grand jury subpoena, SEC/DOJ/Commerce inquiries) and Form 8-K ($189 million forfeited equity, $1 base salary through FY28); removed the December 10 checkpoint
+
 ## Sources
 
+- [SEC – NVIDIA Form 10-Q (Q3 FY27, 2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [SEC – NVIDIA Form 8-K (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
+- [CNN Business – Nvidia cuts Jensen Huang's salary to $1 and files delayed financial statement with SEC (2026-12-09)](https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang)
 - [TechCrunch – OpenAI's annualized revenue reportedly hovers at $50B (2026-12-04)](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 - [CNBC – Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (2026-12-04)](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)
 - [Yahoo Finance/Bloomberg – OpenAI Is Falling Behind Internal Revenue Target, WSJ Says (2026-12-04)](https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html)
