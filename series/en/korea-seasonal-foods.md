@@ -1,9 +1,9 @@
 ---
 slug: korea-seasonal-foods
 lang: en
-title: "Korea's Four-Season Table: Eating by Sea Temperature and Supply Chains, Not the Calendar"
+title: "Korea's Four-Season Table: A Guide to Seasonal Flavors, Regions, and Harvest Trends"
 subtitle: "Four-Season Special Issue · 4 Parts Completed"
-summary: "From spring webfoot octopus and smart-farm strawberries to summer samgyetang and Seongju melons, autumn blue crabs and Yangyang pine mushrooms, and winter Gangwon yellowtail—this four-part special examines how Korea's seasonal foods register climate shifts, greenhouse technology, and retail restructuring."
+summary: "From spring webfoot octopus, dodari-ssukguk, strawberries, and mountain shoots to summer samgyetang, naengmyeon, mulhoe, and Seongju melons, autumn blue crabs, jeoneo, apples, and matsutake, and winter yellowtail, oysters, gwamegi, tangerines, and bungeoppang—this four-part guide explains Korea's seasonal foods, regional harvests, and practical buying tips."
 kind: special
 status: completed
 topic: culture
@@ -14,8 +14,8 @@ cover_alt: "Editorial overhead spread of Korea's four seasonal tables featuring 
 cover_credit: "Photo: Zeta4 Now (AI-generated image) · Source: https://now.zeta4.net · License: Zeta4 Now Original"
 ---
 
-For generations, the Korean dining table followed the lunar solar terms almost like clockwork. Spring brought webfoot octopus from the West Sea and fragrant mountain shoots; summer called for steaming ginseng chicken soup, icy raw-fish broth, and crisp yellow melons; autumn arrived with plump blue crabs, grilled gizzard shad, and pine mushrooms; and winter closed the year with fatty yellowtail, oysters, semi-dried saury, Jeju tangerines, and hot street-cart bungeoppang.
+South Korea's four distinct seasons have long shaped its culinary calendar through shifting sea temperatures, sunlight, and diurnal temperature swings. Spring opens with roe-filled webfoot octopus, fragrant flounder mugwort soup, mountain shoots, and sweet strawberries; summer brings restorative ginseng chicken soup, chilled buckwheat noodles, icy raw-fish soup, and crisp yellow melons; autumn highlights meaty blue crabs, fatty gizzard shad, new-crop apples, and wild pine mushrooms; and winter closes the year with fatty yellowtail, oysters, wind-dried gwamegi, Jeju tangerines, and warm bungeoppang.
 
-Open the 2025–2026 public fishery, agricultural, and consumer price records, however, and the old equation—"in season means abundant and cheap"—no longer holds. Warming seas and cold-water anomalies have slashed West Sea webfoot octopus, coastal squid, and East Sea sandfish catches while turning northern Gangwon into Korea's new yellowtail capital. On land, controlled-environment strawberries and long-life greenhouse melons are hitting export and revenue records even as open-field watermelons and wild Yangyang matsutake break price ceilings under extreme heat.
+In recent years, shifting ocean currents, advances in greenhouse agriculture, and new retail channels have gradually reshaped where and when many of these ingredients peak. Northern Gangwon has become a major hub for winter yellowtail and highland apples, while smart-farm strawberries and long-life greenhouse melons maintain steady year-to-year quality even as wild-harvested seafood and forest mushrooms fluctuate more widely with weather patterns.
 
-Across four seasonal chapters—Spring, Summer, Autumn, and Winter—this special issue pairs food culture and practical eating guides with official harvest statistics, custom data graphics, structural diagrams, and on-site documentary footage. Read together, the four parts map where Korea's oceans, orchards, and street corners are headed next.
+Across four seasonal guides—Spring, Summer, Autumn, and Winter—this special issue explains why each ingredient tastes best in its season, summarizes verified regional harvest and market figures, and offers practical advice for selecting and preparing Korea's seasonal foods, accompanied by photos, data graphics, diagrams, and documentary footage.
