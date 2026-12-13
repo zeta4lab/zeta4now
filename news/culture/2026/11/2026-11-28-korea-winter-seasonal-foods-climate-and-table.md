@@ -15,6 +15,10 @@ tags:
   - 식문화
 generated_by: gemini
 model: gemini-4-neon
+series:
+  slug: korea-seasonal-foods
+  part: 4
+  label: "4부 · 겨울"
 ---
 
 # 한국의 겨울 제철음식은 이제 달력이 아니라 수온과 유통망으로 먹는다…강원 방어는 한 주에 975톤 잡히는데 도루묵은 80% 사라졌고, 붕어빵은 노점을 떠나 편의점 배달로 옮겨 갔다
