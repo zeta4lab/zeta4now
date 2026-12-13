@@ -13,15 +13,17 @@ tags:
 summary: AKS 실전 이전 가이드 5회 연재의 마지막 회. 노드 OS는 명령 한 줄로 제자리에서 바꾸거나, 새 노드풀을 만들어 옮기는 두 방법이 있다. Azure Linux 2.0과 Ubuntu 20.04·22.04의 은퇴 일정, OS SKU와 Kubernetes 버전의 관계, 두 이전 방법의 절차와 주의점을 정리한다.
 generated_by: claude
 model: claude-opus-5-5
-updated_at: 2026-11-05T22:25:00+09:00
+updated_at: 2026-12-13T18:10:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-05T22:25:00+09:00
-    note: 이미지 삭제 시행 미확인, Microsoft 문서의 삭제일 불일치(3월 31일, 10월 31일) 안내
+    at: 2026-12-13T18:10:00+09:00
+    note: Azure Linux with OS Guard(preview) 12월 10일 지원 종료 반영. Azure Linux 2.0 삭제일 문서 불일치는 11월 18일 개정 뒤에도 미해소
   checkpoints:
-    - date: 2026-12-01
-      note: Azure Linux 2.0 이미지 삭제 시행 확인과 Microsoft 문서의 날짜 불일치(3월 31일, 10월 31일) 해소 여부
+    - date: 2027-03-10
+      note: Azure Linux with OS Guard(preview) 노드 이미지 삭제 시행 확인
+    - date: 2027-03-17
+      note: Ubuntu 20.04 지원 종료 및 노드 이미지 삭제 시행 확인
 series:
   slug: aks-migration
   part: 5
@@ -38,14 +40,16 @@ series:
 
 | OS | 지원 종료 | 이미지 삭제 | 삭제 후 |
 |---|---|---|---|
-| Azure Linux 2.0 | 2025-11-30 | 2026-10-31 | 노드풀 확장 불가 |
+| Azure Linux 2.0 | 2025-11-30(종료) | 2026-10-31(문서별 3월·10월 혼재) | 노드풀 확장 불가 |
+| Azure Linux with OS Guard(preview) | 2026-12-10(종료, 새 풀·이미지·패치 중단) | 2027-03-10 | 확장·복구 실패(Azure Container Linux로 이전) |
 | Ubuntu 20.04 | 2027-03-17 | 2027-03-17 | 확장 불가 |
 | Ubuntu 22.04 | 2027-06-30(새 풀·이미지·패치 중단) | 2028-04-30 | 확장·복구 실패 |
-| Azure Linux with OS Guard(preview) | 2026-12-10 | 2027-03-10 | — |
 
 Azure Linux 2.0이 이미지 삭제 뒤 확장 말고 업그레이드나 재이미지에서도 실패하는지는 문서에 나와 있지 않다. 확장이 막히는 것만으로도 부하가 몰릴 때 노드를 늘릴 수 없다는 뜻이니 기다릴 이유가 없다. Azure Linux 2.0을 지원하는 마지막 AKS 버전은 1.31이므로, 이 노드풀이 남아 있다면 Kubernetes 버전도 뒤처져 있을 가능성이 크다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-linux/aks-support-cycle)). [4회](https://now.zeta4.net/a/2026-10-30-aks-migration-4-upgrade-before-2027)의 강제 업그레이드는 OS SKU를 바꿔 주지 않는다는 점도 기억한다.
 
-Microsoft 문서의 날짜가 서로 다르다. 11월 5일 기준 노드 이미지 문서 등 6개 문서는 10월 31일부터 삭제한다고 적었고([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/node-images)), 노드풀 확장 문서는 2026년 3월 31일부터 삭제됐다고 적었다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/scale-cluster)). 변경 공지와 실제 삭제 시행은 확인하지 못했다. 어느 쪽이든 이미 확장이 막혔을 수 있다고 보고 바로 옮기는 편이 안전하다.
+Microsoft 문서의 Azure Linux 2.0 삭제일 불일치는 12월 13일 현재도 해소되지 않았다. 11월 18일 개정된 OS 업그레이드·노드 이미지 문서는 여전히 "10월 31일부터 삭제된다"는 미래형 문구를 유지하고 있고([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/upgrade-os-version), [Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/node-images)), 9월 9일 이후 수정이 없는 노드풀 확장 문서는 "2026년 3월 31일부터 삭제됐다"고 적었다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/scale-cluster)). 은퇴 추적 이슈([Azure/AKS#4988](https://github.com/Azure/AKS/issues/4988))도 3월 자동 종료 이후 별도 삭제 완료 공지가 없다. 어느 쪽이든 이미 확장이 막혔을 수 있다고 보고 바로 옮기는 편이 안전하다.
+
+한편 **Azure Linux with OS Guard(preview)**는 예고대로 **2026년 12월 10일 공식 지원이 종료**됐다. 이 날짜부터 새 노드풀 생성과 신규 이미지·보안 패치 제공이 중단됐고, 2027년 3월 10일에는 기존 노드 이미지까지 삭제돼 확장과 복구(reimage·redeploy)가 실패한다. Microsoft는 후속 OS인 **Azure Container Linux(`AzureContainerLinux`, Kubernetes 1.34+)**로 제자리 변경 또는 새 노드풀 교체를 통해 2027년 3월 10일 전에 이전하라고 안내한다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/upgrade-os-version), [Azure/AKS#5950](https://github.com/Azure/AKS/issues/5950)).
 
 ## 0단계: 노드풀 현황 보기
 
@@ -114,8 +118,9 @@ AKS가 관리하는 블루-그린 노드풀 업그레이드(`--upgrade-strategy 
 
 | 마감 | 할 일 | 회차 |
 |---|---|---|
-| 2026-10-31 | Azure Linux 2.0 노드풀 이전 | 5회 |
-| 2026-11 | 관리형 NGINX를 Gateway API 또는 AGC로 | 1회 |
+| 이미 지남(2026-10-31) | Azure Linux 2.0 노드풀 이전 | 5회 |
+| 이미 지남(2026-11) | 관리형 NGINX를 Gateway API 또는 AGC로 | 1회 |
+| 이미 지남(2026-12-10) | Azure Linux with OS Guard(preview) 지원 종료(이미지 삭제 2027-03-10 전 Azure Container Linux 이전) | 5회 |
 | 이미 지남 | pod 관리 ID를 워크로드 ID로 | 3회 |
 | 2027-03-17 | Ubuntu 20.04 이전 | 5회 |
 | 2027-06-01 | 1.35 이하 클러스터 업그레이드 | 4회 |
@@ -126,9 +131,12 @@ AKS가 관리하는 블루-그린 노드풀 업그레이드(`--upgrade-strategy 
 ## 갱신 기록
 
 - 2026-11-05: Microsoft 문서의 이미지 삭제일 불일치(3월 31일, 10월 31일) 안내. 실제 시행을 확인하지 못해 확인일을 12월 1일로 변경
+- 2026-12-13: Azure Linux with OS Guard(preview) 12월 10일 지원 종료 및 Azure Container Linux 이전 안내 반영. Azure Linux 2.0 삭제일 문서 불일치는 11월 18일 개정 뒤에도 미해소·삭제 완료 공지 미확인임을 기록하고 다음 확인일을 2027년 3월 10일·17일로 설정
 
 ## 출처
 
+- [[Retirement] Azure Linux with OS Guard (Public Preview) retires on December 10, 2026 — Azure/AKS GitHub #5950](https://github.com/Azure/AKS/issues/5950)
+- [[Retirement] Azure Linux 2.0 node pools on AKS — Azure/AKS GitHub #4988](https://github.com/Azure/AKS/issues/4988)
 - [Node images — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/node-images)
 - [Scale a cluster — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/scale-cluster)
 - [Upgrade the OS version for AKS node pools — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/upgrade-os-version)

@@ -1,5 +1,5 @@
 ---
-title: AKS 관리형 NGINX에서 Gateway API로…11월 지원 종료 전 무중단 이전 절차
+title: AKS 관리형 NGINX에서 Gateway API로…11월 말 지원 종료 뒤 무중단 이전 절차
 slug: 2026-10-30-aks-migration-1-nginx-to-gateway-api
 topic: cloud
 published_at: 2026-10-30T01:00:00+09:00
@@ -10,31 +10,34 @@ tags:
   - Kubernetes
   - Gateway API
   - NGINX
-summary: AKS 실전 이전 가이드 5회 연재의 첫 편. 애플리케이션 라우팅 애드온의 관리형 NGINX는 2026년 11월 이후 Azure 지원을 받지 못한다. Microsoft 공식 이전 가이드를 따라 Gateway API 구현을 나란히 띄우고, ingress2gateway로 변환하고, DNS로 전환하는 순서를 정리한다.
+summary: AKS 실전 이전 가이드 5회 연재의 첫 편. 애플리케이션 라우팅 애드온의 관리형 NGINX는 2026년 11월 말로 공식 지원이 끝났고, 종료 직전 터진 NGINX2Root 취약점 긴급 패치가 사실상 마지막 보안 대응이 됐다. Microsoft 공식 이전 가이드를 따라 Gateway API 구현을 나란히 띄우고, ingress2gateway로 변환하고, DNS로 전환하는 순서를 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+updated_at: 2026-12-13T18:10:00+09:00
 tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2026-12-01
-      note: 관리형 NGINX 지원 종료(11월) 이후 기존 클러스터 처리에 대한 공식 안내 확인
+  status: closed
+  last_update:
+    at: 2026-12-13T18:10:00+09:00
+    note: 11월 말 지원 종료 도래·NGINX2Root(CVE-2026-123007 등) 긴급 핫픽스와 기존 클러스터 강제 삭제 미공지 반영
 series:
   slug: aks-migration
   part: 1
   label: 1편
 ---
 
-# AKS 관리형 NGINX에서 Gateway API로…11월 지원 종료 전 무중단 이전 절차
+# AKS 관리형 NGINX에서 Gateway API로…11월 말 지원 종료 뒤 무중단 이전 절차
 
 ## 한눈에 보기
 
-[AKS 입문 3회](https://now.zeta4.net/a/2026-10-30-aks-103-networking)에서 짚었듯, AKS 애플리케이션 라우팅 애드온의 관리형 NGINX는 2026년 11월까지만 중요 보안 패치를 받는다. Microsoft 문서는 관리형 NGINX를 쓰고 있다면 11월까지 이전해야 한다고 적었다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api)). 이 연재는 입문편에서 "옮겨야 한다"고 한 것들을 실제 절차로 푼다. 첫 편은 가장 급한 인그레스 이전이다.
+[AKS 입문 3회](https://now.zeta4.net/a/2026-10-30-aks-103-networking)에서 짚었듯, AKS 애플리케이션 라우팅 애드온의 관리형 NGINX는 2026년 11월 말로 공식 중요 보안 패치 지원이 종료됐다. Microsoft 문서와 11월 20일 보안 공지는 관리형 NGINX 지원이 11월 말에 끝난다며 대안으로 즉시 이전할 것을 권고했다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/app-routing), [Azure/AKS#6116](https://github.com/Azure/AKS/issues/6116)). 이 연재는 입문편에서 "옮겨야 한다"고 한 것들을 실제 절차로 푼다. 첫 편은 가장 급한 인그레스 이전이다.
 
 연재 순서: 1회 관리형 NGINX에서 Gateway API로, [2회 kubenet에서 Azure CNI Overlay로](https://now.zeta4.net/a/2026-10-30-aks-migration-2-kubenet-to-cni-overlay), [3회 pod 관리 ID에서 워크로드 ID로](https://now.zeta4.net/a/2026-10-30-aks-migration-3-pod-identity-to-workload-id), [4회 2027년 6월 강제 업그레이드 대비](https://now.zeta4.net/a/2026-10-30-aks-migration-4-upgrade-before-2027), [5회 노드 OS 이전](https://now.zeta4.net/a/2026-10-30-aks-migration-5-node-os).
 
-## 11월 이후 무슨 일이 생기나
+## 11월 말 지원 종료 이후 상황
 
-공식 자료가 말하는 것은 세 가지다. 관리형 NGINX는 11월 이후 Azure 지원이 끝나고, 보안 패치가 더 나오지 않으며, AKS 블로그에 따르면 11월 이후에는 새로 배포하지 않아 기본으로 보이지 않게 된다([AKS 블로그](https://blog.aks.azure.com/2026/06/10/app-routing-gateway-api-ga)). 기존 클러스터에서 강제로 지워지는지, 정확한 종료일이 언제인지는 공식 자료에 나와 있지 않다. 당장 트래픽이 끊기지는 않더라도, 인터넷에 노출된 구성 요소가 패치 없이 남는다는 점이 핵심 위험이다. 커뮤니티 ingress-nginx는 이미 2026년 3월에 유지보수가 끝났다.
+공식 자료가 밝힌 변화는 세 가지다. 관리형 NGINX는 2026년 11월 말로 Azure 공식 지원이 끝났고, 앞으로 새 보안 패치를 기대할 수 없으며, AKS 블로그에 따르면 11월 이후에는 새로 배포하지 않아 기본으로 보이지 않게 된다([AKS 블로그](https://blog.aks.azure.com/2026/06/10/app-routing-gateway-api-ga)). 다만 12월 13일 기준 Microsoft Learn 문서([app-routing](https://learn.microsoft.com/en-us/azure/aks/app-routing), [app-routing-gateway-api](https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api))와 공식 은퇴 추적 이슈([Azure/AKS#5516](https://github.com/Azure/AKS/issues/5516))에는 기존 클러스터의 관리형 NGINX 컨트롤러를 강제로 삭제하거나 차단한다는 후속 공지가 올라와 있지 않다. 트래픽이 당장 끊기지는 않더라도, 인터넷에 노출된 구성 요소가 패치 없이 남는다는 점이 핵심 위험이다. 커뮤니티 ingress-nginx는 이미 2026년 3월에 유지보수가 끝났다.
+
+이 위험은 지원 종료 직전에 현실이 됐다. 11월 18일 F5가 공개한 NGINX2Root 취약점 묶음 가운데 `ingress-nginx`에 해당하는 HTTP/2 취약점(`CVE-2026-123633`, `CVE-2026-123007`)과 DNS 리졸버 취약점(`CVE-2026-123634`), 서비스 거부 취약점(`CVE-2026-118899`)이 확인됐다. AKS 팀은 11월 20일 보안 공지([Azure/AKS#6116](https://github.com/Azure/AKS/issues/6116))에서 `ingress-nginx`가 모든 HTTPS 트래픽에 HTTP/2를 기본 활성화하고 컨트롤러 파드가 클러스터 전체의 Secret을 읽을 수 있어 클러스터 전역 위험으로 번질 수 있다고 경고했다. AKS는 네 취약점을 모두 막은 이미지(`v1.13.11-9` 이상)를 내고 리전별 자동 핫픽스를 수 주에 걸쳐 배포하면서도, "관리형 NGINX 지원은 11월 말 종료되므로 즉시 대안으로 이전하라"고 못 박았다. 아직 남아 있는 클러스터라면 먼저 `kubectl -n app-routing-system get pods -o custom-columns=NAME:.metadata.name,IMAGE:.spec.containers[*].image | grep ingress-nginx/controller`로 `v1.13.11-9` 이상이 반영됐는지 확인한 뒤 아래 절차로 이전을 서둘러야 한다.
 
 ## 어디로 옮길까
 
@@ -150,15 +153,22 @@ kubectl delete nginxingresscontrollers.approuting.kubernetes.azure.com --all
 
 ## 정리
 
-- 11월 이후 관리형 NGINX는 패치 없이 남는다. 지금 이전 일정을 잡는다.
+- 관리형 NGINX 공식 지원은 2026년 11월 말로 끝났다. 아직 남아 있다면 NGINX2Root 핫픽스(`v1.13.11-9` 이상) 적용을 확인하고 즉시 이전한다.
 - 크기 제한·속도 제한·Lua가 필요하면 `approuting-istio` 대신 AGC를 검토한다.
 - 나란히 띄우고, `curl --resolve`로 검증하고, DNS로 바꾸고, NGINX는 마지막에 지운다.
 - ingress2gateway 결과물은 출발점일 뿐이다. 경고가 난 어노테이션은 하나씩 확인한다.
 
 다음 회에서는 되돌릴 수 없는 작업인 kubenet에서 Azure CNI Overlay로의 이전을 다룬다.
 
+## 갱신 기록
+
+- 2026-12-13: 2026년 11월 말 관리형 NGINX 공식 지원 종료 도래와 11월 20일 AKS NGINX2Root 보안 공지(Azure/AKS#6116, `v1.13.11-9` 이상 자동 핫픽스) 반영. 12월 13일 기준 기존 클러스터 강제 삭제 공지가 없음을 확인하고 추적 종료
+
 ## 출처
 
+- [Managed NGINX ingress with the application routing add-on — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/app-routing)
+- [[CVE] App Routing Ingress-NGINX NGINX2Root — Azure/AKS GitHub #6116(2026-11-20)](https://github.com/Azure/AKS/issues/6116)
+- [Retirement of Managed NGINX in application routing add-on — Azure/AKS GitHub #5516](https://github.com/Azure/AKS/issues/5516)
 - [Application routing Gateway API implementation — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api)
 - [Migrate from application routing NGINX to Gateway API — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/app-routing-nginx-to-gateway-api-migration)
 - [Managed Gateway API installation — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/managed-gateway-api)

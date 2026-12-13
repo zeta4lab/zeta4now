@@ -12,11 +12,17 @@ tags:
 summary: AKS 실전 이전 가이드 5회 연재의 4회. 2027년 6월 1일부터 AKS는 지원이 끝난 클러스터를 유지보수 시간대도, deprecated API 검사도, 롤백도 없이 강제로 업그레이드한다. 위험 클러스터 찾기, deprecated API 점검, 컨트롤 플레인과 노드풀 순서, 자동 업그레이드 루틴을 정리한다.
 generated_by: claude
 model: claude-opus-5-5
+updated_at: 2026-12-13T18:10:00+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-13T18:10:00+09:00
+    note: Kubernetes 1.34 지원 종료(11월) 도래, 1.38 preview 미출시(업스트림 RC 단계) 및 11월 17일 AKS 블로그 안내 반영
   checkpoints:
-    - date: 2026-12-01
-      note: Kubernetes 1.34 지원 종료(11월) 반영과 1.38 preview 출시 여부 확인
+    - date: 2027-02-28
+      note: Kubernetes 1.38 preview·GA 출시 여부와 1.35 지원 종료(3월) 전 일정 확인
+    - date: 2027-06-01
+      note: AKS 플랫폼 주도 강제 업그레이드(1.35 이하·1.32 LTS 이하) 시행 확인
 series:
   slug: aks-migration
   part: 4
@@ -41,25 +47,29 @@ series:
 
 마이너 버전은 한 번에 하나씩 올리고, 컨트롤 플레인 다음에 노드풀 순서로 진행한다. 노드 OS 종류(OS SKU)는 바꾸지 않는다. 2027년 6월 시점에 기대하는 버전은 일반 클러스터 1.36 이상, LTS 클러스터 1.33 LTS 이상이다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/platform-initiated-upgrades)).
 
-알림은 Resource Health(Degraded 표시), 포털 배너, Azure Advisor, AKS Communication Manager 이메일, 진단 및 문제 해결 화면으로 온다. 실제로 일어났는지는 활동 로그에서 `upgradeTrigger=PlatformInitiatedUnsupportedVersion`으로 확인한다.
+알림은 Resource Health(Degraded 표시), 포털 배너, Azure Advisor, AKS Communication Manager 이메일, 진단 및 문제 해결 화면으로 온다. 실제로 일어났는지는 활동 로그에서 `upgradeTrigger=PlatformInitiatedUnsupportedVersion`으로 확인한다. 11월 17일 공개된 AKS 엔지니어링 블로그는 플랫폼 주도 업그레이드가 리전·구독·버전별로 속도를 제한해 진행되므로 특정 하루가 아니라 예정된 달 또는 그 이후에 순차 실행된다고 설명했다([AKS 블로그](https://blog.aks.azure.com/2026/11/17/platform-initiated-upgrades)).
 
 ## 1단계: 위험한 클러스터 찾기
 
-구독이 여러 개라면 Azure Resource Graph로 한 번에 본다. 아래는 문서에 나온 쿼리다.
+구독이 여러 개라면 포털의 Kubernetes Center(preview)나 Azure Resource Graph로 한 번에 본다. 아래는 문서에 나온 쿼리다. 클러스터가 100개를 넘는 대규모 환경에서는 `--first 1000`과 응답의 `--skip-token`을 함께 써야 누락이 없다([AKS 블로그](https://blog.aks.azure.com/2026/11/17/platform-initiated-upgrades)).
 
 ```bash
 az graph query -q "resources | where type =~ 'microsoft.containerservice/managedclusters' | project clusterName = name, resourceGroup, subscriptionId, kubernetesVersion = properties.kubernetesVersion, tier = properties.sku.tier, supportPlan = properties.supportPlan | order by kubernetesVersion asc" --output table
 ```
 
-버전별 일정과 맞춰 본다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions)).
+버전별 일정과 맞춰 본다([Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions), [Azure/AKS Release 2026-10-25](https://github.com/Azure/AKS/releases/tag/2026-10-25)).
 
 | 버전 | 지원 종료 | 플랫폼 주도 업그레이드 |
 |---|---|---|
-| 1.32~1.35 | 1.34는 2026-11, 1.35는 2027-03 | 2027-06 |
+| 1.32~1.34 | 종료됨(1.34는 2026-11 종료, 1.31 LTS도 2026-11 종료) | 2027-06 |
+| 1.35 | 2027-03 | 2027-06 |
 | 1.36 | 2027-06 | 2027-09 |
 | 1.37 | 2027-10 | 2028-01 |
+| 1.38 | preview 대기(문서 표기 2026-11 preview·2027-02 GA, 12월 13일 현재 미출시) | 미정 |
 
-일반(비 LTS) 클러스터는 마이너 버전을 건너뛸 수 없다. 1.33에서 1.36으로 가려면 1.34, 1.35를 거쳐야 하므로, 오래된 클러스터일수록 일찍 시작해야 한다.
+2026년 11월을 지나면서 Kubernetes 1.34의 커뮤니티 지원(및 1.31 LTS)이 공식 종료됐다. 업스트림 1.34도 10월 28일 `v1.34.13`을 마지막으로 패치가 멈췄고, 현재 AKS 커뮤니티 지원 버전은 1.35·1.36·1.37 세 개뿐이다. 한편 Microsoft Learn 일정표는 1.38의 AKS preview를 2026년 11월, GA를 2027년 2월로 적고 있지만, 업스트림 Kubernetes 1.38 자체가 12월 10일 `v1.38.0-rc.1` 단계([Kubernetes 릴리스](https://github.com/kubernetes/kubernetes/releases))여서 12월 13일 현재 AKS 1.38 preview는 출시되지 않았다.
+
+일반(비 LTS) 클러스터는 마이너 버전을 건너뛸 수 없다. 1.33이나 지원이 끝난 1.34에서 1.36으로 가려면 중간 마이너 버전을 하나씩 거쳐야 하므로, 오래된 클러스터일수록 일찍 시작해야 한다.
 
 ```bash
 az aks get-upgrades --resource-group $RG --name $CLUSTER --output table
@@ -109,10 +119,17 @@ az aks maintenanceconfiguration add --resource-group $RG --cluster-name $CLUSTER
 - 컨트롤 플레인 → 노드풀 순서, 마이너 버전은 하나씩.
 - 따라잡은 뒤에는 `stable` 채널과 유지보수 시간대로 자동화한다.
 
-마지막 회에서는 노드 OS 이전, 특히 10월 31일 이미지가 삭제되는 Azure Linux 2.0과 Ubuntu 버전 전환을 다룬다.
+마지막 회에서는 노드 OS 이전, 특히 10월 31일 이미지 삭제가 예고된 Azure Linux 2.0과 Ubuntu 버전 전환을 다룬다.
+
+## 갱신 기록
+
+- 2026-12-13: Kubernetes 1.34 커뮤니티 지원(및 1.31 LTS) 11월 종료 도래, 1.38 AKS preview 미출시(업스트림 `v1.38.0-rc.1` 단계) 및 11월 17일 AKS 엔지니어링 블로그(리전·구독별 속도 제한, Resource Graph 페이지네이션) 반영. 다음 확인일을 2027년 2월 28일과 6월 1일로 설정
 
 ## 출처
 
+- [Strengthening AKS security with platform-initiated upgrades — AKS 블로그(2026-11-17)](https://blog.aks.azure.com/2026/11/17/platform-initiated-upgrades)
+- [AKS Release 2026-10-25 — Azure/AKS GitHub](https://github.com/Azure/AKS/releases/tag/2026-10-25)
+- [Kubernetes Releases (v1.34.13, v1.38.0-rc.1) — kubernetes/kubernetes GitHub](https://github.com/kubernetes/kubernetes/releases)
 - [Platform-initiated upgrades for unsupported AKS clusters — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/platform-initiated-upgrades)
 - [Supported Kubernetes versions in AKS — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions)
 - [Stop cluster upgrades on API breaking changes — Microsoft Learn](https://learn.microsoft.com/en-us/azure/aks/stop-cluster-upgrade-api-breaking-changes)
