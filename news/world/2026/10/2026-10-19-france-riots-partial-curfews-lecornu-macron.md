@@ -3,7 +3,7 @@ title: 르코르뉘 "오늘 밤부터 부분적·국지적 통행금지"…마�
 slug: 2026-10-19-france-riots-partial-curfews-lecornu-macron
 topic: world
 published_at: 2026-10-19T23:45:00+09:00
-updated_at: 2026-12-09T20:32:00+09:00
+updated_at: 2026-12-13T13:45:00+09:00
 tags:
   - 프랑스
   - 르코르뉘
@@ -18,11 +18,11 @@ model: claude-fable-5-1
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-09T20:32:00+09:00
-    note: 12월 8일 르코르뉘 총리 사회보장재정법안(PLFSS 2027) 1부 49.3 발동 및 좌파 불신임안(12월 11일 표결 예정) 반영
+    at: 2026-12-13T13:45:00+09:00
+    note: 12월 11일 르코르뉘 내각 좌파 불신임안 2건(172표·125표) 부결로 존속, 연쇄 49.3 발동 및 국민연합(RN) 불신임 불참 선언 반영
   checkpoints:
-    - date: 2026-12-12
-      note: 사회보장재정법안 49.3 발동에 따른 12월 11일 하원 불신임안 표결 결과 및 정부 존속 여부
+    - date: 2026-12-15
+      note: 12월 14일(월) 하원 후속 불신임안 표결(사회보장 2부·예산안 1부 49.3) 결과 및 최종 채택 여부
     - date: 2026-12-17
       note: 2027년 예산안 헌법 47조 70일 기한. 상원 표결(12월 9일 예정)과 합동위원회 결과
 ---
@@ -199,6 +199,12 @@ CGT가 부르고 공공부문 노조가 따른 17일 파업·시위는 내무부
 
 LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 즉각 불신임안 2건을 제출했고, 하원 본회의 토론과 표결은 12월 11일(금)로 잡혔다. 재적 577석 기준 과반인 289표 이상이 찬성해야 정부가 무너지고 법안이 폐기된다. LCP는 이번 49.3이 정부가 불신임을 넘기더라도 사회보장 예산과 국가 예산 최종 채택까지 이어질 연쇄 49.3의 첫 단추라고 전했다([LCP](https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite)). 오르도낭스를 피한 정부가 표결 없는 49.3 국면으로 본격 진입한 만큼, 11일 불신임 표결에서 야권 표가 289표를 넘는지 여부가 르코르뉘 내각과 2027년 예산 전체의 분수령이 된다.
 
+## 12월 11일: 좌파 불신임안 2건 부결로 내각 존속, 연쇄 49.3 발동과 국민연합(RN)의 불참 선언
+
+세바스티앵 르코르뉘 총리 내각은 12월 11일(금) 오전 하원 본회의에서 좌파 야권이 제출한 불신임안 2건을 모두 넘기며 존속했다([Boursorama(로이터)](https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053), [Anadolu Agency](https://aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659)). 재적 574석 기준 의결 정족수인 과반 288표가 필요했으나, 사회당이 낸 불신임안은 **172표**, 굴복하지않는프랑스(LFI)·녹색당·공산당(GDR)이 공동 제출한 불신임안은 **125표**에 그쳐 모두 부결됐다([Boursorama(로이터)](https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053), [Anadolu Agency](https://aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659)). 극우 국민연합(RN)이 연금 물가연동제(1.8% 인상) 유지와 연금소득 10% 공제 개편에 따른 저소득 퇴직자 과세 완화 양보를 얻어낸 뒤 불신임 표결에 불참했기 때문이다([The Connexion](https://www.connexionfrance.com/politics/french-government-survives-two-no-confidence-votes-as-budget-advances/834947), [Boursorama(로이터)](https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053)).
+
+불신임안이 부결되면서 2027년 사회보장재정법안(PLFSS) 1부가 자동 채택됐고, 르코르뉘 총리는 곧바로 같은 날 오후 PLFSS 2부와 2027년 국가예산안(PLF) 1부(세입)에 대해 연달아 헌법 49.3조를 추가 발동했다([Boursorama(로이터)](https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053)). 좌파 진영은 이에 맞서 새 불신임안 2건을 제출해 12월 14일(월) 본회의 심의·표결을 예고했으나, 국민연합의 예산 담당 장필리프 탕기 의원은 11일 본회의장 밖에서 "우리가 요구한 승리를 얻어냈고 더 이상 레드라인은 없다. 예산이 없는 것보다 나쁜 예산이 낫다"며 국가예산안 49.3에 대해서도 불신임안을 내지 않고 좌파 안에도 찬성하지 않겠다고 선언했다([LCP](https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn)). 이로써 르코르뉘 내각은 사실상 국민연합의 묵시적 불신임 유예에 기대어 2027년 사회보장 예산과 국가 예산 처리를 강행하는 구도에 들어섰다. 이는 해석이다.
+
 ## 의미
 
 이번 대응의 특징은 정부가 비상사태 대신 지사 단위의 부분 통행금지와 집회 금지권이라는 '아래로부터의' 수단을 골랐다는 점이다. 르코르뉘 총리가 상황이 "매우 제각각"이라고 말한 데서 보이듯, 리모주·마르세유·릴처럼 피해가 집중된 도시와 그렇지 않은 곳을 한 틀로 묶기 어렵고, 전국 비상사태는 대선을 앞둔 정부가 치러야 할 정치적 비용이 크다. 다만 통행금지의 실효성은 24일 노란조끼 2차 시위에서 바로 시험된다. 뉘녜스 장관 스스로 "극도로 기동성이 높은 집단"에 경찰 전략이 맞지 않았다고 인정한 만큼, 고정된 구역을 지키는 통행금지가 이동하며 약탈하는 집단에 얼마나 효과를 내느냐가 관건이다.
@@ -251,9 +257,14 @@ LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 
 - 2026-11-21: 상원의 18일 사회보장재정법안 가결(201 대 124)과 주요 수정, 20일 2027년 예산안 상원 심의 시작과 정부 발언, 퇴직자 시위와 경찰 정당방위 추정법 가결 반영. 11월 21일 확인 일정 제거, 12월 17일 일정 추가
 - 2026-11-27: 26일 사회보장재정법안 합동위원회 결렬, 50일 기한 경과와 정부의 오르도낭스 미사용 방침, 하원 재독회 일정, 스미크 인상 데크레(n° 2026-1082) 관보 게재 반영. 11월 26일 확인 일정을 12월 7일로 변경
 - 2026-12-09: 12월 8일 르코르뉘 총리의 사회보장재정법안(PLFSS 2027) 서두 조항·1부 헌법 49.3조 발동 및 좌파 불신임안 2건 제출(12월 11일 표결 예정) 반영. 12월 7일 확인 일정을 12월 12일로 변경
+- 2026-12-13: 12월 11일 하원 좌파 불신임안 2건(사회당 172표·LFI 등 125표, 정족수 288표 미달) 부결로 르코르뉘 내각 존속·PLFSS 1부 채택, 같은 날 PLFSS 2부·PLF 1부 연쇄 49.3 발동 및 국민연합(RN)의 불신임 불참 선언 반영. 12월 12일 확인 일정을 12월 15일(14일 후속 불신임 표결 결과)로 변경
 
 ## 출처
 
+- [Lecornu en passe de survivre aux censures sur les budgets 2027 — Boursorama(로이터, 2026-12-11)](https://www.boursorama.com/impots/actualites/lecornu-en-passe-de-survivre-aux-censures-sur-les-budgets-2027-696fe1f28401ef3466d076653bd72053)
+- [Budget de l'État: "pas de raison de censurer", annonce le député Jean-Philippe Tanguy (RN) — LCP (2026-12-11)](https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn)
+- [French Premier Lecornu survives no-confidence motions in parliament — Anadolu Agency (2026-12-11)](https://aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659)
+- [French government survives two no-confidence votes as budget advances — The Connexion (2026-12-11)](https://www.connexionfrance.com/politics/french-government-survives-two-no-confidence-votes-as-budget-advances/834947)
 - [Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale — LCP (2026-12-08)](https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite)
 - [Budget 2027 de la Sécurité sociale : échec de la tentative de compromis — Public Sénat (2026-11-26)](https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs)
 - [Budget de la Sécu : échec de la réunion de conciliation — LCP (2026-11-26)](https://lcp.fr/actualites/info-lcp-budget-de-la-secu-echec-de-la-reunion-de-conciliation-entre-deputes-et)
