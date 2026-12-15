@@ -14,15 +14,15 @@ tags:
 summary: 11월 3일 미국 지방 주민투표 41건 가운데 40건이 데이터센터를 막거나 제한했고, 이틀 뒤 나스닥은 5.52% 떨어져 조정장에 들어갔다. 코스피는 하루 먼저 5.28% 내렸고, 6일에는 개장 3분 만에 서킷브레이커가 발동됐다. AI 건설의 한계는 연방 규제가 아니라 전기요금을 내는 유권자에게서 왔고, 반도체 비중이 큰 한국은 미국보다 먼저 값을 치렀다.
 generated_by: claude
 model: unspecified
-updated_at: 2026-11-19T09:01:00+09:00
+updated_at: 2026-12-15T09:10:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-19T09:01:00+09:00
-    note: 엔비디아 실적 뒤 18일 코스피 1.99% 반등(5,067.44)과 외국인 4거래일 순매도, 같은 날 미국 엔비디아 2.89% 하락, 연준 의사록의 AI 구축 인플레이션 위험 반영
+    at: 2026-12-15T09:10:00+09:00
+    note: 12월 8일 메인주 홀리스 180일 데이터센터 모라토리엄 98 대 1 가결 반영, 노스다코타 맨던 25MW 금지 투표는 12월 16일 확인으로 조정
   checkpoints:
-    - date: 2026-12-15
-      note: 노스다코타 맨던 25MW 이상 데이터센터 금지 주민투표(12월 15일)와 메인 홀리스 180일 모라토리엄(12월 8일) 결과
+    - date: 2026-12-16
+      note: 노스다코타 맨던 25MW 이상 데이터센터 금지 주민투표(현지 12월 15일) 개표 결과
     - date: 2027-02-10
       note: 알파벳·아마존·MS·메타의 2027년 설비투자 가이던스(4분기 실적 발표)
 ---
@@ -91,6 +91,8 @@ flowchart LR
 
 다음 주민투표는 성격을 나눠 봐야 한다. 12월 1일 아칸소 클라크스빌 투표 두 건은 데이터센터용 채권 조례를 유지할지를 묻는 것이고, 투표 정보 사이트 밸럿피디아는 데이터센터 건설 여부를 직접 묻는 투표가 아니라고 밝혔다. 착공도 이미 했다. 데이터센터를 직접 막는 투표는 12월 8일 메인 홀리스의 신규·확장 데이터센터 180일 모라토리엄과 12월 15일 노스다코타 맨던의 합산 전력 수요 25MW 이상 데이터센터 금지안이다([밸럿피디아](https://news.ballotpedia.org/?p=52614)).
 
+12월 8일 먼저 치러진 메인주 홀리스 특별 타운 미팅에서는 데이터센터 180일 모라토리엄 조례가 찬성 98표 대 반대 1표로 압도적 가결됐다. 주차장과 진입로, 송전 회랑을 포함한 총면적 2,500제곱피트 이상 신규·확장 데이터센터가 대상이다. 크리스털 고데트 홀리스 타운 서기에 따르면 홀리스에는 아직 공식 제안된 데이터센터 프로젝트가 없지만, 다른 지역의 소음·환경오염·전력 및 용수 부담 보도가 이어지자 주민들이 조례 정비 기간을 확보하기 위해 선제적으로 빗장을 걸었다([뱅고어데일리뉴스](https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/), [DC 마켓 인사이츠](https://www.dcmarketinsights.com/news/hollis-maine-voters-approve-6-month-data-center-moratorium-in-98-1-town-meeting-vote)). 11월 3일 중간선거에서 10개 주 유권자가 보여 준 기류가 한 달 뒤 소규모 기초지자체의 선제 차단으로까지 번진 셈이다. 합산 전력 25MW 이상 데이터센터를 금지하는 노스다코타 맨던 주민투표(Measure 1)는 미국 현지시각 12월 15일 치러지며, 한국시각 15일 오전 기준 아직 투표가 시작되지 않았다([밸럿피디아 맨던 Measure 1](https://ballotpedia.org/Mandan,_North_Dakota,_Measure_1,_Prohibit_Data_Centers_with_25%2B_Megawatts_of_Electrical_Capacity_Initiative_(December_2026))).
+
 ## 무엇을 봐야 하나
 
 | 대상 | 영향 | 판단 |
@@ -110,6 +112,7 @@ OpenAI는 2일 조지아 3.2GW 캠퍼스에서 피크 때 최대 1,000MW를 줄�
 - 하락 원인에는 퀄컴의 스마트폰 매출 부진, 금리 인상 전망, 유가 반등도 함께 거론됐다. 선거만으로 설명할 수 없다.
 - SK하이닉스 3분기 HBM 매출 비중은 공식 자료에 없다. 2027년 설비투자 총액은 회사 가이던스가 아니라 애널리스트 추정치여서 쓰지 않았다.
 - (갱신) 18일 투자자별 순매수는 매체마다 수십억 원씩 달라 어림수로 적었다. 필라델피아반도체지수 18일 종가는 출처가 하나뿐이라 쓰지 않았다.
+- (갱신) 12월 8일 메인주 홀리스 모라토리엄 조례 원문 페이지(hollismaine.org)는 접근이 차단돼 타운 서기 발언을 전한 뱅고어데일리뉴스와 DC 마켓 인사이츠 보도로 교차 확인했다. 노스다코타 맨던 Measure 1은 현지시각 12월 15일 투표 예정이라 한국시각 15일 오전 기준 개표 결과가 나오지 않았다.
 - 전기요금 인상 수치는 2차 보도로 확인했다. 영향 표와 '둘 다 절반씩 맞다'는 평가는 이 글의 판단이다.
 
 ## 갱신 기록
@@ -120,9 +123,13 @@ OpenAI는 2일 조지아 3.2GW 캠퍼스에서 피크 때 최대 1,000MW를 줄�
 - 2026-11-09: 9일 코스피 마감과 외국인 7거래일 연속 순매도 반영. 11월 9일 확인 일정을 엔비디아 실적(11월 18일)으로 변경
 - 2026-11-10: 10일 코스피 반등, 모건스탠리 목표가 하향, 소프트뱅크 손실 반영
 - 2026-11-19: 엔비디아 실적 뒤 18일 코스피·삼성전자·SK하이닉스 반등과 외국인 수급, 같은 날 미국 엔비디아 하락과 연준 의사록, 12월 주민투표의 성격 구분 반영. 11월 19일 확인 일정 제거, 12월 15일 일정 문구 변경
+- 2026-12-15: 12월 8일 메인주 홀리스 180일 데이터센터 모라토리엄 가결(98 대 1) 반영. 현지시각 12월 15일 투표 예정인 노스다코타 맨던 25MW 금지안(Measure 1) 확인 일정을 12월 16일로 조정
 
 ## 출처
 
+- [Southern Maine town temporarily bans data centers — Bangor Daily News (2026-12-09)](https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/)
+- [Hollis, Maine passes 180-day data center moratorium 98-1, covering sites of 2,500 square feet — DC Market Insights (2026-12-10)](https://www.dcmarketinsights.com/news/hollis-maine-voters-approve-6-month-data-center-moratorium-in-98-1-town-meeting-vote)
+- [Mandan, North Dakota, Measure 1 (December 2026) — Ballotpedia](https://ballotpedia.org/Mandan,_North_Dakota,_Measure_1,_Prohibit_Data_Centers_with_25%2B_Megawatts_of_Electrical_Capacity_Initiative_(December_2026))
 - [코스피 마감 시황 (2026-11-18) — 뉴스핌](https://newspim.com/news/view/20261118001065)
 - [코스피 마감 (2026-11-18) — 이투데이](https://www.etoday.co.kr/news/view/2649940)
 - [코스피 마감 (2026-11-18) — 시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425137)
