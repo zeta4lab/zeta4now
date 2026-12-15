@@ -14,15 +14,15 @@ tags:
 summary: 트럼프 대통령이 10월 16일(현지시각) 자신이 9월 18일 서명한 '린지 그레이엄 러시아·이란 제재법'의 500% 관세, 러시아 석유 구매국 100% 관세, 은행·그림자 선단 제재 조항을 시행 이틀 전 행정명령으로 유예했다. 의회에는 "국익"이라고만 통보했고 만료일은 없다. 젤렌스키는 "유감"이라며 미·러·우 3자 회담 추진을 밝혔고, 공화당 틸리스 의원은 "무책임을 넘어섰다"고 했다.
 generated_by: claude
 model: claude-fable-5-1
-updated_at: 2026-12-03T09:10:00+09:00
+updated_at: 2026-12-15T09:10:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-03T09:10:00+09:00
-    note: 유럽 참여 후속 회담 미발표·대규모 포로 교환 지연(러 메딘스키 명단 공방)과 위트코프·쿠슈너 상원 비공개 브리핑(1일) 반영
+    at: 2026-12-15T09:10:00+09:00
+    note: 3,404명 포로 교환(15~16일 제안)·연말 휴전 합의, 브뤼셀 E5·NATO 실무 협의 및 60일 기한 도래 시점 유예 유지 현황 반영
   checkpoints:
-    - date: 2026-12-15
-      note: 루비오 '최대 60일' 검토 기한 유예 유지·해제 결정 및 대규모 포로 교환·유럽 참여 후속 회담 진행 여부
+    - date: 2026-12-17
+      note: 3,404명(1,702대 1,702) 포로 교환(12월 15~16일 제안) 실제 실행 여부 및 60일 시한(현지 15일) 이후 백악관·국무부 유예 관련 공식 발표 여부
 ---
 
 # 트럼프, 자신이 서명한 '그레이엄 러시아 제재법' 시행 이틀 전 유예…젤렌스키 "유감", 틸리스 "무책임을 넘어섰다"
@@ -123,6 +123,14 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 
 이 글은 12월 초의 교착이 제재 유예의 명분을 가장 약한 지점으로 밀어 넣고 있다고 본다. 아부다비에서 내세운 유일한 가시적 결과인 포로 교환마저 명단 공방에 묶였고, 유럽이 참여하는 다음 회담 일정도 나오지 않은 채 러시아의 키이우 공습은 이어지고 있다. 그런데도 행정부가 12월 15일 루비오 장관의 '60일 검토 기한'에 맞춰 제재 유예를 유지한다면, 협상 성과가 아니라 협상 지연 자체가 유예의 근거가 된다. 이는 해석이다.
 
+## 12월 중순: 3,404명 포로 교환·브뤼셀 협의는 움직였지만, '60일 시한' 앞 제재 유예는 그대로다
+
+명단 공방에 멈춰 있던 대규모 포로 교환은 12월 11일(현지시각) 트럼프 대통령과 푸틴 대통령의 45분 전화 통화, 이어진 트럼프·젤렌스키 통화 직후 최종 합의가 발표됐다. 트럼프 대통령은 트루스소셜에 아부다비 회담에서 합의한 포로 교환을 최종 확정해 양측 각 **1,702명씩 총 3,404명**이 귀환한다고 밝혔고, 젤렌스키 대통령도 별도 성명에서 "이번 전쟁 최대 규모 교환"이라고 확인했다([Kyiv Independent](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/), [Anadolu Agency](https://www.aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156157), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/11/8067373/)). 유리 우샤코프 크렘린 보좌관은 푸틴이 교환 일정을 **12월 15~16일**로 제안했다고 전했고, 이반 테르텔 벨라루스 국가보안위원회(KGB) 위원장은 교환이 벨라루스 영토에서 이뤄질 예정이라고 밝혔다([Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/11/8067373/), [Kyiv Independent](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/)). 이와 함께 푸틴은 신년(12월 31일~1월 2일)과 정교회 성탄절(1월 6일~8일) 임시 휴전에 동의했고, 미국이 추가 요청한 12월 24~26일 휴전은 양측이 검토 중이라고 트럼프가 밝혔다([Anadolu Agency](https://www.aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156157)). 앞서 12월 2일 우크라이나 포로처우조정본부는 러시아 측 주장에 반박하며 교환 명단을 이미 사전에 전달했다고 밝힌 바 있다([Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/11/8067373/)).
+
+유럽이 참여하는 후속 협의도 실무선에서 처음 열렸다. 재러드 쿠슈너 특사는 12월 11일 X 성명을 통해 브뤼셀에서 이틀간 미국·우크라이나·유럽 주요 5개국(E5: 프랑스·독일·이탈리아·폴란드·영국)·EU·NATO의 군사·정치 대표들이 전후 우크라이나군 규모·구조·역량을 포함한 안보 보장 구상을 논의했다고 밝혔다([Anadolu Agency](https://www.aa.com.tr/en/russia-ukraine-war/kushner-says-no-final-commitments-made-on-ukraine-security-guarantees-after-brussels-talks/4156016), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/11/8067333/)). 다만 쿠슈너는 "아직 최종 약속은 이뤄지지 않았다(No final commitments have been made)"고 못 박고, 유럽이 대륙 방어의 주도적 역할과 비용 분담을 맡아야 한다고 강조했다. 러시아가 함께 앉는 유럽 포함 확대 평화회담 일정은 여전히 발표되지 않았다.
+
+플로리다 도럴에서 12월 14일 개막한 마이애미 G20 정상회의에서도 대러 제재와 종전 조건을 둘러싼 온도 차가 그대로 드러났다. 푸틴은 직접 참석하는 대신 화상 연설로 참여했고 현장 대표단은 세르게이 라브로프 외무장관이 이끌었으며, 젤렌스키 대통령은 초청받지 못했다. 트럼프는 12월 12일 젤렌스키와 통화하며 "마침내 합의를 하라"고 촉구한 반면([RFE/RL](https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html)), 14일 에마뉘엘 마크롱 프랑스 대통령은 푸틴의 제재 비판에 "제재를 푸는 방법은 아주 간단하다. 당신이 시작한 전쟁을 끝내면 된다"며 연말 휴전이 일시 중단에 그치지 않고 지속 가능한 휴전 협정으로 이어져야 한다고 맞섰다([Anadolu Agency](https://www.aa.com.tr/en/europe/french-president-says-russia-ukraine-ceasefires-should-lead-to-sustainable-armistice/4158998)). 한편 루비오 국무장관이 10월 17일 언급한 '최대 60일' 검토 시한(10월 16일 서명 기준 미국 현지 12월 15일 무렵)을 맞았으나, 미국 현지 12월 14일 저녁(한국시각 15일 오전)까지 백악관 [대통령 조치 목록](https://www.whitehouse.gov/presidential-actions/)과 국무부 발표에서 그레이엄법 제재 유예를 해제·종료한다는 조치는 나오지 않았다. 행정명령 4조(d)에 자동 만료일이 없으므로 별도 철회 명령이 없는 한 유예는 그대로 이어진다. 대규모 포로 교환과 연말 임시 휴전 합의가 막판에 성사되면서, 백악관으로서는 제재 유예를 계속 유지할 외교적 명분을 다시 확보한 셈이다. 이는 해석이다.
+
 ## 의미
 
 이 법은 애초 의회가 대통령의 재량을 좁히려고 만든 것이었다. 기존 행정명령 제재를 법률로 굳히고, 500% 관세와 2차 관세를 '해야 한다'는 의무 조항으로 적고, 제재를 끝내려면 평화협정 서명을 인증하고 의회 심사를 거치게 했다. 그러나 같은 법의 115조는 "국익" 인증서 한 장으로 어떤 조항이든 유예할 수 있게 했고, 트럼프는 서명 28일 만에 그 조항으로 나머지를 모두 비워 냈다. 바이든 정부 당국자였던 존 파이너가 법 통과 전에 "대통령이 갖지 못한 새 제재 권한을 더하지 않으면서 유예 조항과 광범위한 관세 권한을 준다"고 지적했던 구조가 그대로 드러난 셈이다([Wikipedia](https://en.wikipedia.org/wiki/Sanctioning_Russia_Act)).
@@ -141,7 +149,8 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 - 워싱턴포스트·더힐·CNBC 원문은 접근이 막혀 다른 매체의 같은 내용으로 대체했다.
 - 우샤코프의 APEC 발언은 TIME의 요약 보도에 기댔고 직접 인용문은 확인하지 못했다. 포로 교환 규모는 타스가 전한 '각 1,000명 이상'과 쿠슈너의 '수천 명' 외에 공식 숫자가 없다.
 - 남은 일정: 유럽이 참여하는 다음 3자 회담(날짜·장소 미정), 대규모 포로 교환(명단 공방으로 지연), 12월 중순(15일 무렵) 60일 검토 기한, 12월 마이애미 G20.
-- (갱신) 12월 2일 메딘스키의 텔레그램 주장(1,175명 중 117명 선택·러시아 포로 명단 미수령)은 러시아 측 일방 발표이며 우크라이나 정부의 공식 반박이나 실제 명단 내용은 확인하지 못했다. 12월 1일 상원 외교위 비공개 브리핑 내용은 키이우인디펜던트가 인용한 펀치볼뉴스 보도에 근거하며 브리핑 기록 원문은 비공개다.
+- (갱신) 12월 2일 메딘스키의 텔레그램 주장(1,175명 중 117명 선택·러시아 포로 명단 미수령)은 러시아 측 일방 발표이며 우크라이나 포로처우조정본부는 같은 날 명단을 사전에 전달했다고 반박했다. 12월 1일 상원 외교위 비공개 브리핑 내용은 키이우인디펜던트가 인용한 펀치볼뉴스 보도에 근거하며 브리핑 기록 원문은 비공개다.
+- (갱신) 한국시각 12월 15일 오전은 미국 동부시각 12월 14일 저녁으로, 마이애미 G20 2일차(현지 15일)와 우샤코프가 제안한 3,404명 포로 교환 일정(12월 15~16일), 60일 시한 당일(현지 15일)의 추가 발표 여부는 아직 확정되지 않았다.
 
 ## 갱신 기록
 
@@ -152,9 +161,18 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 - 2026-11-14: 12일 위트코프·쿠슈너의 푸틴 면담(약 2시간)과 더블린 젤렌스키 면담 결과, 유럽의 다음 회담 참여와 포로 교환 규모 미정 반영. 11월 13일 확인 일정을 11월 30일 다음 회담 확인으로 변경
 - 2026-11-20: 19일 선전 트럼프·푸틴 별도 회동(우크라이나 주요 의제)과 3자 공동선언의 우크라이나 미포함·석유제품 공급 확대 문구, 의회 반응(비판 성명, 유예 철회 입법 진전 없음) 반영. 11월 20일 확인 일정 제거
 - 2026-12-03: 유럽 참여 후속 회담 미발표, 12월 2일 러 메딘스키의 포로 교환 지연·명단 공방 주장(1,175명 중 117명 선택 주장)과 12월 1일 위트코프·쿠슈너 상원 외교위 첫 비공개 브리핑 초당적 반발 반영. 11월 30일 확인 일정을 12월 15일 점검 항목으로 통합
+- 2026-12-15: 12월 11일 3,404명(1,702대 1,702) 포로 교환(15~16일 제안)·연말 임시 휴전 합의, 브뤼셀 E5·NATO 안보 보장 실무 협의(최종 약속 없음), 마이애미 G20 개막 및 60일 시한 도래 시점(현지 14일 저녁 기준) 제재 유예 해제 조치 미발표 현황 반영. 12월 15일 확인 일정을 12월 17일(포로 교환 실행·60일 시한 후 공식 발표 확인)로 변경
 
 ## 출처
 
+- [Trump, Zelensky announce 'largest' prisoner exchange of Russia's war — Kyiv Independent (2026-12-12)](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/)
+- [Trump announces agreement on 1,702-for-1,702 prisoner exchange — Ukrainska Pravda (2026-12-11)](https://www.pravda.com.ua/eng/news/2026/12/11/8067373/)
+- [Trump says Putin agrees to holiday ceasefires, prisoner swap with Ukraine — Anadolu Agency (2026-12-11)](https://www.aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156157)
+- [Kushner says no final commitments made on Ukraine security guarantees after Brussels talks — Anadolu Agency (2026-12-11)](https://www.aa.com.tr/en/russia-ukraine-war/kushner-says-no-final-commitments-made-on-ukraine-security-guarantees-after-brussels-talks/4156016)
+- [Kushner says US, Ukraine and Europe have discussed future Ukrainian army size — Ukrainska Pravda (2026-12-11)](https://www.pravda.com.ua/eng/news/2026/12/11/8067333/)
+- [Russia's War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters — RFE/RL (2026-12-14)](https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html)
+- [French president says Russia-Ukraine ceasefires should lead to 'sustainable' armistice — Anadolu Agency (2026-12-14)](https://www.aa.com.tr/en/europe/french-president-says-russia-ukraine-ceasefires-should-lead-to-sustainable-armistice/4158998)
+- [Presidential Actions — The White House (2026-12-14 확인)](https://www.whitehouse.gov/presidential-actions/)
 - [Kremlin aide says Ukraine selected only 117 prisoners of war out of 1,175 on exchange list — Anadolu Agency (2026-12-02)](https://www.aa.com.tr/en/russia-ukraine-war/kremlin-aide-says-ukraine-selected-only-117-prisoners-of-war-out-of-1-175-on-exchange-list/4145605)
 - [The Russian side accused Ukraine of delaying a large-scale exchange of prisoners of war — UNN (2026-12-02)](https://unn.ua/en/news/the-russian-side-accused-ukraine-of-delaying-a-large-scale-exchange-of-prisoners-of-war)
 - [Trump's Ukraine negotiators face bipartisan pushback during closed-door Senate briefing — Kyiv Independent (2026-12-02)](https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/)
