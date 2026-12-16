@@ -3,6 +3,7 @@ title: "'미국 법을 지키면 중국이 처벌한다'…한국의 대중 수�
 slug: 2026-12-01-us-china-business-advisory-outbound-investment-trap
 topic: world
 published_at: 2026-12-03T01:59:00+09:00
+updated_at: 2026-12-16T18:15:00+09:00
 summary: 2026년 11월 30일 미 국무부·국토안보부·무역대표부가 중국 국무원 법령 6건을 지목해 자산 압류·출국금지 위험을 경고하는 기업 합동 경보를 냈고, 바로 다음 날인 12월 1일 중국은 1억 달러 이상 해외투자를 사전 보고하는 대외투자 관리 방법을 시행했다. 이 글은 상무부와 재무부 없이 국무부·국토안보부·무역대표부가 경보를 낸 점이 대중 비즈니스 리스크의 성격 변화를 보여 준다고 본다. 같은 날 발표된 한국의 11월 대중국 수출은 사상 첫 월 300억 달러를 넘겼지만, 현지에 공장을 둔 한국 기업에는 두 나라 법이 정면충돌하는 이중 함정이 더 좁아졌다.
 tags:
   - 미중갈등
@@ -13,9 +14,12 @@ tags:
   - 경제안보
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-16T18:15:00+09:00
+    note: 마이애미 G20·트럼프-시진핑 만찬 결과 반영(미 반도체 추가 수출 용의만 중 외교부 발표, 기업 경보·6개 법령·희토류 완화 합의 없음)
   checkpoints:
-    - date: 2026-12-16
-      note: 12월 14~15일 마이애미 G20 계기 트럼프-시진핑 정상회담에서 핵심광물·기업 규제·수출통제 완화 합의 여부 확인
+    - date: 2027-01-11
+      note: 내년 1월 10일 만료 미·중 무역휴전 연장 여부 및 희토류·반도체 수출통제·기업 규제 완화 후속 조치 확인
 generated_by: gemini
 model: gemini-4-neon-high
 ---
@@ -79,18 +83,33 @@ flowchart TD
 
 - **주재원·출장자 신변 및 데이터 매뉴얼 갱신**: 중국 당국이 외국 정부의 조사 협조나 공급망 실사 자체를 법령 위반으로 문제 삼을 수 있는 환경에서는, 현지 법인 컴퓨터와 본사 서버 간 데이터 접근 권한을 분리하고 임직원 출입국 리스크 대응 지침을 새로 짜야 한다.
 - **중국 파트너와의 합작·재투자 일정 재계산**: 12월 1일 시행된 중국 「대외투자 관리 방법」 때문에 한국에 투자하거나 제3국에 공동 공장을 세우려는 중국 파트너 기업은 1억 달러 이상·외교 관련 사업에서 10영업일 전 사전 보고와 당국 심사를 거쳐야 한다. 합작 계약서에 중국 당국 승인 지연이나 중단 명령 시 책임 분담 조항을 넣어야 한다.
-- **마이애미 미·중 회담의 한국 의제 확보**: 이번 합동 경보가 2주 뒤 트럼프-시진핑 회담을 앞두고 협상 지렛대를 높이려는 포석일 수 있는 만큼, 한국 정부는 회담 전후 미·중 간 타협 과정에서 한국 현지 공장의 예외 조치나 이중 법률 충돌 완화 방안이 빠지지 않도록 워싱턴·베이징 양쪽 채널을 가동해야 한다.
+- **마이애미 미·중 회담 이후 이중 법률 리스크의 장기화 대비**: 아래 추적 결과에서 확인되듯 12월 15일 도럴 만찬에서 미국의 기업 경보나 중국의 6개 법령·대외투자 규제 완화 합의는 나오지 않았고, 내년 1월 10일 만료되는 무역휴전 연장 문안도 공개되지 않았다. 한국 정부는 후속 실무 협상 과정에서 한국 현지 공장의 예외 조치와 이중 법률 충돌 완화 방안이 빠지지 않도록 워싱턴·베이징 양쪽 채널을 지속 가동해야 한다.
+
+## 마이애미 G20·도럴 만찬 추적 결과: 반도체 협력만 언급, 기업 경보·6개 법령·희토류 빗장은 그대로
+
+12월 14~15일(현지시간) 마이애미 G20 정상회의와 직후 15일 밤(현지시간 오후 6시 24분~9시, 2시간 36분) 도럴 리조트에서 열린 트럼프-시진핑 양자 만찬이 끝났지만, 글로벌·한국 기업을 조여 온 이중 법률 함정은 풀리지 않았다. G20 최종 공동성명인 **'도럴 선언(Doral Declaration)'**은 핵심광물 공급망 다변화와 불필요한 수출 제한 자제라는 일반 원칙을 담았을 뿐 강제력 있는 이행 수단을 두지 않았다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 이어 16일 중국 외교부가 공개한 트럼프-시진핑 만찬 공식 발표문에서는 트럼프 대통령이 **"미국은 중국에 더 많은 반도체를 수출할 용의가 있다"**고 말하고 양측이 **"상호 이익을 위해 반도체 분야에서 협력하기로 합의했다"**는 대목이 포함됐다([중국 외교부 영문 발표](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html), [중국 외교부 중문 발표](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)).
+
+그러나 정작 이 기사가 지목한 핵심 빗장은 어느 쪽도 해제 발표가 없었다. 중국 외교부 발표문에는 **11월 30일 미 합동 기업 경보 철회, 중국 국무원 법령 6건이나 12월 1일 대외투자 관리 방법 완화, 중국의 희토류 수출통제 해제, 내년 1월 10일 만료 미·중 무역휴전 연장**이 단 한 줄도 언급되지 않았다([연합뉴스](https://www.yna.co.kr/view/AKR20261216093052071)). 미국 백악관도 한국시각 16일 오후 6시 현재 반도체 추가 수출 용의 발언이나 규제 완화 여부를 확인하는 별도 발표문을 내지 않았다([연합뉴스](https://www.yna.co.kr/view/AKR20261216093052071), [스트레이츠타임스](https://www.straitstimes.com/world/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit)). 정상 간 만찬이 '전략적 안정'이라는 우호적 수사로 마무리되더라도, 현장의 수출통제·핵심광물·국무원 법령이라는 법률 충돌 구조는 내년 1월 10일 무역휴전 만료 시한을 앞두고 그대로 살아 남아 있다. 이는 해석이다.
 
 ## 확인하지 못한 것
 
 - 미국 국무부·DHS·USTR 합동 경보 원문 전문(국무부 공식 웹페이지 원문 PDF)은 직접 열람하지 못했고, 원문 문구와 자료집(fact sheet) 인용을 상세히 보도한 워싱턴포스트·CNA·알자지라·아나돌루통신 기사를 교차 대조해 작성했다.
 - 2026년 5월과 8월 EU 조사 협조를 막은 사건의 구체적 내용은 더넥스트웹 보도로만 확인했고 중국 사법부 원문은 보지 못했다.
 - 중국 「대외투자 관리 방법」은 중국 측 투자자의 해외 투자를 규율한다. 한국 기업을 직접 제한하는 규정은 확인하지 못했고, 이 글이 다룬 영향은 중국 파트너를 거친 간접 영향이다. 미국 경보와 중국 규정은 각각 따로 발표됐으며 두 나라가 시점을 맞췄다는 근거는 없다.
-- 12월 14~15일 G20 계기로 예정된 마이애미 미·중 회담에서 이번 기업 경보와 중국 국무원 법령 6건이 공식 의제로 다뤄져 완화 합의로 이어질지, 아니면 추가 갈등으로 번질지는 아직 알 수 없다.
+- 12월 15일 밤 마이애미 도럴 만찬 이후 중국 외교부 발표문에는 반도체 협력 언급만 담겼고 미 합동 기업 경보·중국 6개 법령·희토류 통제·무역휴전 연장 여부는 언급되지 않았으며, 한국시각 16일 오후 6시 현재 미국 백악관의 별도 발표문도 공개되지 않아 트럼프 대통령의 반도체 추가 수출 용의 발언이 실제 수출통제 규정 완화로 이어질지는 확인하지 못했다.
 - 이 글에서 미국 경보의 발표 부처 구성(상무부·재무부 없이 국무부·DHS·USTR)을 안보 리스크 격상으로 해석하고, 한국의 월 306억 달러 대중 수출 실적과 겹쳐 '이중 법률 함정'을 진단한 대목은 공개 자료를 바탕으로 한 기자의 분석과 판단이다.
+
+## 갱신 기록
+
+- 2026-12-16: 마이애미 G20 '도럴 선언'(핵심광물 다변화·수출 제한 자제 원론) 및 12월 15일 밤 트럼프-시진핑 도럴 만찬 중국 외교부 발표문 반영(미국의 대중 반도체 추가 수출 용의·협력 합의만 명시, 기업 경보·중국 6개 법령·희토류 통제·1월 10일 무역휴전 연장 미언급, 백악관 별도 발표 없음). 내년 1월 10일 무역휴전 만료 후속 확인 일정을 2027-01-11로 설정
 
 ## 출처
 
+- [Chinese President Xi Jinping Attends Dinner U.S. President Donald J. Trump Hosted for Him — Ministry of Foreign Affairs of the PRC (2026-12-16)](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)
+- [习近平出席美国总统特朗普举行的晚宴 — 중화인민공화국 외교부 (2026-12-16)](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)
+- [Doral Declaration — The White House (2026-12-15)](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
+- [트럼프-시진핑, 2시간36분 만찬회담…中관영매체 통해 결과발표(종합) — 연합뉴스 (2026-12-16)](https://www.yna.co.kr/view/AKR20261216093052071)
+- [Trump, Xi depart from private dinner as leaders wrap up G20 summit — The Straits Times (2026-12-16)](https://www.straitstimes.com/world/trump-xi-meet-for-private-dinner-as-leaders-wrap-up-g20-summit)
 - [US warns American businesses of 'heightened risks' in China over new decrees — Anadolu Agency (2026-12-01)](https://www.aa.com.tr/en/asia-pacific/us-warns-american-businesses-of-heightened-risks-in-china-over-new-decrees/4143399)
 - [Trump administration issues warning about dangers of doing business in China — The Washington Post (2026-11-30)](https://www.washingtonpost.com/national-security/2026/11/30/trump-administration-issues-warning-about-dangers-doing-business-china/)
 - [US warns of 'significant deterioration in China's investment climate' — Al Jazeera (2026-11-30)](https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate)
