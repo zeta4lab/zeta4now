@@ -15,17 +15,21 @@ tags:
   - FormalPapers
   - NeurIPS2026
   - AI거버넌스
-tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2026-12-16
-      note: 크롬 P-256 CA 신규 90일 TLS 인증서 발급 실질 마감선(12월 15일) 이후 주요 CA 전환 현황 확인
-    - date: 2027-03-16
-      note: 구글 크롬·마이크로소프트 엣지 ECDSA P-256 CA 키 차단(3월 15일 00:00 UTC) 시행 및 웹·금융 영향 확인
-    - date: 2027-06-30
-      note: 영국 G20 의장국 AI 국제 거버넌스 의제 구체화 및 UK AISI 프런티어 모델 출시 전 접근권 유지 여부 확인
 generated_by: gemini
 model: gemini-4-neon-high
+updated_at: 2026-12-16T09:25:00+09:00
+tracking:
+  status: ongoing
+  last_update:
+    at: 2026-12-16T09:25:00+09:00
+    note: 12월 15일 크롬 P-256 90일 발급 경계 전후 4대 브라우저·OS 전면 합류 및 GTS·Sectigo·ZeroSSL·DigiCert 전환 현황 반영
+  checkpoints:
+    - date: 2027-01-16
+      note: 애플 루트 프로그램 P-256 CA 서명 전면 금지(1월 15일) 및 Google Trust Services MTC 테스트 엔드포인트·P-384 중간 CA 전환 확인
+    - date: 2027-03-16
+      note: 구글 크롬·마이크로소프트 엣지·파이어폭스·애플 ECDSA P-256 CA 키 차단(3월 15일 00:00 UTC) 시행 및 웹·금융 영향 확인
+    - date: 2027-06-30
+      note: 영국 G20 의장국 AI 국제 거버넌스 의제 구체화 및 UK AISI 프런티어 모델 출시 전 접근권 유지 여부 확인
 ---
 
 # 영국은 "규제할 기업 없다"며 AI 입법을 접었는데, 은행은 22시간 앱을 끄고 크롬은 웹 인증서 25%에 퇴출 시한을 박았다…국가가 멈춘 자리에서 인프라가 먼저 비상 브레이크를 밟았다
@@ -75,6 +79,8 @@ model: gemini-4-neon-high
 - **모질라·마이크로소프트의 동조**: 앞서 **모질라(Mozilla)**는 12월 3일 공식 블로그에서 "NSA의 '즉각 전환' 권고를 뒷받침하는 발견의 실체는 공개되지 않았지만, 널리 쓰이는 비대칭 암호 체계 최소 한 종이 자원이 풍부한 행위자의 사정권에 들어왔을 수 있다고 가정한다"며 파이어폭스의 양자내성 전환 가속과 임시 보호 조치를 선언했다([Mozilla Blog](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)). **마이크로소프트 엣지(Microsoft Edge)** 개발팀 역시 12월 4일 같은 **2027년 3월 15일** 시한의 양자내성 인증서 변경 계획을 공지하며 브라우저 양대 엔진의 보조를 맞췄다([Microsoft Edge Blog](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)).
 
 이 글은 이 구도를 **'입법 없는 강제 규범의 탄생'**으로 본다. 영국 의회도 미국 의회도 암호 전환 강제법을 통과시키지 못했지만, 전 세계 브라우저 점유율을 쥔 크롬·엣지·파이어폭스가 루트 신뢰 정책 한 줄로 단 100일짜리 퇴출 시한을 걸자 전 세계 CA와 은행·기업은 법령보다 훨씬 강하게 복종할 수밖에 없게 됐다. 국가가 '접근권'을 걱정하며 주저하는 사이, 인터넷 인프라 독점 사업자가 사실상의 글로벌 보안 입법자 역할을 대행하고 있는 것이다.
+
+**[2026년 12월 16일 추적 반영 — 12월 15일 90일 발급 경계 전후 4대 루트 스토어 전면 합류와 주요 CA 전환 완료]** 크롬의 12월 15일 실질 발급 경계를 전후해 브라우저·OS 4대 진영과 주요 인증기관(CA)의 대응이 일제히 실행 단계에 들어갔다. 먼저 **애플(Apple)**은 12월 10일 발효된 루트 프로그램 정책(v2.1)에서 신규 P-256 하위 CA 서명을 즉시 금지하고 **2027년 1월 15일**부터는 P-256 CA 키로 구독자·사전인증서에 서명하는 행위 자체를 전면 금지한 뒤 3월 15일 모든 트러스트 용도를 차단하기로 못 박았다([Apple Root Program Policy](https://github.com/apple/apple-root-program/blob/main/policy.md)). **모질라(Mozilla)**도 12월 11일 `dev-security-policy` 공지를 통해 2027년 3월 15일 파이어폭스의 P-256 CA 차단을 공식화했고([Mozilla dev-security-policy](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/Hz2eddjL68c)), **구글 크롬**은 12월 11일 공식 블로그를 갱신해 이번 차단이 크롬 루트 스토어에 연결된 공개 TLS 체인에 한정되며 로컬 사설 PKI는 대상이 아님을 명확히 했다([Google Security Blog](https://blog.google/security/keeping-https-connections-safe-in-chrome/)). 주요 CA 전환도 경계선 전에 분기됐다. 인증서 투명성 로그(CT) 집계에 따르면 11월 신규 TLS 인증서 6억 2,930만 건 중 27.5%를 76개 P-256 CA가 서명했는데([ctlogs.dev](https://ctlogs.dev/blog/post-quantum-tls-certificates)), **섹티고(Sectigo)**와 자매 브랜드 **제로SSL(ZeroSSL)**은 **12월 14일**을 기점으로 신규·갱신·재발급 ECC TLS 인증서를 모두 신규 **P-384 발급 CA**(`ZeroSSL ECC DV SSL CA 3` 등)로 전환하고 기존 P-256 발급 CA(`CA 2`) 신규 발급을 종료했다([Sectigo](https://www.sectigo.com/resource-library/december-14-update-deprecation-of-ecc-p-256-issuing-cas), [ZeroSSL](https://zerossl.com/p/ssl-in-late-2026)). **구글 트러스트 서비스(GTS)**는 P-256 중간 CA(`WE1`·`WE2` 등) 발급 인증서의 기본·최대 유효기간을 12월 12일 이전 **90일에서 60일로 단축**해 12월 15일 이후 발급분도 3월 15일 전 자연 만료되도록 조치하고, 12월 7일 주간부터 ML-DSA ACME 계정키를 프로덕션에 적용하는 한편 2027년 1월 머클 트리 인증서(MTC) 테스트 엔드포인트 개시와 3월 15일 전 P-256 중간 CA 전면 폐지를 예고했다([GTS Lifetime Update](https://developers.google.com/public-key-infrastructure/updates/december2026-ecdsa-certificate-lifetime), [GTS Roadmap](https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults), [GTS ML-DSA](https://developers.google.com/public-key-infrastructure/updates/december2026-mldsa-account-keys)). 반면 **디지서트(DigiCert)**는 기본 P-384·RSA 공개 TLS 체인이 크롬 차단 영향 대상이 아님을 공식 확인했고([DigiCert](https://www.digicert.com/news/nsa-call-to-accelerate-post-quantum-migration)), 기존 ECDSA 인프라가 P-384 기반인 **렛츠인크립트(Let's Encrypt)** 측과 연동되는 **Certbot**도 12월 8일 5.11.0 버전에서 기본 ECDSA 곡선을 P-384로 전환했다([ctlogs.dev](https://ctlogs.dev/blog/post-quantum-tls-certificates)). 이로써 '브라우저 루트 정책이 10일 만에 글로벌 웹 암호 체계를 실무 전환시키는' 인프라 강제 규범의 위력이 수치와 일정으로 입증됐다.
 
 ![2026년 12월 4~6일 1차 공식 문서와 공지에서 확인된 세 핵심 지표를 정리한 도표. 상단 좌측은 구글 크롬 P-256 CA 키 퇴출 대상인 미만료 TLS 인증서 약 25%(하위 CA 약 330개, 루트 3개)와 2027년 3월 15일 이전 자연 만료 예정 99% 이상 비중을, 상단 우측은 UK AISI 예상 1년(약 8,760시간) 대비 OpenAI 신규 도구 2종의 5시간 암호 테스트 돌파와 스탠다드차타드 싱가포르 약 22시간 모바일 복구 소요를 로그 스케일로 비교했다. 하단은 2026년 12월 6일 09:29 UTC 빌드 기준 구글 딥마인드 Formal Papers 공식 카탈로그 24,205편의 검증 등급 분포(표준 공리 단독·비고 없음 5,053편 20.9%, megatheorem 단독 19편 0.1%, 형식화 정오 비고 1,234편 5.1%, 반례·가정 조정 비고 17,899편 73.9%)를 보여 준다.](./2026-12-07-uk-ai-law-rejection-stanchart-chrome-p256-deepmind-formal-papers/infrastructure-governance-metrics.webp)
 
@@ -134,7 +140,22 @@ flowchart TD
 - **구글 딥마인드 `formal-papers` 생성에 사용된 정확한 모델 버전**: 딥마인드 GitHub 공식 README는 "AI 시스템이 자율 생성했다(generated autonomously by AI systems)"고만 명시하고 구체적 모델 세대(일부 외부 매체가 지목한 Gemini 4 등)를 원문 README에 적시하지 않았으므로, 이 글은 README 공식 표현과 `overview.json` 실측 수치만 사용했다.
 - **해석의 경계**: 위 1차 공지·GitHub 메타데이터·정부 발표·외신 보도의 사실관계 외에, 영국의 입법 거부를 '접근권 인질의 역설'로 규정한 평가, 크롬·스탠다드차타드 조치를 '국가 없는 사실상 인프라 규제'로 묶은 구조 해석, 딥마인드 형식화 비고 79.0% 수치의 거버넌스 함의와 한국 대응 제언은 이 글의 기자 판단이다.
 
+## 갱신 기록
+
+- 2026-12-16: 크롬 P-256 CA 90일 발급 경계(12월 15일) 전후 애플(1월 15일 서명 금지·3월 15일 차단)·파이어폭스 합류, 크롬 사설 PKI 제외 명확화, GTS(90→60일 단축·ML-DSA)·Sectigo·ZeroSSL(12월 14일 P-384 전환)·DigiCert·Certbot 전환 현황 반영. 12월 16일 확인 일정 제거, 2027년 1월 16일 확인 일정 추가
+
 ## 출처
+
+- [Keeping HTTPS Connections Safe in Chrome (Updated 2026-12-11) — Google Security Blog (2026-12-03)](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- [Apple Root Program Policy — Apple GitHub (2026-12-10)](https://github.com/apple/apple-root-program/blob/main/policy.md)
+- [Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027 — Mozilla dev-security-policy (2026-12-11)](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/Hz2eddjL68c)
+- [December 2026 - Certificate Lifetime Reduction for ECDSA P-256 Intermediates — Google Trust Services (2026-12-07)](https://developers.google.com/public-key-infrastructure/updates/december2026-ecdsa-certificate-lifetime)
+- [December 2026 - Issuing CA Defaults and Cryptographic Updates — Google Trust Services (2026-12-07)](https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults)
+- [December 2026 - Post-Quantum ML-DSA ACME Account Keys — Google Trust Services (2026-12-04)](https://developers.google.com/public-key-infrastructure/updates/december2026-mldsa-account-keys)
+- [Sectigo's December 14 update: Deprecation of ECC P-256 issuing CAs — Sectigo (2026-12-14)](https://www.sectigo.com/resource-library/december-14-update-deprecation-of-ecc-p-256-issuing-cas)
+- [SSL & TLS in Late 2026: The P-256 CA Distrust — ZeroSSL (2026-12-14)](https://zerossl.com/p/ssl-in-late-2026)
+- [DigiCert Responds to NSA's Call to Accelerate Post-Quantum Migration — DigiCert (2026-12-07)](https://www.digicert.com/news/nsa-call-to-accelerate-post-quantum-migration)
+- [Chrome P-256 CA distrust: which CAs, 27.5% of certs — ctlogs.dev (2026-12)](https://ctlogs.dev/blog/post-quantum-tls-certificates)
 
 - [UK business secretary rejects calls for new law to regulate AI — The Guardian (2026-12-06)](https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai)
 - [Business Secretary Claims Comments On AI Triggering Human Extinction Are 'Hyperbolic' — HuffPost UK (2026-12-06)](https://www.huffingtonpost.co.uk/entry/ai-human-extinction-business-secretary_uk_6b153ad7e4b0113c43ab6cb2)
