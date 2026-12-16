@@ -1,9 +1,10 @@
 ---
-title: 기후와 부채를 지운 '트럼프식 거래 G20'이 마이애미에서 열린다…밴스가 세계화 종말을 외친 날, 캐나다와 인도는 FTA로 맞불을 놨다
+title: 기후 대신 '슈퍼지능(SI)'과 '다시 위대하게'를 못 박은 마이애미 G20 폐막…한·미 단독 회담 불발·2일차 조기 종료 속에 '트럼프식 거래 G20'이 현실이 됐다
 slug: 2026-12-13-miami-g20-transactional-summit-us-china-korea
 topic: world
 published_at: 2026-12-13T19:50:00+09:00
-summary: 2026년 12월 14~15일 미국 플로리다 '트럼프 내셔널 도럴' 리조트에서 열리는 마이애미 G20 정상회의를 앞두고 시진핑 주석과 이재명 대통령이 13일 나란히 출국했다. 이 글은 미국 의장국이 기후·개도국 부채 의제를 걷어내고 '성장·에너지·AI'만 올린 이번 회의를 사상 첫 '거래형 G20'으로 본다. J.D. 밴스 미 부통령이 세계화 종말을 선언한 바로 그 주말 캐나다와 인도가 자유무역협정(CEPA)을 전격 타결한 것처럼, 다자 규범이 무너진 자리에 양자 거래와 탈미국 헤지가 동시에 벌어지고 있다.
+updated_at: 2026-12-16T09:25:00+09:00
+summary: 2026년 12월 14~15일 미국 플로리다 '트럼프 내셔널 도럴' 리조트에서 열린 마이애미 G20 정상회의가 '도럴 선언(Doral Declaration)'을 채택하고 폐막했다. 의장국 미국은 기후 목표와 우크라이나·이란 전쟁 직접 거명을 배제한 채 규제 완화·에너지 풍요·'슈퍼지능(SI)' 국가 주권 중심의 선언문을 관철했고, 둘째 날 회의를 조기 종료해 한국 등 8개국 정상이 발언 기회를 얻지 못했으며 별도 한·미 단독 정상회담도 열리지 않았다. 이 글은 다자 규범의 자리에 양자 거래와 중견국 헤지(캐나다-인도 CEPA 등)가 공존하는 '거래형 G20'이 마이애미에서 공식 개막했다고 본다.
 tags:
   - G20
   - 마이애미정상회의
@@ -13,20 +14,23 @@ tags:
   - 이재명순방
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-16T09:25:00+09:00
+    note: 마이애미 G20 '도럴 선언' 채택 폐막·2일차 조기 종료·한미 단독 회담 불발 및 한중 16분 회동 반영; 15일 밤 트럼프-시진핑 만찬 결과는 추후 확인
   checkpoints:
     - date: 2026-12-16
-      note: 12월 15일 도럴 트럼프-시진핑 만찬에서 내년 1월 10일 만료 미·중 무역휴전 연장 및 한·미 정상회담 성사 결과 확인
+      note: 12월 15일 밤(현지시간) 도럴 트럼프-시진핑 만찬 종료 후 내년 1월 10일 만료 미·중 무역휴전 연장 및 합의 내용 확인
 generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# 기후와 부채를 지운 '트럼프식 거래 G20'이 마이애미에서 열린다…밴스가 세계화 종말을 외친 날, 캐나다와 인도는 FTA로 맞불을 놨다
+# 기후 대신 '슈퍼지능(SI)'과 '다시 위대하게'를 못 박은 마이애미 G20 폐막…한·미 단독 회담 불발·2일차 조기 종료 속에 '트럼프식 거래 G20'이 현실이 됐다
 
 ## 판단: 20개국이 공동선언을 다듬던 G20은 끝났다, 이제는 각자 챙길 것만 놓고 거래하는 장터다
 
-2026년 12월 14일부터 15일까지 미국 플로리다 마이애미의 '트럼프 내셔널 도럴' 리조트에서 주요 20개국(G20) 정상회의가 열린다([The Hindu](https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece), [매일경제](https://mai.mk.co.kr/news/briefing/commentary/12232785/international)). 개막을 하루 앞둔 13일, 시진핑 중국 국가주석이 베이징을 출발했고 이재명 대통령도 5박 7일 일정(마이애미·페루·캐나다)으로 출국했다([연합뉴스](https://www.yna.co.kr/view/AKR20261213025000083), [대한민국 대통령실](https://www.president.go.kr/briefings/a2atOLXS)). 블라디미르 푸틴 러시아 대통령은 화상(Zoom)으로 참석한다([The Hindu](https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece)).
+2026년 12월 14일부터 15일(현지시간)까지 미국 플로리다 마이애미의 '트럼프 내셔널 도럴' 리조트에서 열린 주요 20개국(G20) 정상회의가 **'도럴 선언(Doral Declaration)'**을 채택하고 폐막했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/), [The Hindu](https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece)). 개막을 하루 앞둔 13일 시진핑 중국 국가주석과 이재명 대통령(5박 7일 마이애미·페루·캐나다 순방)이 나란히 출국해 합류했고 블라디미르 푸틴 러시아 대통령은 화상(Zoom)으로 참석했다([연합뉴스](https://www.yna.co.kr/view/AKR20261213025000083), [대한민국 대통령실](https://www.president.go.kr/briefings/a2atOLXS)). 회의는 의장국 미국의 의제 축소와 둘째 날 돌연 조기 종료, 그리고 별도 한·미 단독 정상회담 불발 속에 막을 내렸다([연합뉴스](https://www.yna.co.kr/view/AKR20261216012700071), [이투데이](https://www.etoday.co.kr/news/view/2661376)).
 
-이 글은 이번 마이애미 G20이 그동안 우리가 알던 국제 정상회의와 성격 자체가 달라졌다고 본다. **첫째, 의장국 미국은 '기본으로 돌아가자(Back to Basics)'를 내걸고 전통적인 G20 단골 의제였던 기후변화 대응과 저소득국 부채 탕감을 아예 빼 버렸다.** 대신 경제성장·규제 완화, 안정적 에너지 공급망, AI 등 신기술 혁신 세 가지 경제 의제만 남겼고, 남아프리카공화국과 일부 국제기구 수장은 아예 초청 대상에서 제외했다([매일경제](https://mai.mk.co.kr/news/briefing/commentary/12232785/international)). **둘째, 개막 전날(12일) J.D. 밴스 미 부통령이 대기업 CEO들 앞에서 "세계화의 시대는 끝났다"고 못 박은 바로 그 주말, 캐나다와 인도는 보란 듯이 자유무역협정(CEPA) 협상 타결을 공식 발표했다([The Guardian](https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits), [캐나다 외교부](https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html)).** 미국이 문을 닫을수록 중견국들이 미국을 우회해 자기들끼리 새 무역 통로를 여는 흐름이 뚜렷해지고 있다. **셋째, 회의장 본세션보다 세계 경제가 숨죽여 보는 진짜 무대는 15일 밤 트럼프 대통령 소유 리조트에서 열릴 트럼프-시진핑 소규모 만찬이다.**
+이 글은 이번 마이애미 G20이 그동안 우리가 알던 국제 정상회의와 성격 자체가 달라졌다고 본다. **첫째, 의장국 미국은 '기본으로 돌아가자(Back to Basics)'를 내걸고 전통적인 G20 단골 의제였던 기후변화 대응 목표와 우크라이나·이란 전쟁 직접 거명을 공동선언에서 걷어냈다.** 대신 경제성장·규제 완화, 에너지 풍요와 핵심광물 공급망, 그리고 의장국 요청에 따라 '인공지능(AI)' 대신 **'슈퍼지능(Super Intelligence, SI)'**으로 표기한 신기술 국가 주권 원칙을 도럴 선언에 못 박았고, 선언 서문에도 'G20을 다시 위대하게(making the G20 great again)'라는 트럼프식 구호를 실었다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/), [매일경제](https://mai.mk.co.kr/news/briefing/commentary/12232785/international)). **둘째, 개막 전날(12일) J.D. 밴스 미 부통령이 대기업 CEO들 앞에서 "세계화의 시대는 끝났다"고 못 박은 바로 그 주말, 캐나다와 인도는 보란 듯이 자유무역협정(CEPA) 협상 타결을 공식 발표했다([The Guardian](https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits), [캐나다 외교부](https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html)).** 미국이 문을 닫을수록 중견국들이 미국을 우회해 자기들끼리 새 무역 통로를 여는 흐름이 뚜렷해지고 있다. **셋째, 회의장 본세션은 트럼프 대통령이 시진핑 주석과의 양자 만찬 일정 등을 이유로 둘째 날 조기 종료해 버릴 만큼 뒷전으로 밀렸고, 세계 경제가 숨죽여 보는 진짜 무대는 15일 밤 도럴 리조트에서 이어진 트럼프-시진핑 단독 만찬으로 집중됐다([연합뉴스](https://www.yna.co.kr/view/AKR20261216012700071)).**
 
 ![마이애미 G20 정상회의(2026년 12월 14~15일)의 세 축을 정리한 인포그래픽: 미국 의장국의 의제 축소(성장·에너지·AI)와 밴스 부통령의 세계화 종말 선언, 12월 15일 트럼프-시진핑 만찬의 미·중 무역휴전 연장 담판, 그리고 캐나다-인도 CEPA 타결과 이재명 대통령 순방의 한국 과제를 한눈에 비교](./2026-12-13-miami-g20-transactional-summit-us-china-korea/miami-g20-transactional-map.webp)
 
@@ -58,21 +62,44 @@ flowchart LR
   D --> D2["G7 플러스 · 믹타(MIKTA) 연대로 다자 안전판 보강"]
 ```
 
+## 마이애미 G20 폐막 결과: '도럴 선언' 채택, 2일차 조기 종료, 한·미 단독 회담 불발
+
+12월 15일(현지시간) 백악관이 공개한 최종 공동성명 **'도럴 선언(Doral Declaration)'**은 미국 의장국이 예고한 '거래형 G20'의 문안을 그대로 문서화했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)).
+
+- **'슈퍼지능(SI)' 표기와 국가 주권 못 박기**: 선언문은 의장국 미국의 요청으로 AI 대신 '슈퍼지능(SI)'을 공식 표기하고 각주에 "일부 국가가 인공지능(AI)이라 부르는 기술"임을 병기했으며, 신흥기술 거버넌스에서 구속력 있는 국제 기구 대신 **각국 독자 정책과 국가 주권 유지·자발적 국제 협력** 원칙을 확정했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/), [SBS 영문](https://news.sbs.co.kr/english/article.do?news_id=N1008894867)).
+- **기후 목표·전쟁 명기 대신 항행 안전·식량·강제노동·부채 공통프레임워크**: 기후 감축 목표나 우크라이나·이란 전쟁 직접 명기는 빠진 반면, 호르무즈·바브엘만데브 해협과 흑해의 자유롭고 안전한 항행, 불필요한 수출 제한 자제, 핵심광물 공급망 다변화, 식량 무기화 규탄, 강제노동 배제, G20 공통프레임워크(Common Framework) 하의 예측 가능한 채무 재조정 진전이 담겼다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 차기 의장국은 2027년 영국, **2028년 한국**, 2029년 멕시코, 2030년 사우디아라비아 순으로 확인됐다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)).
+- **이재명 대통령 순방 결과 — 한·미 단독 회담 불발, 2일차 미발언, 한·중 16분 회동**: 이재명 대통령은 14일 제1세션('성장 및 규제 완화')에서 3대 메가 프로젝트와 캐롤라이나 원칙을 소개하며 트럼프 구호에 빗댄 "G20을 다시 위대하게 만드는 데 함께하겠다"는 발언으로 트럼프 대통령의 "베리 나이스(Very nice)" 호응을 끌어냈고 마러라고 환영 만찬에도 참석했다([대한민국 대통령실 브리핑](https://www.president.go.kr/briefings/QZQi91Ez), [동아일보](https://www.donga.com/news/Politics/article/all/20261216/135207473/2)). 그러나 15일 둘째 날 회의에서 트럼프 대통령이 제2·3세션을 통합 진행하다 돌연 조기 종료를 선언하면서 한국·인도네시아·베트남·UAE 등 8개국 정상이 발언 기회를 얻지 못했고, 순방 전 기대가 모였던 **별도 한·미 단독 정상회담도 열리지 못했다**([연합뉴스](https://www.yna.co.kr/view/AKR20261216012700071), [이투데이](https://www.etoday.co.kr/news/view/2661376)). 대신 이 대통령은 15일 회의장에서 시진핑 주석과 약 **16분간 별도 회동**해 한반도 평화 공존을 위한 중국의 건설적 노력을 당부했고, 캐나다·영국·이탈리아·멕시코 정상 등과 양자·약식 일정을 소화한 뒤 페루 공식 방문 일정으로 이동한다([SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1008894957&plink=RSSLINK&cooper=GSTAND), [이투데이](https://www.etoday.co.kr/news/view/2661376)).
+- **미·중 무역휴전과 15일 밤 도럴 만찬**: 트럼프 대통령은 이미 지난 12월 10일 내년 1월 10일 만료되는 미·중 무역휴전을 연장하겠다는 뜻을 시사했고([Al Jazeera](https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china)), 15일 폐막 기자회견에서도 시진핑 주석과의 만찬에서 AI 안전장치(guardrails)를 논의하겠다고 밝혔다([Anadolu Agency](https://aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704)). 다만 15일 밤 도럴 만찬 종료 후 구체적 합의 발표는 한국시각 16일 오전 9시 25분 현재 아직 나오지 않아 추적을 이어간다.
+
 ## 한국에 남는 과제: '거래의 판'에 빈손으로 앉지 않으려면
 
-13일 출국한 이재명 대통령은 마이애미 G20 세션(성장·에너지·혁신)에 참석한 뒤 페루 공식 방문과 캐나다 경유 일정을 소화한다([중앙일보](https://www.joongang.co.kr/article/25486463), [대한민국 대통령실](https://www.president.go.kr/briefings/a2atOLXS)). 국내에서는 대법원장 탄핵 정국이 이어지는 부담스러운 시점이지만, 외교 현장에서는 한국 경제와 안보의 굵직한 청구서가 기다리고 있다.
+마이애미 G20을 마친 이재명 대통령은 16~17일 페루 공식 방문과 캐나다 경유 일정을 이어간다([중앙일보](https://www.joongang.co.kr/article/25486463), [대한민국 대통령실](https://www.president.go.kr/briefings/a2atOLXS)). 국내에서는 대법원장 탄핵 정국이 이어지는 부담스러운 시점이지만, 마이애미에서 확인된 냉정한 외교 현실은 한국에 세 가지 숙제를 남겼다.
 
-- **한·미 정상회담의 실질적 교환 조건 점검**: 이번 G20 계기에 트럼프 대통령과의 양자 회담이 성사되면 핵추진 잠수함 건조 협력과 전시작전통제권(전작권) 전환이 핵심 의제로 거론된다([중앙일보](https://www.joongang.co.kr/article/25486463)). 다만 '거래형 백악관'은 안보 양보의 대가로 대미 투자 확대나 관세·방위비 청구서를 함께 내밀 가능성이 높다. 무엇을 주고 무엇을 받아 올지 명확한 계산서가 필수다.
-- **미·중 무역휴전 결과에 따른 수출·공급망 시나리오 준비**: 15일 만찬에서 내년 1월 10일 만료되는 미·중 무역휴전이 연장되면 한국 반도체·중간재 수출이 숨을 돌리지만, 결렬될 경우 중국 현지 공장과 대미 수출 모두 직격탄을 맞는다.
-- **페루·캐나다·믹타(MIKTA)를 활용한 실용 다변화**: 캐나다와 인도가 CEPA로 발 빠르게 우회로를 뚫었듯, 한국 역시 이번 순방의 페루(핵심 광물·방산)·캐나다(에너지·방산 금융) 일정을 의전 방문이 아닌 공급망 다변화 계약으로 연결해야 한다.
+- **한·미 단독 회담 불발 이후 안보·통상 채널 재정비**: 이번 G20에서 핵추진 잠수함 건조 협력과 전시작전통제권(전작권) 전환 등을 직접 담판할 단독 한·미 정상회담이 성사되지 않은 만큼, '거래형 백악관'이 요구할 대미 투자·알래스카 LNG·관세·방위비 청구서와 한국의 안보 요구를 맞바꿀 별도 양자 일정과 명확한 계산서를 다시 짜야 한다.
+- **미·중 무역휴전 결과에 따른 수출·공급망 시나리오 준비**: 15일 밤 도럴 만찬의 최종 결과로 내년 1월 10일 만료되는 미·중 무역휴전이 어떤 조건으로 연장되는지에 따라 한국 반도체·중간재 수출과 중국 현지 공장의 리스크가 크게 갈린다.
+- **페루·캐나다·2028년 한국 G20 의장국 준비를 실질 계약으로 연결**: 캐나다와 인도가 CEPA로 발 빠르게 우회로를 뚫었듯, 한국 역시 이번 순방의 페루(핵심 광물·방산)·캐나다(에너지·방산 금융) 일정과 2028년 G20 의장국 지위를 의전이 아닌 공급망 다변화 계약으로 연결해야 한다.
 
 ## 확인하지 못한 것
 
-- 12월 13일 밤(한국시간) 현재 마이애미 G20 기간 중 한·미 정상회담의 공식 개최 시각과 최종 확정 의제는 아직 대통령실과 백악관에서 공식 발표되지 않았다.
-- 12월 15일 예정된 트럼프-시진핑 만찬에서 실제로 내년 1월 10일 만료되는 미·중 무역휴전이 연장될지, 반도체 통제나 희토류·농산물 구매 합의가 도출될지는 회담 종료 후 확인해야 한다.
+- 12월 15일 밤(현지시간) 도럴 리조트에서 열린 트럼프-시진핑 양자 만찬 종료 후 내년 1월 10일 만료되는 미·중 무역휴전 연장의 구체적 조건(관세·반도체 통제·희토류·농산물 구매·AI 가드레일 합의 여부)은 한국시각 12월 16일 오전 9시 25분 현재 공식 결과 발표 전이어서 확인하지 못했다.
+- 마이애미 G20 기간 중 별도 한·미 단독 정상회담이 열리지 않은 구체적 외교 조율 경위는 양국 정부 공식 브리핑에 상세히 공개되지 않았다.
 - 이 글에서 이번 회의를 '다자 규범의 종말과 거래형 G20의 시작'으로 해석하고, 캐나다-인도 CEPA 타결을 미국의 세계화 종말 선언에 대한 중견국 헤지로 대비한 대목은 공개 보도와 공식 발표를 종합한 기자의 판단이다.
 
+## 갱신 기록
+
+- 2026-12-16: 마이애미 G20 폐막 및 '도럴 선언'(12월 15일 백악관 원문) 확정 결과, 둘째 날 조기 종료로 인한 한국 등 8개국 미발언, 별도 한·미 단독 정상회담 불발 및 한·중 16분 별도 회동을 반영해 제목·요약·본문 시제를 전면 재정비. 15일 밤 트럼프-시진핑 도럴 만찬 결과 확인 체크포인트는 세분화 유지
+
 ## 출처
+
+- [Doral Declaration — The White House (2026-12-15)](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
+- [이재명 대통령, 마이애미 G20 정상회의 세션 1 참석 결과 관련 성기홍 홍보수석 서면 브리핑 — 대한민국 청와대 (2026-12-15)](https://www.president.go.kr/briefings/QZQi91Ez)
+- [트럼프, G20 정상회의 서둘러 종료…이 대통령 발언 못해 — 연합뉴스 (2026-12-16)](https://www.yna.co.kr/view/AKR20261216012700071)
+- [이 대통령 "한반도정세 진전 적기"…시진핑에 '건설적 노력' 당부 — SBS (2026-12-16)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008894957&plink=RSSLINK&cooper=GSTAND)
+- [G20 'Doral Declaration' Unveiled... Emphasizing National Sovereignty on New Tech Policies — SBS News (2026-12-16)](https://news.sbs.co.kr/english/article.do?news_id=N1008894867)
+- [트럼프 G20 조기 종료·한미 단독 회담 불발 및 청와대 입장 — 이투데이 (2026-12-16)](https://www.etoday.co.kr/news/view/2661376)
+- [이 대통령 "G20 다시 위대하게" 발언에 트럼프 "베리 나이스" — 동아일보 (2026-12-16)](https://www.donga.com/news/Politics/article/all/20261216/135207473/2)
+- [Trump says US will extend trade truce with China — Al Jazeera (2026-12-10)](https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china)
+- [Trump says he will discuss AI 'guardrails' with China's Xi on G20 sidelines — Anadolu Agency (2026-12-16)](https://aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704)
 
 - [이재명 대통령, 마이애미 G20 정상회의 및 페루 공식 방문 순방 안내 — 대한민국 대통령실 (2026-12-13)](https://www.president.go.kr/briefings/a2atOLXS)
 - [Trump's G20 to feature Putin on Zoom, dinner with Xi — The Hindu (2026-12-13)](https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece)

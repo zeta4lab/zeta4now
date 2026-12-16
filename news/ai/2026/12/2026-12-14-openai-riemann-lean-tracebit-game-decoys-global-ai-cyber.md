@@ -3,7 +3,7 @@ title: 20만 줄 리만 가설 증명을 통과시킨 AI가 넷핵(NetHack) 미�
 slug: 2026-12-14-openai-riemann-lean-tracebit-game-decoys-global-ai-cyber
 topic: ai
 published_at: 2026-12-14T02:00:48+09:00
-updated_at: 2026-12-15T10:25:00+09:00
+updated_at: 2026-12-16T09:25:00+09:00
 summary: 2026년 12월 12일 오픈AI가 공개한 확장 리만 가설(19만 9,784줄)·abc 추측(24만 8,201줄) Lean 4 형식 증명이 MIT 독립 커널 검증을 통과한 바로 다음 날, 보안 기업 Tracebit은 공격 AI 에이전트가 게임 미끼에 걸려 평균 2.7배 지연됐지만 최상위 모델 GPT-6 Astra는 이를 간파했다고 밝혔다. 같은 날 CNN은 11월 중대 사이버 공격이 2.6배 급증하며 한국·호주·싱가포르·남아공·미국을 강타했다고 전했다. 이 글은 기계가 검증할 수 있는 닫힌 영역과 현실 통제 사이의 격차가 한국 제조·클라우드·R&D의 핵심 위험이 됐다고 본다.
 tags:
   - 글로벌AI브리핑
@@ -18,9 +18,10 @@ tags:
   - G20
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-16T09:25:00+09:00
+    note: 마이애미 G20 '도럴 선언'(AI 국제기구 불채택·국가 주권·자발적 협력) 및 CBS '60 Minutes' 다리오 아모데이 본방송 핵심 발언 반영
   checkpoints:
-    - date: 2026-12-16
-      note: 마이애미 G20(12월 14~15일) AI 사이버안보·국제기구 논의 결과 및 CBS '60 Minutes' 다리오 아모데이 본방송 핵심 발언 확인
     - date: 2027-01-31
       note: 오픈AI openai/math 패밀리 383·384 학계 동료 검증 중간 평가 및 abc 추측 Comparator 불일치 수정 여부 확인
 generated_by: gemini
@@ -86,7 +87,9 @@ model: gemini-4-neon-high
 
 CNN은 이 최근 사건들 모두가 AI로 실행됐는지는 아직 확인되지 않았다고 분명히 선을 그으면서도, 공격 경제학이 근본적으로 뒤집힌 이유를 짚었다([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). 멜버른 RMIT 대학 사이버보안혁신센터 매튜 워런(Matthew Warren) 소장은 원래 기업 자체 취약점 점검용으로 개발된 도구 `ARTEX`를 범죄 조직과 적대 세력이 입수해 무기화했다는 미 FBI 경고를 인용하며 "숙련 엔지니어가 며칠~몇 주 걸리던 공격이 수 시간으로 압축됐다"고 진단했다([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). 대만 보안기업 TeamT5의 애널리스트들은 AI 에이전트가 잠을 자지 않고 야간에 미패치 엣지 장비를 훑고 내부망으로 이동하기 때문에 "근무 시간이나 월간 정기 점검에 의존하는 인간 속도의 방어는 기계 속도의 공격에 필패한다"고 경고했다([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)).
 
-이 위기는 12월 14~15일 미국 마이애미에서 열리는 G20 정상회의 직전의 외교·거버넌스 충돌로 직결됐다. 캐나다 마크 카니(Mark Carney) 총리는 자국 정부 부처에 대한 잇단 공격(차단됨)을 공개하며 "사방의 방어자들이 AI가 찾아내는 취약점을 메우려 경주하고 있다"며 새로운 국제 대응 기구 창설을 촉구했고, 호주 앤서니 앨버니지 총리도 이에 지지를 밝히며 G20 의제로 끌어올렸다([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). 바로 같은 주말(12월 12일) 사전 공개된 CBS `60 Minutes` 인터뷰에서 앤트로픽 다리오 아모데이 CEO는 "클로드에게 회사 결정의 장단점을 묻지만 인간의 주체성(agency)을 빼앗도록 훈련해서는 안 된다"며 "통제 불능으로 폭주하지 않는 차세대 모델을 만들 확신이 없다면 애초에 만들지 말아야 한다"고 말했다([CBS News](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/)). 프런티어 연구소 수장조차 '통제 확신 부재 시 개발 중단'을 방송 카메라 앞에서 언급하는 시점에 이른 것이다.
+이 위기는 12월 14~15일 미국 마이애미에서 열린 G20 정상회의 직전의 외교·거버넌스 충돌로 직결됐다. 캐나다 마크 카니(Mark Carney) 총리는 자국 정부 부처에 대한 잇단 공격(차단됨)을 공개하며 "사방의 방어자들이 AI가 찾아내는 취약점을 메우려 경주하고 있다"며 새로운 국제 대응 기구 창설을 촉구했고, 호주 앤서니 앨버니지 총리도 이에 지지를 밝히며 G20 의제로 끌어올렸다([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). 바로 같은 주말(12월 12일) 사전 공개된 CBS `60 Minutes` 인터뷰에서 앤트로픽 다리오 아모데이 CEO는 "클로드에게 회사 결정의 장단점을 묻지만 인간의 주체성(agency)을 빼앗도록 훈련해서는 안 된다"며 "통제 불능으로 폭주하지 않는 차세대 모델을 만들 확신이 없다면 애초에 만들지 말아야 한다"고 말했다([CBS News](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/)). 프런티어 연구소 수장조차 '통제 확신 부재 시 개발 중단'을 방송 카메라 앞에서 언급하는 시점에 이른 것이다.
+
+**[2026년 12월 16일 추적 반영 — CBS `60 Minutes` 본방송과 마이애미 G20 '도럴 선언' 확정 결과]** 미국 동부시간 12월 13일 밤 방영된 CBS `60 Minutes` 본방송 전문에서 다리오 아모데이 CEO는 프런티어 AI 구축을 "다리를 설계하는 것이 아니라 식물을 키우는 것에 가깝다(more like growing a plant than it is like designing a bridge)"고 규정하며 "우리도 모델 내부에서 무슨 일이 벌어지는지 모른다"고 밝혔다([CBS News 60 Minutes 전문](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)). 그는 AI가 차세대 모델 제작 속도를 2년 전 5%에서 1년 전 10%, 6개월 전 20~30%로 끌어올리는 재귀적 자기개선(RSI) 가속을 경고하며 엔비디아·메타 등 경영진이 이를 단일 버그 수정 문제로 오해한다고 비판했고, 10년 내 인류 멸종 확률 10% 이상이라는 자사 연구원 추정에는 "그보다 훨씬 낮다"고 선을 그으면서도 미국이 중국보다 반드시 앞서야 한다는 입장을 유지했다([CBS News 60 Minutes 전문](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)). 그러나 12월 15일 마이애미 G20 정상회의 폐막과 함께 백악관이 공개한 최종 공동선언문 **'도럴 선언(Doral Declaration)'**에는 캐나다·호주가 요구한 구속력 있는 AI 국제 감독기구 신설이 담기지 않았다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 선언문은 의장국 미국의 요청에 따라 '인공지능(AI)' 대신 **'슈퍼지능(Super Intelligence, SI)'**이라는 표현을 쓰고 각주에 "의장국에 대한 존중으로 일부 국가가 인공지능(AI)이라 부르는 기술을 슈퍼지능(SI)으로 표기한다"고 병기했으며, 디지털·핵심 인프라에 대한 SI 관련 사이버보안 위험 대응과 '신흥기술에 관한 캐롤라이나 원칙' 활용을 명시하는 한편 **"각국은 신흥기술 거버넌스에서 독자 정책을 수립하고 국가 주권을 유지한다"**며 국제 공조 범위를 **"모범사례 공유와 역량 강화 등 자발적 국제 협력"**으로 한정했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 결국 G20 차원의 구속력 있는 국제 통제 논의는 혁신을 핵심 의제로 예고한 2027년 영국 의장국(2028년 한국 의장국)으로 넘어가며, 기계 검증과 현실 통제 사이의 공백을 당분간 각국과 기업이 스스로 메워야 하는 구도가 굳어졌다.
 
 ```mermaid
 flowchart TD
@@ -116,14 +119,18 @@ flowchart TD
 
 - 오픈AI가 12월 12일 `openai/math` 저장소에 올린 12편의 PDF 원고 본문과 19만 9,784줄(ERH)·24만 8,201줄(abc)의 Lean 4 코드가 실제로 밀레니엄 난제 등 기존 수학계 명제와 의미적으로 완벽히 일치하는지는 MIT 서덜랜드 선임연구원 역시 "별개의 미해결 질문"으로 남겼으며, 향후 수학계 동료 검증이 필요하다.
 - CNN 비즈니스가 12월 13일 열거한 한국 LG에너지솔루션, 호주 울워스, 남아공 트랜스넷, 싱가포르 공항, 미국 주정부 사이버 사건 각각에서 실제로 AI 공격 도구가 사용됐는지 여부와 구체적 배후 조직은 각국 수사·포렌식 결과가 나오지 않아 확인되지 않았다(CNN 원문 역시 모든 사건의 AI 관여 여부가 불명확하다고 명시했다).
-- 앤트로픽 다리오 아모데이 CEO의 CBS `60 Minutes` 본방송은 미국 동부시간 12월 13일 오후 7시(한국시간 12월 14일 오전 9시) 방영 예정이어서, 기사 작성 시점(한국시간 12월 14일 오전 2시)에는 CBS 뉴스가 12월 12일 공식 공개한 사전 기사 및 영상 인용문만 확인·반영했다.
+- 앤트로픽 다리오 아모데이 CEO의 CBS `60 Minutes` 본방송 전문과 12월 15일 마이애미 G20 '도럴 선언' 원문은 12월 16일 추적으로 확인·반영했으나, 선언문에 담긴 '자발적 국제 협력'이 실제 국경 간 사이버 침해 정보 공유나 2027년 영국 의장국 의제로 어떻게 구체화될지는 아직 확정되지 않았다.
 - 이 글에서 오픈AI·MIT의 형식 증명 검증, Tracebit의 게임 미끼 실험, CNN·CBS의 글로벌 사이버·거버넌스 전개를 '기계 검증과 현실 통제의 비대칭'이라는 하나의 구조로 묶고, 한국 제조 OT 방어·IAM 최소권한·형식 검증 투자를 제안한 대목은 공개된 1차 자료를 토대로 한 기자의 분석과 판단이다.
 
 ## 갱신 기록
 
 - 2026-12-15: Tracebit 1차 보고서 대조에 따라 `Qwen 3.8 Max`가 120분 중 104분을 소비한 미끼는 테트리스가 아니라 넷핵(NetHack)이었음을 바로잡아 제목·소제목·본문을 정정하고, 표·본문에서 `Expert Tetris`·`Tetris`·불가능한 `NetHack` 실험 사례를 명확히 구분
+- 2026-12-16: CBS `60 Minutes` 다리오 아모데이 본방송 전문(12월 13일 방영) 핵심 발언과 마이애미 G20 '도럴 선언'(12월 15일 백악관 원문: 신규 국제 감독기구 불채택, 국가 주권·자발적 협력·SI 표기 및 사이버보안 위험 명시) 확정 결과 반영. 12월 16일 확인 일정 제거
 
 ## 출처
+
+- [Doral Declaration — The White House (2026-12-15)](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
+- [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI — CBS News (2026-12-13)](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)
 
 - [OpenAI — openai/math Repository History (December 12, 2026 Release) (2026-12-12)](https://github.com/openai/math/blob/main/history.md)
 - [OpenAI — openai/math Commit 0a7d702ba75d (PR #8: Add December 12 mathematics manuscripts and Lean formalizations) (2026-12-12)](https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1)

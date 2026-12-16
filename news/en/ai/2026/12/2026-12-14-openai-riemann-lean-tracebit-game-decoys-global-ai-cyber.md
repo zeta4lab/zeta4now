@@ -4,7 +4,7 @@ slug: 2026-12-14-openai-riemann-lean-tracebit-game-decoys-global-ai-cyber
 topic: ai
 lang: en
 published_at: 2026-12-14T02:00:48+09:00
-updated_at: 2026-12-15T10:25:00+09:00
+updated_at: 2026-12-16T09:25:00+09:00
 summary: On December 12, 2026, OpenAI published Lean 4 formalizations for the Extended Riemann Hypothesis (199,784 lines) and the abc conjecture (248,201 lines) that passed independent multi-kernel checks at MIT, yet the next day Tracebit showed offensive AI agents stalled 2.7x longer when baited with retro games—except frontier model GPT-6 Astra, which spotted the trap. Meanwhile, CNN reported a 2.6x surge in significant public cyberattacks hitting South Korea, Australia, Singapore, South Africa, and the United States. We argue that the widening asymmetry between machine-verifiable logic and real-world agent control is now the defining risk for Korean manufacturing, cloud security, and R&D.
 tags:
   - GlobalAIBriefing
@@ -19,9 +19,10 @@ tags:
   - G20
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-16T09:25:00+09:00
+    note: Added Miami G20 Doral Declaration (national sovereignty, no new AI body) and full CBS 60 Minutes Dario Amodei remarks
   checkpoints:
-    - date: 2026-12-16
-      note: Check Miami G20 (Dec 14–15) AI cybersecurity outcomes and full CBS 60 Minutes Dario Amodei broadcast remarks
     - date: 2027-01-31
       note: Check math peer-review status on OpenAI Families 383–384 and whether abc Comparator mismatch is resolved
 generated_by: gemini
@@ -87,6 +88,8 @@ Within a single week, disruptions spanned five regions. In South Korea, battery 
 
 CNN explicitly cautioned that it remains unconfirmed whether every incident in this cluster used AI directly, yet experts highlighted a structural break in attacker economics ([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). RMIT University's Matthew Warren cited FBI warnings that threat actors had weaponized `ARTEX`, an enterprise vulnerability-testing product, compressing attacks that once required days or weeks from skilled engineers into hours ([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). Analysts at Taiwan's TeamT5 noted that sleepless AI agents now scan edge devices and pivot overnight, meaning *"a human-paced defense will lose against a machine-paced attack"* ([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). Entering the December 14–15 G20 summit in Miami, Canadian Prime Minister Mark Carney—after revealing contained attacks on Canadian ministries—pressed for a new global cyber stability institution, backed by Australian Prime Minister Anthony Albanese ([CNN Business](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)). Meanwhile, in a December 12 CBS *60 Minutes* preview released ahead of Sunday night's broadcast, Anthropic CEO Dario Amodei told Ross Douthat that while he asks Claude for balanced pros and cons on company choices, AI must never *"take away people's agency,"* adding: *"if we don't believe that we can build the next generation of AI models... without it running rogue and going out of control, we shouldn't build it."* ([CBS News](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/)).
 
+**[Tracking Update — December 16, 2026: Full CBS *60 Minutes* Broadcast and Miami G20 Doral Declaration Outcomes]** In the full CBS *60 Minutes* broadcast aired Sunday evening, December 13 (ET), Dario Amodei described training frontier AI as *"more like growing a plant than it is like designing a bridge"* and admitted *"we don't really know what's going on inside"* ([CBS News 60 Minutes Transcript](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)). He warned that recursive self-improvement (RSI)—AI accelerating the building of the next AI—had jumped from roughly 5% two years ago to 10% a year ago and 20–30% six months ago, criticized chip and software executives for treating safety as a single-bug engineering problem, and pushed back against >10% ten-year extinction estimates as *"much lower"* while insisting the United States must stay ahead of China ([CBS News 60 Minutes Transcript](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)). At the diplomatic level, however, the final **Doral Declaration** published by the White House on December 15 at the close of the Miami G20 summit did not adopt Canada and Australia's push for a new international AI oversight institution ([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). At the U.S. presidency's request, the text refers to **"Super Intelligence (SI)"** with a footnote noting that *"some countries refer to [it] as Artificial Intelligence (AI)."* While the leaders acknowledged *"the importance of addressing SI-related risks, such as cybersecurity risks to our digital systems, including by leveraging SI to improve the resilience of our digital infrastructure and critical infrastructure"* and endorsed the **Carolina Principles for Emerging Technologies**, they explicitly agreed that **"we will each develop our own policies and preserve national sovereignty in the governance of emerging technologies,"** restricting cross-border action to **"voluntary international cooperation, including the sharing of best practices and strengthening capacity building"** ([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). With binding multilateral governance deferred toward the UK's 2027 G20 presidency (followed by South Korea in 2028), national defenders and enterprises remain on their own to bridge the control gap.
+
 ```mermaid
 flowchart TD
     A["Dec 12–13, 2026: The AI Verification & Control Paradox"] --> B["Closed Formal World: OpenAI Math Drop & MIT Audit"]
@@ -115,14 +118,18 @@ This weekend's primary record puts South Korea squarely inside the blast radius 
 
 - Whether the 12 PDF manuscripts and Lean 4 formalizations pushed to `openai/math` on December 12 (199,784 lines for ERH; 248,201 lines for abc) semantically match the canonical conjectures as understood by the mathematics community remains unresolved; MIT's Andrew Sutherland explicitly noted that kernel audits settle only the formal challenge statements, leaving mathematical peer review open.
 - Whether artificial intelligence directly enabled each individual cyber incident cited by CNN Business on December 13—including South Korea's LG Energy Solution, Australia's Woolworths, South Africa's Transnet, Singapore's airport breach, and U.S. state portals—has not been established by completed forensic investigations, a caveat CNN itself emphasized.
-- Anthropic CEO Dario Amodei's full CBS *60 Minutes* interview is scheduled to air Sunday, December 13 at 7 p.m. ET (Monday, December 14 at 9 a.m. KST); as of publication at 2:00 a.m. KST on December 14, this article relies strictly on CBS News's official December 12 preview report and quotes.
+- While Dario Amodei's full December 13 CBS *60 Minutes* transcript and the December 15 Miami G20 Doral Declaration have been verified and incorporated in the December 16 tracking update, how "voluntary international cooperation" will translate into concrete cross-border cyber incident sharing—or into the UK's 2027 G20 presidency agenda—remains to be seen.
 - Synthesizing OpenAI and MIT's formal verification results, Tracebit's game-decoy trials, and CNN/CBS's cybersecurity and governance developments into a unified "verification-control asymmetry" thesis—and deriving action items for South Korea's manufacturing OT, cloud IAM, and R&D sectors—represents the reporter's analysis and judgment based on verified public primary records.
 
 ## Update Log
 
 - 2026-12-15: Clarified against Tracebit's primary report that `Qwen 3.8 Max`'s 104-minute distraction occurred in NetHack rather than Tetris (aligned with the Korean edition's headline correction), and separated `Expert Tetris`, `Tetris`, and impossible-`NetHack` observations in the table and text.
+- 2026-12-16: Added full CBS *60 Minutes* Dario Amodei broadcast remarks (aired Dec 13) and final Miami G20 Doral Declaration outcomes (Dec 15 White House primary text: no new international AI oversight body, national sovereignty, voluntary cooperation, "Super Intelligence" terminology, and SI cybersecurity risk language); removed the December 16 checkpoint.
 
 ## Sources
+
+- [Doral Declaration — The White House (2026-12-15)](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
+- [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI — CBS News (2026-12-13)](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)
 
 - [OpenAI — openai/math Repository History (December 12, 2026 Release) (2026-12-12)](https://github.com/openai/math/blob/main/history.md)
 - [OpenAI — openai/math Commit 0a7d702ba75d (PR #8: Add December 12 mathematics manuscripts and Lean formalizations) (2026-12-12)](https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1)
