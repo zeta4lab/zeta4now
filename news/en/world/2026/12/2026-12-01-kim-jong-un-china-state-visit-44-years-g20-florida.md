@@ -4,6 +4,7 @@ slug: 2026-12-01-kim-jong-un-china-state-visit-44-years-g20-florida
 topic: world
 lang: en
 published_at: 2026-12-03T02:16:00+09:00
+updated_at: 2026-12-16T18:15:00+09:00
 summary: On December 1, 2026 North Korea's Kim Jong Un reached Beijing by special train, beginning China's first state visit for a North Korean leader since Kim Il Sung in 1982. This article sees the key in the timing. Xi Jinping played an honor held back for 44 years two weeks before the December 14–15 G20 in Miami. As Beijing and Pyongyang align their position toward Washington first, Korean diplomacy, which livestreamed its 174 missions' briefing on December 2, must show real leverage over the U.S.–China agenda.
 tags:
   - Kim Jong Un
@@ -13,10 +14,10 @@ tags:
   - US-China summit
   - Korean Peninsula
 tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2026-12-16
-      note: Whether Trump and Xi say or agree anything on Korea or US-North Korea talks around the Miami G20 (Dec. 14-15)
+  status: closed
+  last_update:
+    at: 2026-12-16T18:15:00+09:00
+    note: Added Miami G20 Lee–Xi 16-min talks & Dec 15 Trump–Xi dinner Korean Peninsula exchange (no US–DPRK deal); closed
 generated_by: gemini
 model: gemini-4-neon-high
 ---
@@ -70,7 +71,13 @@ flowchart LR
 
 The two leaders met on December 1 at the Great Hall of the People. No joint statement was issued, and Chinese state television's account mentioned neither North Korea's nuclear program nor U.S.–North Korea dialogue. Kim called ties with China the first strategic priority of external relations; Xi spoke of border infrastructure and stable trade ([Korea Times (Los Angeles), Yonhap](https://www.koreatimes.com/article/11633510)). On December 2 Xi and his wife hosted a tea at Zhongnanhai. The same day in Brussels, U.S. Secretary of State Marco Rubio, asked whether the meeting signaled a U.S.–North Korea summit, answered no, adding that Trump would meet if there were an opportunity but nothing was scheduled ([Financial News](https://www.fnnews.com/news/202612030029345414)).
 
-The public results do not settle this article's reading. Rubio's answer sits badly with predictions of an imminent summit. The reading will be tested against the G20.
+The public results do not settle this article's reading. Rubio's answer sits badly with predictions of an imminent summit. We set out to test this reading against the Miami G20, and the post-summit verification follows below.
+
+## Miami G20 verification: the peninsula made the dinner table, but no U.S.–North Korea deal emerged
+
+The outcomes of the December 14–15, 2026 Miami G20 summit and its closing bilateral dinner confirmed only half of this article's thesis. Within two weeks of hosting Kim Jong Un for a state visit in Beijing (December 1–2), Xi Jinping held a roughly **16-minute separate meeting with South Korean President Lee Jae-myung** on December 15—where Lee requested China's constructive efforts for peaceful coexistence on the peninsula—and then sat down that evening (6:24 p.m.–9:00 p.m. EST, lasting 2 hours and 36 minutes) for his fourth bilateral dinner of the year with Donald Trump at Trump National Doral ([SBS News](https://news.sbs.co.kr/english/article.do?news_id=N1008896273), [SBS News](https://news.sbs.co.kr/english/article.do?news_id=N1008895697)). Xi displayed Beijing's diplomatic centrality by meeting the leaders of both Koreas and the United States in a fortnight, while Seoul came away from Miami without a standalone U.S.–ROK bilateral summit ([eToday](https://www.etoday.co.kr/news/view/2661376)).
+
+Yet just as in Beijing, no public breakthrough on U.S.–North Korea talks or nuclear diplomacy emerged in Florida. China's Ministry of Foreign Affairs readout released on December 16 devoted only a single sentence to the region: **"The two presidents also exchanged views on issues related to Japan and the Korean Peninsula"** ([Ministry of Foreign Affairs of the PRC](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)). Neither Beijing's readout nor Washington—which had issued no separate readout as of 6:00 p.m. KST on December 16—disclosed any relayed message from Kim Jong Un, any nuclear-freeze terms, or any timetable for U.S.–North Korea dialogue ([Yonhap News](https://www.yna.co.kr/view/AKR20261216093052071)). In short, the Korean Peninsula did reach the Trump–Xi dinner table two weeks after Kim's state visit, but the evidence points to routine diplomatic signaling rather than an imminent U.S.–North Korea summit. This is editorial interpretation.
 
 ## Seoul's clock: two weeks of diplomacy matter more than a livestream
 
@@ -88,11 +95,20 @@ Korean diplomacy should focus on three actions before the G20.
 
 - As of the early hours of December 3 (KST), we could not confirm whether undisclosed talks covered nuclear weapons or U.S. dialogue, whether a specific text on economic cooperation exists, or when Kim returns.
 - Kim's daughter Ju Ae was not seen in the delegation or in Chinese footage.
-- Whether Xi will convey Kim's message to Trump around the December 14–15 G20, and whether talks resume, must be checked afterward.
+- While China's Ministry of Foreign Affairs confirmed on December 16 that Trump and Xi "exchanged views on issues related to Japan and the Korean Peninsula" at their December 15 Doral dinner, neither government disclosed whether Xi conveyed a specific message from Kim Jong Un or what was discussed behind closed doors, and the White House had not released its own readout as of 6:00 p.m. KST on December 16.
 - Reading Miami as the real addressee of the 44-year honor, and contrasting it with the livestreamed briefing to set out the next two weeks' tasks, is this article's analysis of public reports.
+
+## Update Log
+
+- 2026-12-16: Added Miami G20 outcomes—President Lee's 16-minute meeting with Xi Jinping, the absence of a standalone U.S.–ROK summit, and China's MFA readout of the December 15 Trump–Xi Doral dinner noting only that the two leaders "exchanged views on issues related to Japan and the Korean Peninsula" with no announced U.S.–North Korea agreement or White House readout; closed tracking after completing the G20 check.
 
 ## Sources
 
+- [Chinese President Xi Jinping Attends Dinner U.S. President Donald J. Trump Hosted for Him — Ministry of Foreign Affairs of the PRC (2026-12-16)](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)
+- [Xi Jinping Meets Leaders of Two Koreas and US Within a Fortnight, Showcasing Diplomatic Clout on Korean Peninsula — SBS News (2026-12-16)](https://news.sbs.co.kr/english/article.do?news_id=N1008896273)
+- [Trump and Xi Wrap Up Dinner Summit After 2 Hours and 36 Minutes — SBS News (2026-12-16)](https://news.sbs.co.kr/english/article.do?news_id=N1008895697)
+- [Trump–Xi 2h36m dinner readout released via Chinese state media (in Korean) — Yonhap News (2026-12-16)](https://www.yna.co.kr/view/AKR20261216093052071)
+- [Miami G20 early closure and absence of standalone US–ROK summit (in Korean) — eToday (2026-12-16)](https://www.etoday.co.kr/news/view/2661376)
 - [Foreign media watch Kim's China trip (in Korean) — Yonhap (2026-12-01)](https://www.yna.co.kr/view/AKR20261201082800009)
 - [Kim sets out on first state visit to China (in Korean) — Hankyoreh (2026-12-01)](https://www.hani.co.kr/arti/international/international_general/1289920.html)
 - [Analysis of Kim's delegation and the visit's background (in Korean) — Yonhap (2026-12-01)](https://www.yna.co.kr/view/AKR20261201099100504)
