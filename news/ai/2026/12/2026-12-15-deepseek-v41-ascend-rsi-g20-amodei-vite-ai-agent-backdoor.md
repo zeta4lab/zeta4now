@@ -3,7 +3,7 @@ title: 화웨이 칩 커널·훈련 인프라 내부 평가를 공개한 딥시�
 slug: 2026-12-15-deepseek-v41-ascend-rsi-g20-amodei-vite-ai-agent-backdoor
 topic: ai
 published_at: 2026-12-15T02:00:48+09:00
-updated_at: 2026-12-16T09:25:00+09:00
+updated_at: 2026-12-16T18:15:00+09:00
 summary: 2026년 12월 14일 딥시크는 엔비디아·화웨이 Ascend 950DT 공동 훈련 사실을 중문 공지와 영문 변경 기록에 밝히며, 화웨이 칩 커널 작성(3.57배 가속)과 훈련 인프라 과제의 내부 평가를 담은 오픈웨이트 모델 V4.1-Flash-1214를 공개했다. 앞서 다리오 아모데이는 CBS 60 Minutes에서 RSI 가속을 경고했고, 마이애미 G20 정상회의(현지 12월 14~15일) 개막 전날 기업 간담회·사전 회동에서 각국 정상들은 빅테크 수장을 압박했으며, 보안 현장에서는 외부 노출 Vite 개발 서버의 치명적 취약점을 악용해 AI 코딩 에이전트 로그인 정보를 노리는 백도어 캠페인이 포착됐다. 이 글은 칩 통제·외교 거버넌스·개발자 보안이 동시에 흔들리는 지금, 한국 반도체·AI 생태계가 CUDA 종속과 에이전트 보안 공백을 함께 풀어야 한다고 본다.
 tags:
   - 글로벌AI브리핑
@@ -19,11 +19,9 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-16T09:25:00+09:00
-    note: 마이애미 G20 '도럴 선언'(SI 표기·국가 주권·자발적 협력·사이버위험 명시, 국제기구 불채택) 반영; 15일 밤 트럼프-시진핑 만찬 결과는 추후 확인
+    at: 2026-12-16T18:15:00+09:00
+    note: 12월 15일 트럼프-시진핑 도럴 만찬 중 외교부 발표 반영(미 반도체 추가 수출 용의·협력 합의, AI 가드레일·미 백악관 별도 발표 없음)
   checkpoints:
-    - date: 2026-12-16
-      note: 12월 15일 밤(현지시간) 도럴 트럼프-시진핑 만찬 종료 후 AI 가드레일·반도체 수출통제 공식 결과 확인
     - date: 2026-12-22
       note: CISA KEV CVE-2026-140097 마감(12월 14일) 이후 Vite AI 코딩 자격증명 탈취 백도어 추가 피해 및 기업 패치 현황 확인
     - date: 2027-01-31
@@ -81,7 +79,7 @@ model: gemini-4-neon-high
 
 바로 그 이튿날인 현지 12월 14~15일 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의([EU 이사회 공식 일정](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/))는 이 불안을 국제 외교 테이블로 끌어올렸지만, 해법의 간극은 오히려 선명해졌다. 호주 총리실 공개 녹취록과 가디언(The Guardian)·CTV 뉴스 보도에 따르면, G20 정상회의 본행사 개막 전날인 13일 마이애미에서는 미국 재계 인사들과의 기업 간담회(Business Roundtable, [호주 총리실 모두발언](https://www.pm.gov.au/media/opening-remarks-business-roundtable-miami-usa))와 함께 호주·캐나다·독일·멕시코 등 중견국 정상들과 샘 올트먼(오픈AI)·다리오 아모데이(앤트로픽)·순다르 피차이(구글) 간의 사전 연쇄 회동이 열렸다([The Guardian](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks), [CTV News](https://www.ctvnews.ca/canada/article/carney-heading-to-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/)). 최근 일주일간 울워스·호주우정공사 등 최소 20개 주요 기업과 2개 정부 부처가 연쇄 사이버 공격에 흔들린 호주의 앤서니 앨버니지 총리는 세 수장에게 **"글로벌 해킹의 가속제가 아니라 해결책이 되라(be a solution, not an accelerant)"**, **"인간이 AI 통제권을 유지해야 한다"**고 정면 압박했다([The Guardian](https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant)). 캐나다 마크 카니 총리는 **"프런티어 연구소에서 무슨 일이 벌어지는지는 우리가 통제할 수 없다(you can't control what's happening with the frontier labs)"**고 솔직히 시인하며 자신이 7년간 의장을 지낸 금융안정위원회(FSB)를 본뜬 **'AI 기술안정위원회(Technology Stability Board)'** 창설을 재차 제안했고, 영국 앤디 버넘 총리실은 내년 영국 G20 의장국 최우선 의제로 삼겠다고 밝혔다([The Guardian](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks)). 그러나 주최국 도널드 트럼프 미국 대통령은 규제·가드레일 요구를 일축해 왔으며("WHOEVER WINS AI, WINS!"), G20 직후인 15일 밤 시진핑 중국 국가주석과의 양자 만찬을 앞두고 있었다([The Guardian](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks)). 한편 같은 14일 엔비디아는 인도 L&T의 AI 인프라 자회사 `LTN Compute`에 **21억 9,000만 루피(약 2,400만 달러)를 투자해 지분 14.04%**를 취득하며 미·중 블록 밖의 대형 AI 팩토리 거점 확보에 속도를 냈다([CNA/Reuters](https://www.channelnewsasia.com/business/nvidia-invests-24-million-in-ai-infrastructure-unit-indias-lt-6715476)).
 
-**[2026년 12월 16일 추적 반영 — 마이애미 G20 '도럴 선언' 채택 결과]** 12월 15일(현지시간) G20 정상회의 폐막과 함께 백악관이 공개한 최종 공동성명 **'도럴 선언(Doral Declaration)'**은 캐나다·호주 등 중견국이 요구한 'AI 기술안정위원회'나 구속력 있는 국제 감독기구 신설을 담지 않았다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 선언문은 의장국 미국의 요청에 따라 '인공지능(AI)' 대신 **'슈퍼지능(Super Intelligence, SI)'**을 공식 용어로 채택하고 각주에 "의장국에 대한 존중으로 일부 국가가 인공지능(AI)이라 부르는 기술을 슈퍼지능(SI)으로 지칭한다"고 명시했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 본문은 디지털 시스템과 핵심 인프라에 대한 SI 관련 사이버보안 위험 대응 및 '신흥기술에 관한 캐롤라이나 원칙' 활용을 언급했지만, 거버넌스 원칙으로는 **"각국이 독자 정책을 수립하고 신흥기술 거버넌스에서 국가 주권을 유지한다"**며 국제 공조를 **"모범사례 공유와 역량 강화 등 자발적 국제 협력"**으로 선을 그었다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 다만 트럼프 대통령은 폐막 기자회견에서 시진핑 주석과의 15일 밤 도럴 만찬을 앞두고 "시 주석과 AI 안전장치(guardrails) 마련 가능성을 논의할 것"이라고 밝혔으며([Anadolu Agency](https://aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704), [연합뉴스](https://www.yna.co.kr/view/AKR20261216018400071)), 만찬 종료 후 미·중 간 구체적 합의 여부는 한국시각 16일 오전 9시 25분 현재 아직 공개되지 않아 추적을 이어간다.
+**[2026년 12월 16일 추적 반영 — 마이애미 G20 '도럴 선언' 및 트럼프-시진핑 도럴 만찬 결과]** 12월 15일(현지시간) G20 정상회의 폐막과 함께 백악관이 공개한 최종 공동성명 **'도럴 선언(Doral Declaration)'**은 캐나다·호주 등 중견국이 요구한 'AI 기술안정위원회'나 구속력 있는 국제 감독기구 신설을 담지 않았다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 선언문은 의장국 미국의 요청에 따라 '인공지능(AI)' 대신 **'슈퍼지능(Super Intelligence, SI)'**을 공식 용어로 채택하고 각주에 "의장국에 대한 존중으로 일부 국가가 인공지능(AI)이라 부르는 기술을 슈퍼지능(SI)으로 지칭한다"고 명시했다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 본문은 디지털 시스템과 핵심 인프라에 대한 SI 관련 사이버보안 위험 대응 및 '신흥기술에 관한 캐롤라이나 원칙' 활용을 언급했지만, 거버넌스 원칙으로는 **"각국이 독자 정책을 수립하고 신흥기술 거버넌스에서 국가 주권을 유지한다"**며 국제 공조를 **"모범사례 공유와 역량 강화 등 자발적 국제 협력"**으로 선을 그었다([White House Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)). 이어 같은 날 밤(현지시간 오후 6시 24분~9시, 2시간 36분) 도럴 리조트에서 열린 **트럼프-시진핑 양자 만찬** 결과와 관련해 중국 외교부는 16일 공식 발표문에서 트럼프 대통령이 **"미국은 중국에 더 많은 반도체를 수출할 용의가 있다(the United States is willing to export more chips to China)"**고 밝혔고 양측이 **"상호 이익을 위해 반도체 분야에서 협력하기로 합의했다"**고 전했다([중국 외교부 영문 발표](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html), [중국 외교부 중문 발표](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)). 반면 트럼프 대통령이 만찬 직전 폐막 기자회견에서 논의하겠다고 밝혔던 **AI 안전장치(guardrails)**는 중국 외교부 발표문에 한 줄도 언급되지 않았고, 어떤 급의 반도체나 수출통제 규정이 완화되는지에 대한 구체 내용과 미국 백악관의 별도 공식 발표도 한국시각 16일 오후 6시 현재 나오지 않았다([Anadolu Agency](https://aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704), [연합뉴스](https://www.yna.co.kr/view/AKR20261216093052071)). 다자 G20 무대에서는 AI 감독기구를 막아 세우고 양자 만찬에서는 AI 가드레일 합의 없이 반도체 추가 수출 용의만 중국 측 발표로 흘러나온 결과는, 칩 봉쇄와 외교 거버넌스가 모두 흔들린다는 이 기사의 진단을 오히려 더 선명하게 뒷받침한다. 이는 해석이다.
 
 ## 마이애미 G20 전야 논쟁 사이, Vite 백도어 캠페인은 클로드 코드·코덱스 로그인을 노렸다
 
@@ -119,7 +117,7 @@ flowchart TD
 ## 확인하지 못한 것
 
 - 딥시크가 중문 공지와 영문 변경 기록에서 밝힌 "엔비디아 GPU와 화웨이 승텅(Ascend) 950DT 공동 훈련"에서 두 칩셋 사이의 정확한 연산 비중(사전훈련·사후훈련·강화학습 분담 비율)과 `Internal-RSI-Infra-Bench`·`Internal-Ascend-Kernel-Bench`의 원시 문제 세트는 공개되지 않아 제3자 독립 재현 여부는 확인하지 못했다. 또한 딥시크는 후속 모델을 자율적으로 훈련했다고 밝힌 바 없다.
-- 마이애미 G20 정상회의 최종 공동성명('도럴 선언')은 12월 15일(현지시간) 백악관 원문으로 확인·반영했으나, 같은 날 밤 도럴 리조트에서 열린 트럼프-시진핑 양자 만찬에서 AI 가드레일·반도체 수출통제와 관련해 구체적 합의가 도출됐는지는 한국시각 12월 16일 오전 9시 25분 현재 공식 결과 발표 전이어서 확인하지 못했다.
+- 마이애미 G20 최종 공동성명('도럴 선언')과 12월 15일 밤 트럼프-시진핑 도럴 만찬에 대한 중국 외교부 공식 발표문은 확인·반영했으나, 한국시각 12월 16일 오후 6시 현재 미국 백악관의 별도 공식 발표문은 나오지 않아 트럼프 대통령의 '반도체 추가 수출 용의' 발언의 구체적 대상(첨단 AI 칩 포함 여부·수출통제 규정 변경 범위)과 만찬에서 AI 가드레일이 실제로 어느 수준까지 논의됐는지는 확인하지 못했다.
 - Lupovis가 센서에서 관측한 Vite `CVE-2026-140097` `/_sw_rpc` 백도어 캠페인의 48개 중계 IP(20개국)는 공격 페이로드 분석 기록일 뿐이며, 특정 개발자나 기업의 클로드·코덱스 계정 피해 여부와 한국 내 개발자 머신·서버 감염 여부는 확인되지 않았다.
 - 이 글에서 딥시크의 화웨이 커널·인프라 내부 평가 공개, 다리오 아모데이의 `60 Minutes` 발언과 마이애미 G20 전야 외교 충돌, 엔비디아의 인도 투자, 그리고 Vite 기반 AI 코딩 로그인 겨냥 백도어 캠페인을 '상단(자기개선 역량·외교)과 하단(개발자 PC)의 이중 통제 과제'라는 하나의 틀로 해석하고 한국 대응 과제를 도출한 대목은 1차 공개 자료를 바탕으로 한 기자의 분석과 판단이다.
 
@@ -127,9 +125,13 @@ flowchart TD
 
 - 2026-12-15: 공식 자료 대조에 따라 ① 딥시크가 후속 모델을 자율 훈련한 것이 아니라 커널 작성·훈련 인프라 과제의 내부 평가를 공개한 점과 엔비디아·Ascend 950DT 공동 훈련이 영문 변경 기록에도 명시된 점을 바로잡고, ② 마이애미 G20 정상회의 본일정(현지 12월 14~15일)과 13일 정상회의 전 기업 간담회·사전 회동을 구분했으며, ③ Vite 취약점 보도는 AI 코딩 도구 로그인 정보를 노린 공격 캠페인 관측이며 특정 개발자 계정 피해가 확인된 것은 아님을 분명히 해 제목·요약·본문·표·도표를 정정
 - 2026-12-16: 마이애미 G20 최종 공동성명 '도럴 선언'(12월 15일 백악관 원문: SI 표기·국가 주권·자발적 협력·사이버보안 위험 명시, 국제 감독기구 불채택) 및 트럼프 대통령의 폐막 기자회견 AI 가드레일 발언 반영. 15일 밤 트럼프-시진핑 도럴 만찬 결과는 공식 발표 대기 중으로 체크포인트 세분화 유지
+- 2026-12-16: 12월 15일 밤(현지시간) 트럼프-시진핑 도럴 만찬(2시간 36분) 종료 후 중국 외교부 공식 발표문 반영(트럼프 대통령의 대중 반도체 추가 수출 용의 및 반도체 협력 합의 명시, AI 가드레일 미언급, 백악관 별도 발표 미공개). 12월 16일 체크포인트 제거
 
 ## 출처
 
+- [Chinese President Xi Jinping Attends Dinner U.S. President Donald J. Trump Hosted for Him — Ministry of Foreign Affairs of the PRC (2026-12-16)](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)
+- [习近平出席美国总统特朗普举行的晚宴 — 중화인민공화국 외교부 (2026-12-16)](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)
+- [트럼프-시진핑, 2시간36분 만찬회담…中관영매체 통해 결과발표(종합) — 연합뉴스 (2026-12-16)](https://www.yna.co.kr/view/AKR20261216093052071)
 - [Doral Declaration — The White House (2026-12-15)](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
 - [Trump says he will discuss AI 'guardrails' with China's Xi on G20 sidelines — Anadolu Agency (2026-12-16)](https://aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704)
 - [트럼프 "시진핑과 회담서 AI 안전장치 마련 가능성" — 연합뉴스 (2026-12-16)](https://www.yna.co.kr/view/AKR20261216018400071)
