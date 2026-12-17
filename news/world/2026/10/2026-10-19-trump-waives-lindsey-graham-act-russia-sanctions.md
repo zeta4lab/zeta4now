@@ -14,15 +14,15 @@ tags:
 summary: 트럼프 대통령이 10월 16일(현지시각) 자신이 9월 18일 서명한 '린지 그레이엄 러시아·이란 제재법'의 500% 관세, 러시아 석유 구매국 100% 관세, 은행·그림자 선단 제재 조항을 시행 이틀 전 행정명령으로 유예했다. 의회에는 "국익"이라고만 통보했고 만료일은 없다. 젤렌스키는 "유감"이라며 미·러·우 3자 회담 추진을 밝혔고, 공화당 틸리스 의원은 "무책임을 넘어섰다"고 했다.
 generated_by: claude
 model: claude-fable-5-1
-updated_at: 2026-12-15T09:10:00+09:00
+updated_at: 2026-12-17T09:10:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-15T09:10:00+09:00
-    note: 3,404명 포로 교환(15~16일 제안)·연말 휴전 합의, 브뤼셀 E5·NATO 실무 협의 및 60일 기한 도래 시점 유예 유지 현황 반영
+    at: 2026-12-17T09:10:00+09:00
+    note: 12월 15~16일 러·우 포로 각 1,002명(총 2,004명) 교환 실행·연내 추가 교환 예고 및 60일 시한 경과 후 백악관 제재 유예 해제 미발표 반영
   checkpoints:
-    - date: 2026-12-17
-      note: 3,404명(1,702대 1,702) 포로 교환(12월 15~16일 제안) 실제 실행 여부 및 60일 시한(현지 15일) 이후 백악관·국무부 유예 관련 공식 발표 여부
+    - date: 2027-01-04
+      note: 연내 잔여 1,400명 포로 교환·신년 임시 휴전 이행 및 1월 3일 제120대 미 의회 개원 직후 제재 유예 대응 확인
 ---
 
 # 트럼프, 자신이 서명한 '그레이엄 러시아 제재법' 시행 이틀 전 유예…젤렌스키 "유감", 틸리스 "무책임을 넘어섰다"
@@ -131,6 +131,14 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 
 플로리다 도럴에서 12월 14일 개막한 마이애미 G20 정상회의에서도 대러 제재와 종전 조건을 둘러싼 온도 차가 그대로 드러났다. 푸틴은 직접 참석하는 대신 화상 연설로 참여했고 현장 대표단은 세르게이 라브로프 외무장관이 이끌었으며, 젤렌스키 대통령은 초청받지 못했다. 트럼프는 12월 12일 젤렌스키와 통화하며 "마침내 합의를 하라"고 촉구한 반면([RFE/RL](https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html)), 14일 에마뉘엘 마크롱 프랑스 대통령은 푸틴의 제재 비판에 "제재를 푸는 방법은 아주 간단하다. 당신이 시작한 전쟁을 끝내면 된다"며 연말 휴전이 일시 중단에 그치지 않고 지속 가능한 휴전 협정으로 이어져야 한다고 맞섰다([Anadolu Agency](https://www.aa.com.tr/en/europe/french-president-says-russia-ukraine-ceasefires-should-lead-to-sustainable-armistice/4158998)). 한편 루비오 국무장관이 10월 17일 언급한 '최대 60일' 검토 시한(10월 16일 서명 기준 미국 현지 12월 15일 무렵)을 맞았으나, 미국 현지 12월 14일 저녁(한국시각 15일 오전)까지 백악관 [대통령 조치 목록](https://www.whitehouse.gov/presidential-actions/)과 국무부 발표에서 그레이엄법 제재 유예를 해제·종료한다는 조치는 나오지 않았다. 행정명령 4조(d)에 자동 만료일이 없으므로 별도 철회 명령이 없는 한 유예는 그대로 이어진다. 대규모 포로 교환과 연말 임시 휴전 합의가 막판에 성사되면서, 백악관으로서는 제재 유예를 계속 유지할 외교적 명분을 다시 확보한 셈이다. 이는 해석이다.
 
+## 12월 15~16일: 전쟁 최대 규모 2,004명 포로 교환 실행…'60일 시한'은 해제 조치 없이 지나갔다
+
+러시아와 우크라이나는 12월 15일과 16일 이틀에 걸쳐 벨라루스-우크라이나 국경 노바야 구타(Nova Huta) 검문소에서 2022년 전면 침공 이후 최대 규모의 포로 교환을 실제로 실행했다([PBS(AP)](https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch), [Kyiv Independent(15일)](https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/), [Kyiv Independent(16일)](https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/)). 1일차인 15일 양측 각 **500명**이 귀환한 데 이어 2일차인 16일 양측 각 **502명**이 추가 교환돼, 이틀간 **양측 각 1,002명씩 총 2,004명**이 귀환했다고 젤렌스키 우크라이나 대통령과 러시아 국방부가 각각 공식 확인했다([Anadolu Agency](https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/16/8068044/)). 귀환한 우크라이나 장병에는 2022년부터 억류됐던 마리우폴·아조우스탈 방어군과 중상·중병자 등이 포함됐다. 16일 교환 현장에는 스티브 위트코프·재러드 쿠슈너 미 대통령 특사가 벨라루스 고멜 공항과 국경 검문소를 직접 찾아 참관했고, 교환에 앞서 미국·우크라이나·러시아·벨라루스 4자 접촉도 이뤄졌다. 위트코프 특사는 이번 교환이 "신뢰를 쌓는 데" 도움이 되길 바란다고 말했고, 쿠슈너 특사는 "트럼프 대통령이 모든 일이 순조롭게 진행되도록 확인하길 원했다"고 밝혔다([PBS(AP)](https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch)).
+
+12월 11일 발표된 총 합의 규모(양측 각 1,702명, 총 3,404명) 중 남은 인원은 연내 추가 단계로 넘겨졌다. 보리스 그리즐로프 주벨라루스 러시아 대사와 다비드 아라하미야 우크라이나 '국민의 종' 원내대표는 연말 전 양측 각 **약 700명**(총 1,400명)을 추가 교환하는 데 잠정 합의했다고 밝혔고, 젤렌스키 대통령도 "후속 단계가 이어질 것"이라고 확인했다([PBS(AP)](https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch), [Kyiv Independent(16일)](https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/)). 다만 교환이 진행된 15일 밤~16일 사이에도 러시아의 드론·미사일 공습으로 우크라이나에서 14명이 숨졌고, 트럼프 대통령이 15일 "내 직감으로는 젤렌스키는 합의를 원치 않지만 푸틴은 원한다"고 말하자 16일 파리에서 젤렌스키 대통령과 만난 마크롱 프랑스 대통령은 "부정확하고 부적절하다"고 공개 반박하는 등 종전 조건을 둘러싼 미·유럽 간 균열은 오히려 선명해졌다([PBS(AP)](https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch)).
+
+한편 루비오 국무장관이 10월 17일 언급했던 '최대 60일' 경제 영향 검토 시한(10월 16일 행정명령 14436호 서명 기준 미국 현지 12월 15일)은 별도 조치 없이 지나갔다. 미국 현지 12월 16일 저녁(한국시각 17일 오전)까지 백악관 [대통령 조치 목록](https://www.whitehouse.gov/presidential-actions/), [브리핑·성명](https://www.whitehouse.gov/briefings-statements/), 미 [연방관보(Federal Register)](https://www.federalregister.gov/)에서 그레이엄법 제재 유예를 해제·종료하거나 수정하는 공식 발표는 나오지 않았다. 행정명령 4조(d)에 만료일이 없는 상태에서 루비오 장관의 60일 시한마저 아무런 공지 없이 경과하면서, 그레이엄법 러시아 제재 유예는 사실상 기한 없는 장기 유예 국면으로 굳어졌다. 2,004명 포로 교환의 실제 실행과 연내 추가 교환·연말 휴전 일정이 맞물려 백악관이 제재 유예를 유지할 외교적 명분이 연말까지 연장된 만큼, 향후 실질적 견제 변수는 민주당이 상·하원을 모두 장악해 2027년 1월 3일 개원하는 제120대 미국 의회의 입법·청문회 대응으로 넘어갔다. 이는 해석이다.
+
 ## 의미
 
 이 법은 애초 의회가 대통령의 재량을 좁히려고 만든 것이었다. 기존 행정명령 제재를 법률로 굳히고, 500% 관세와 2차 관세를 '해야 한다'는 의무 조항으로 적고, 제재를 끝내려면 평화협정 서명을 인증하고 의회 심사를 거치게 했다. 그러나 같은 법의 115조는 "국익" 인증서 한 장으로 어떤 조항이든 유예할 수 있게 했고, 트럼프는 서명 28일 만에 그 조항으로 나머지를 모두 비워 냈다. 바이든 정부 당국자였던 존 파이너가 법 통과 전에 "대통령이 갖지 못한 새 제재 권한을 더하지 않으면서 유예 조항과 광범위한 관세 권한을 준다"고 지적했던 구조가 그대로 드러난 셈이다([Wikipedia](https://en.wikipedia.org/wiki/Sanctioning_Russia_Act)).
@@ -150,7 +158,7 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 - 우샤코프의 APEC 발언은 TIME의 요약 보도에 기댔고 직접 인용문은 확인하지 못했다. 포로 교환 규모는 타스가 전한 '각 1,000명 이상'과 쿠슈너의 '수천 명' 외에 공식 숫자가 없다.
 - 남은 일정: 유럽이 참여하는 다음 3자 회담(날짜·장소 미정), 대규모 포로 교환(명단 공방으로 지연), 12월 중순(15일 무렵) 60일 검토 기한, 12월 마이애미 G20.
 - (갱신) 12월 2일 메딘스키의 텔레그램 주장(1,175명 중 117명 선택·러시아 포로 명단 미수령)은 러시아 측 일방 발표이며 우크라이나 포로처우조정본부는 같은 날 명단을 사전에 전달했다고 반박했다. 12월 1일 상원 외교위 비공개 브리핑 내용은 키이우인디펜던트가 인용한 펀치볼뉴스 보도에 근거하며 브리핑 기록 원문은 비공개다.
-- (갱신) 한국시각 12월 15일 오전은 미국 동부시각 12월 14일 저녁으로, 마이애미 G20 2일차(현지 15일)와 우샤코프가 제안한 3,404명 포로 교환 일정(12월 15~16일), 60일 시한 당일(현지 15일)의 추가 발표 여부는 아직 확정되지 않았다.
+- (갱신) 한국시각 12월 17일 오전(미 동부시각 16일 저녁) 기준 12월 15~16일 포로 교환은 양측 각 1,002명(총 2,004명)까지 실행됐고 잔여 약 700명씩(1,400명)은 연내 후속 단계로 예정돼 있으며, 백악관·연방관보상 그레이엄법 제재 유예(행정명령 14436호) 해제·변경 문서는 게시되지 않았다.
 
 ## 갱신 기록
 
@@ -162,8 +170,17 @@ AP는 이 법을 "러시아의 전쟁 자금 흐름을 조이기 위해 러시�
 - 2026-11-20: 19일 선전 트럼프·푸틴 별도 회동(우크라이나 주요 의제)과 3자 공동선언의 우크라이나 미포함·석유제품 공급 확대 문구, 의회 반응(비판 성명, 유예 철회 입법 진전 없음) 반영. 11월 20일 확인 일정 제거
 - 2026-12-03: 유럽 참여 후속 회담 미발표, 12월 2일 러 메딘스키의 포로 교환 지연·명단 공방 주장(1,175명 중 117명 선택 주장)과 12월 1일 위트코프·쿠슈너 상원 외교위 첫 비공개 브리핑 초당적 반발 반영. 11월 30일 확인 일정을 12월 15일 점검 항목으로 통합
 - 2026-12-15: 12월 11일 3,404명(1,702대 1,702) 포로 교환(15~16일 제안)·연말 임시 휴전 합의, 브뤼셀 E5·NATO 안보 보장 실무 협의(최종 약속 없음), 마이애미 G20 개막 및 60일 시한 도래 시점(현지 14일 저녁 기준) 제재 유예 해제 조치 미발표 현황 반영. 12월 15일 확인 일정을 12월 17일(포로 교환 실행·60일 시한 후 공식 발표 확인)로 변경
+- 2026-12-17: 12월 15~16일 러·우 포로 교환 1·2차 실행(15일 각 500명·16일 각 502명, 누적 양측 각 1,002명·총 2,004명)과 위트코프·쿠슈너 벨라루스 현장 참관, 연내 잔여 700명씩(1,400명) 추가 교환 잠정 합의, 그리고 60일 시한(현지 15일) 경과 후 현지 16일 저녁까지 백악관·연방관보상 그레이엄법 제재 유예 해제 미발표 반영. 12월 17일 확인 일정을 2027년 1월 4일(연내 잔여 교환·신년 휴전·제120대 의회 개원 직후 대응 확인)로 변경
 
 ## 출처
+
+- [Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch — PBS NewsHour(AP, 2026-12-16)](https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch)
+- ['Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war — Kyiv Independent (2026-12-16)](https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/)
+- ['Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts — Kyiv Independent (2026-12-15)](https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/)
+- [Ukraine brings home 502 POWs, including Mariupol and Azovstal defenders — Ukrainska Pravda (2026-12-16)](https://www.pravda.com.ua/eng/news/2026/12/16/8068044/)
+- [Russia, Ukraine complete large prisoner exchange, returning 1,002 people each — Anadolu Agency (2026-12-16)](https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549)
+- [Briefings & Statements — The White House (2026-12-16 확인)](https://www.whitehouse.gov/briefings-statements/)
+- [Federal Register (Executive Order 14436 / Russia sanctions 2026년 12월 고시 검색 0건 확인) — National Archives (2026-12-16 확인)](https://www.federalregister.gov/)
 
 - [Trump, Zelensky announce 'largest' prisoner exchange of Russia's war — Kyiv Independent (2026-12-12)](https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/)
 - [Trump announces agreement on 1,702-for-1,702 prisoner exchange — Ukrainska Pravda (2026-12-11)](https://www.pravda.com.ua/eng/news/2026/12/11/8067373/)
