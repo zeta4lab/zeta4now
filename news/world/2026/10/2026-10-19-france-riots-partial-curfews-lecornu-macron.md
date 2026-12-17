@@ -3,7 +3,7 @@ title: 르코르뉘 "오늘 밤부터 부분적·국지적 통행금지"…마�
 slug: 2026-10-19-france-riots-partial-curfews-lecornu-macron
 topic: world
 published_at: 2026-10-19T23:45:00+09:00
-updated_at: 2026-12-15T09:10:00+09:00
+updated_at: 2026-12-17T09:10:00+09:00
 tags:
   - 프랑스
   - 르코르뉘
@@ -18,11 +18,9 @@ model: claude-fable-5-1
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-15T09:10:00+09:00
-    note: 12월 14일 하원 좌파 불신임안 4건(130·172·125·166표) 모두 부결, PLFSS 2부·PLF 1부 채택 및 지출편 49.3 2건 추가 발동 반영
+    at: 2026-12-17T09:10:00+09:00
+    note: 12월 16일 하원 불신임안 4건 부결(145·169·134·167표), 상원 선결동의 부결(각 185표), 최종독회 49.3 2건(누적 7회) 발동 반영
   checkpoints:
-    - date: 2026-12-17
-      note: 12월 16일 하원 재독회 지출편 불신임 표결·상원 재독회 및 12월 17일 2027년 예산안 헌법 47조 70일 기한 경과 확인
     - date: 2026-12-19
       note: 12월 18일(금) 하원 최종독회 불신임 표결 및 2027년 사회보장·국가예산안 최종 채택 여부
 ---
@@ -213,6 +211,14 @@ LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 
 
 르코르뉘 총리는 각 표결 직후 지체 없이 PLFSS 3부(지출) 및 전체와 PLF 2부(지출) 및 전체에 대해 각각 새 49.3조를 추가 발동했다([LCP](https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493), [Boursorama(로이터)](https://www.boursorama.com/actualite-economique/actualites/france-lecornu-engage-la-responsabilite-du-gouvernement-sur-la-3e-partie-du-plfss-7fa0a6740084a6fb211ce6169e5e0470)). LCP가 정리한 의회 일정에 따르면 좌파가 제출할 후속 불신임안은 48시간 숙려 기간을 거쳐 **12월 16일(수) 오전** 표결되며, 부결 시 두 예산안은 하원 재독회를 통과해 같은 날 오후 4시 30분 상원 재독회를 거친 뒤 하원 최종독회로 돌아온다. 이후 정부가 최종독회에서 마지막 49.3조 2건(누적 7회)을 발동하면 **12월 18일(금)** 최종 불신임 표결을 끝으로 2027년 사회보장 예산과 국가 예산이 최종 채택될 전망이다([LCP 일정표](https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence)). 이로써 10월 거리 시위로 촉발된 예산 정국은 오르도낭스(정부 명령) 대신 국민연합의 불신임 불참에 의존한 7연속 49.3 처리라는 정치적 타협선으로 굳어졌다. 이는 해석이다.
 
+## 12월 16일: 하원 불신임안 4건 또 부결, 상원은 퇴장·즉시 부결, 최종독회 마지막 49.3 발동
+
+12월 16일(수) 하원 본회의에서 좌파 야권이 지출편 49.3조 발동에 맞서 제출한 불신임안 4건이 모두 의결 정족수인 과반 **288표**에 크게 못 미쳐 부결됐다([LCP](https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l)). 하원 공식 공개표결 기록에 따르면 2027년 사회보장재정법안(PLFSS) 재독회 관련 불신임안에서는 굴복하지않는프랑스(LFI)·녹색당·공산당(GDR) 공동 제출안이 **145표**([하원 공개표결 10460](https://www.assemblee-nationale.fr/dyn/17/scrutins/10460)), 사회당 제출안이 **169표**([하원 공개표결 10461](https://www.assemblee-nationale.fr/dyn/17/scrutins/10461))를 얻는 데 그쳤다. 이어진 국가예산안(PLF) 재독회 관련 불신임안에서도 LFI·녹색당·공산당 공동 제출안은 **134표**([하원 공개표결 10462](https://www.assemblee-nationale.fr/dyn/17/scrutins/10462)), 사회당 제출안은 **167표**([하원 공개표결 10463](https://www.assemblee-nationale.fr/dyn/17/scrutins/10463))에 머물렀다. 국민연합(RN)은 이번에도 불신임 표결에 불참했다. 크리스토프 벤츠 RN 의원은 본회의에서 "프랑스 국민에게 불신임보다 나은 것을 제안한다. 바로 심판이자 (내년) 대선이다"며 불참 기조를 재확인했다([LCP](https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l)). 이로써 르코르뉘 내각은 12월 11일(2건)·14일(4건)·16일(4건) 누적 10건의 불신임안을 모두 넘겼고, 두 예산안은 하원 재독회에서 자동 채택됐다.
+
+같은 날 오후 두 예산안을 넘겨받은 상원에서는 우파·중도 다수파와 정부 사이의 충돌이 정점으로 치달았다. 공화당(LR)과 중도연합(UC) 소속 상원의원들은 대정부질문(QAG) 도중 지방자치단체에 부과된 재정 부담과 상원 수정안 배제에 항의하며 본회의장에서 집단 퇴장했다([Public Sénat](https://www.publicsenat.fr/actualites/politique/au-senat-la-majorite-de-droite-et-du-centre-rejette-en-nouvelle-lecture-un-budget-qui-ignore-de-bout-en-bout-le-travail-du-parlement)). 이어진 재독회에서 상원은 조항별 심의조차 열지 않고 위원회 보고관들이 낸 선결동의(question préalable)를 가결해 두 법안을 즉시 부결시켰다. 상원 공식 공개표결 기록에 따르면 PLFSS 2027(올리비에 엔노 사회위 보고관 발의) 선결동의는 찬성 **185표**, 반대 **49표**(기권 14표)로 가결됐고([상원 공개표결 274](https://www.senat.fr/scrutin-public/2026/scr2026-274.html)), PLF 2027(크리스틴 라바르드 재정위 보고관 발의) 선결동의도 찬성 **185표**, 반대 **54표**(기권 9표)로 통과됐다([상원 공개표결 275](https://www.senat.fr/scrutin-public/2026/scr2026-275.html)). 장프랑수아 위송 상원의원(공화당)은 정부가 "상원과의 타협 대신 국민연합과의 야합을 택했다"고 비난했고, 르코르뉘 총리는 상원 다수파의 항의 퇴장을 "크리스마스 소극(petit spectacle de Noël)"이자 "위선"이라고 맞받아쳤다([Public Sénat](https://www.publicsenat.fr/actualites/politique/au-senat-la-majorite-de-droite-et-du-centre-rejette-en-nouvelle-lecture-un-budget-qui-ignore-de-bout-en-bout-le-travail-du-parlement)).
+
+상원이 부결한 두 예산안(PLFSS 텍스트 3662·PLF 텍스트 3663)이 당일 저녁 하원 최종독회(lecture définitive)로 돌아오자, 르코르뉘 총리는 곧바로 PLFSS와 PLF 각각에 대해 이번 예산 정국의 **6번째·7번째이자 마지막 헌법 49.3조**를 발동했다([LCP(16일 저녁)](https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire), [상원 입법서류 PLF](https://www.senat.fr/dossier-legislatif/pjlf2027.html), [상원 입법서류 PLFSS](https://www.senat.fr/dossier-legislatif/plfss2027.html)). 좌파 야권이 제출하는 최후의 불신임안은 48시간 숙려 기간을 거쳐 **12월 18일(금)** 하원 본회의에서 표결된다. 이에 따라 2027년 국가예산안(PLF)의 헌법 제47조 70일 심의 기한(현지 12월 17일 자정)은 지난달 26일 사회보장재정법안의 50일 기한과 마찬가지로 정부가 제5공화국 초유의 오르도낭스(정부 명령)를 꺼내지 않은 채 경과하게 됐으며, 18일 최종 불신임 표결에서 RN의 불참 기조가 유지되면 2027년 두 예산안은 연내 최종 채택을 마치게 된다.
+
 ## 의미
 
 이번 대응의 특징은 정부가 비상사태 대신 지사 단위의 부분 통행금지와 집회 금지권이라는 '아래로부터의' 수단을 골랐다는 점이다. 르코르뉘 총리가 상황이 "매우 제각각"이라고 말한 데서 보이듯, 리모주·마르세유·릴처럼 피해가 집중된 도시와 그렇지 않은 곳을 한 틀로 묶기 어렵고, 전국 비상사태는 대선을 앞둔 정부가 치러야 할 정치적 비용이 크다. 다만 통행금지의 실효성은 24일 노란조끼 2차 시위에서 바로 시험된다. 뉘녜스 장관 스스로 "극도로 기동성이 높은 집단"에 경찰 전략이 맞지 않았다고 인정한 만큼, 고정된 구역을 지키는 통행금지가 이동하며 약탈하는 집단에 얼마나 효과를 내느냐가 관건이다.
@@ -267,8 +273,19 @@ LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 
 - 2026-12-09: 12월 8일 르코르뉘 총리의 사회보장재정법안(PLFSS 2027) 서두 조항·1부 헌법 49.3조 발동 및 좌파 불신임안 2건 제출(12월 11일 표결 예정) 반영. 12월 7일 확인 일정을 12월 12일로 변경
 - 2026-12-13: 12월 11일 하원 좌파 불신임안 2건(사회당 172표·LFI 등 125표, 정족수 288표 미달) 부결로 르코르뉘 내각 존속·PLFSS 1부 채택, 같은 날 PLFSS 2부·PLF 1부 연쇄 49.3 발동 및 국민연합(RN)의 불신임 불참 선언 반영. 12월 12일 확인 일정을 12월 15일(14일 후속 불신임 표결 결과)로 변경
 - 2026-12-15: 12월 9일 2027년 국가예산안(PLF) 양원 합동위원회(CMP) 결렬과 12월 14일 하원 좌파 불신임안 4건 부결(공식 공개표결 10421~10424호: 130·172·125·166표), PLFSS 2부·PLF 1부 채택 및 지출편 49.3 2건 추가 발동, 12월 16·18일 최종 채택 일정 반영. 12월 15일 확인 일정 제거, 12월 17일 일정 문구 조정 및 12월 19일 최종 채택 확인 일정 추가
+- 2026-12-17: 12월 16일 하원 재독회 좌파 불신임안 4건 부결(공식 공개표결 10460~10463호: 145·169·134·167표), 상원 우파·중도 다수파 집단 퇴장 및 선결동의(공식 공개표결 274·275호: 각 찬성 185표) 즉시 부결, 같은 날 저녁 하원 최종독회 마지막 49.3 2건(누적 6·7호) 발동 및 오르도낭스 미사용 기조 아래 17일 70일 기한 경과·18일 최종 표결 수순 반영. 12월 17일 확인 일정 제거(12월 19일 최종 채택 확인 일정 유지)
 
 ## 출처
+
+- [Scrutin public n°10460 (PLFSS 재독회 LFI·녹색·공산 불신임안, 145표) — 프랑스 하원 (2026-12-16)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10460)
+- [Scrutin public n°10461 (PLFSS 재독회 사회당 불신임안, 169표) — 프랑스 하원 (2026-12-16)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10461)
+- [Scrutin public n°10462 (PLF 재독회 LFI·녹색·공산 불신임안, 134표) — 프랑스 하원 (2026-12-16)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10462)
+- [Scrutin public n°10463 (PLF 재독회 사회당 불신임안, 167표) — 프랑스 하원 (2026-12-16)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10463)
+- [Scrutin n°274 (PLFSS 2027 상원 재독회 선결동의 가결, 찬성 185·반대 49) — 프랑스 상원 (2026-12-16)](https://www.senat.fr/scrutin-public/2026/scr2026-274.html)
+- [Scrutin n°275 (PLF 2027 상원 재독회 선결동의 가결, 찬성 185·반대 54) — 프랑스 상원 (2026-12-16)](https://www.senat.fr/scrutin-public/2026/scr2026-275.html)
+- [Budget 2027: quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir à l'Assemblée — LCP (2026-12-16)](https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l)
+- [Budget 2027: Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire — LCP (2026-12-16)](https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire)
+- [Au Sénat, la majorité de droite et du centre rejette en nouvelle lecture « un budget qui ignore de bout en bout le travail du Parlement » — Public Sénat (2026-12-16)](https://www.publicsenat.fr/actualites/politique/au-senat-la-majorite-de-droite-et-du-centre-rejette-en-nouvelle-lecture-un-budget-qui-ignore-de-bout-en-bout-le-travail-du-parlement)
 
 - [Scrutin public n°10421 (PLFSS 2부 LFI·녹색·공산 불신임안, 130표) — 프랑스 하원 (2026-12-14)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10421)
 - [Scrutin public n°10422 (PLFSS 2부 사회당 불신임안, 172표) — 프랑스 하원 (2026-12-14)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10422)
