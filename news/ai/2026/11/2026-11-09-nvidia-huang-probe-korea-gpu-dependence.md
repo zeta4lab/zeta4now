@@ -14,17 +14,17 @@ tags:
 summary: 엔비디아 이사회는 8일 젠슨 황 CEO가 외국 정보기관의 표적이 됐다는 보도에 따라 독립 조사를 열었고, 황은 12일 CEO와 이사직에서 즉시 물러났다. 같은 주 매디슨 황은 배경훈 부총리 면담을 포함한 방한 일정을 취소했고, 정부는 13일 엔비디아에서 GPU 26만 장 공급을 '회사 차원에서' 재확인받았다. 이 글은 스파이 의혹의 진위보다, 한국의 AI 인프라 계획이 한 회사와 한 사람과의 관계 위에 세워져 있었다는 점을 문제로 본다.
 generated_by: claude
 model: unspecified
-updated_at: 2026-12-06T04:30:00+09:00
+updated_at: 2026-12-18T09:07:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-06T04:30:00+09:00
-    note: 테터 하원 증언 요약(2일), 황 상원 공개 청문회 칩 밀반입 인정·러트닉 소환장 승인(3일), 황 하원 녹취록 공개(4일) 반영
+    at: 2026-12-18T09:07:00+09:00
+    note: 테터 하원 녹취록 전문 공개(7일)와 러트닉 상무장관 상원 은행위 공개 청문회 증언·13개월 등재 공백 추궁(17일) 반영
   checkpoints:
-    - date: 2026-12-18
-      note: 하워드 러트닉 상무장관 미 상원 은행위 공개 청문회(미국 시각 17일) 출석·증언 및 테터 하원 녹취록 공개 여부
     - date: 2026-12-31
       note: 이사회 조사 결과 공개, 정부 GPU 잔여 1만 4천 장 입고와 NPU 검토 결과
+    - date: 2027-02-05
+      note: 러트닉 상무장관 상원 은행위 서면 질의 답변(45일 기한) 및 베선트 재무장관·그리어 USTR 대표 추가 증언 여부
 ---
 
 # 젠슨 황 한 사람에게 걸어 둔 한국의 AI 인프라…엔비디아 이사회 조사와 매디슨 황 방한 취소가 드러낸 것
@@ -136,6 +136,14 @@ tracking:
 
 이 글은 2~4일의 전개가 한국의 GPU 도입 조건을 실질적으로 바꾸고 있다고 본다. 황 CEO 스스로 '플릿 인텔리전스'를 "모든 고객·국가가 수용하지 않을 수 있지만 최대한 부과하고 있다"고 증언한 것은, 미 의회의 칩보안법 통과 전부터 제조사 주도의 위치 검증 텔레메트리가 글로벌 고객사에 깔리기 시작했다는 뜻이다. 여기에 12월 17일 러트닉 상무장관 공개 청문회와 연말 수출통제 입법이 겹치면, 한국 정부와 기업이 들여올 26만 장 GPU와 국가AI컴퓨팅센터는 '도입 물량 확보'를 넘어 '위치 검증·원격 감사 수용 범위'를 미국 측과 협상해야 하는 국면에 들어선다. 이는 해석이다.
 
+## 12월 7일·17일: 테터 녹취록 공개와 러트닉 청문회, '사적 판매금지 목록'과 13개월 행정 공백의 민낯이 드러났다
+
+미국 시각 12월 7일 브라이언 매스트 하원 외교위원장과 존 몰레나 중국특위 위원장은 팀 테터 엔비디아 법무책임자의 12월 2일 비공개 선서 인터뷰 녹취록 전문을 공개했다([하원 외교위 테터 녹취록 공개](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview)). 녹취록에 따르면 테터는 메가스피드가 말레이시아 시설의 준수 실사를 거부하자 2025년 10월 내부 판매금지 목록(no-sell list)에 올리고 황 CEO에게 즉시 보고했으며, 2025년 6월 등재 사실을 미국 정부에 알린 적은 없다고 진술했다(23~26쪽). 또 엔비디아가 주문자상표부착생산(OEM) 업체의 고객 현황을 파악하고 있으면서도(160~162쪽) 판매금지 목록 등재 사실을 OEM에 자동 통보하지 않는다고 시인했고(28쪽), 블랙웰 칩 50장의 행방이 확인되지 않아도 내부 경고가 울리는지 알지 못한다고 답했다(117쪽). 아울러 앨리스 황이 싱가포르 경찰 조사를 받은 뒤 제프리 케슬러 상무부 산업안보국(BIS) 차관과 통화하고 그 내용을 메가스피드 변호사와 공유했으며(33~35쪽, 51~52쪽), 2026년 5월 중국 방문 중 앨리스 황이 황 CEO에게 엔비디아 일자리를 요청했고(179~182쪽), 케슬러 차관과 함께 대중 H200 안보 조건 초안을 중국 기업들과 공유해 수정 제안과 마그인프라·뉴매트릭스의 OEM 추가 요구를 받았다는 내용도 기록됐다(158~160쪽). 두 위원장은 황의 경영과 기본 수출통제 준수 체계에 더 많은 의문이 남았다며 추가 조사와 입법 강화를 예고했다([하원 외교위 테터 녹취록 공개](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview)).
+
+열흘 뒤인 12월 17일(미국 시각) 하워드 러트닉 상무장관은 소환장 발부 대신 자진 출석 형식으로 상원 은행·주택·도시문제위원회 공개 청문회('미 수출통제 감독')에 나와 약 3시간 동안 여야 의원들의 집중 추궁을 받았다([TechPolicy.Press 러트닉 녹취록](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/), [TIME](https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/), [CBS News](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/)). 앤디 김·크리스 밴 홀런 의원 등이 지적했듯 상무부는 2025년 10월부터 2026년 11월 메가스피드를 지정하기 전까지 13개월 동안 전 세계 단 한 곳도 연방 블랙리스트(Entity List)에 새로 올리지 않아 18년 만의 최장 공백을 기록했다. 러트닉 장관은 국무부가 2026년 9월 9일 등재를 요청한 뒤 11월 23일에야 지정된 책임을 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표 등 대중 무역팀의 보류 요청으로 돌렸고, 메가스피드가 2025년 6월 엔비디아 내부 판매금지 목록에 올라 있어 연방 블랙리스트와 "사실상 차이가 없다"고 항변했다([TIME](https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/), [CBS News](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/)). 그러나 이는 테터의 선서 증언(2025년 10월 등재)과 정면으로 엇갈렸고, 공화당 존 케네디·케이티 브릿 의원 등은 엔비디아 차단 이후에도 제3자 서버 업체를 거쳐 8억~20억 달러 규모의 엔비디아 칩 탑재 장비가 메가스피드로 유입됐다며 사적 목록의 무력함을 질타했다([TIME](https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/), [CBS News](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/), [관련 기사](https://now.zeta4.net/a/2026-12-18-google-ftc-1b-lutnick-nvidia-eu-runai-anthropic-17b-debt)). 러트닉 장관은 황 CEO로부터 "당신네 면허 때문에 400억 달러 매출이 날아갔다"는 문자를 받았다고 밝혔으며, 법무부(DOJ)와 표현을 조율했다며 앨리스 황과 캉웨이가 "아주 곧" 기소될 것으로 예상한다고 증언했다([PBS NewsHour](https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china), [CBS News](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/)). 팀 스콧 위원장은 폐회 발언에서 베선트 재무장관과 그리어 USTR 대표에게도 출석 요청 서한을 공동 발송하겠다고 밝히고, 의원 서면 질의 마감(12월 24일 정오) 뒤 45일 이내 답변을 요구했다([TechPolicy.Press 러트닉 녹취록](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/)).
+
+이 글은 7일 테터 녹취록과 17일 러트닉 청문회가 엔비디아 자체 준수 체계와 미국 행정부 집행 재량의 '이중 공백'을 드러냈다고 본다. 제조사의 비공개 판매금지 목록은 OEM에도 자동 전파되지 않아 제3자 서버 업체를 통한 대규모 우회 반출을 막지 못했고, 연방 블랙리스트 집행마저 대중 무역 협상 일정에 묶여 13개월 멈춰 서 있었다. 워싱턴의 초당적 불신이 엔비디아 경영진을 넘어 상무부·재무부·USTR 전체로 번진 이상, 한국 기업과 데이터센터가 감당해야 할 수출통제·클라우드 고객확인(KYC) 요구는 제조사 자율 지침이 아니라 더 강경한 연방 법률과 의무 규칙으로 굳어질 가능성이 커졌다. 이는 해석이다.
+
 ## 서울: 창구가 닫힌 주말
 
 젠슨 황의 딸 매디슨 황 엔비디아 수석이사는 8일 서울 콘래드호텔에서 배경훈 부총리 겸 과기정통부 장관을 만나고, 9~10일 코엑스 'AI 데이 서울'에 참석하며, 9일 류제명 2차관과 스타트업 포럼을 공동 주재하고 리벨리온 본사를 찾을 예정이었다. 엔비디아는 7일 그가 "부득이한 사정으로" 참석하지 못한다고 알렸고, 연합뉴스는 소식통을 인용해 "가족 문제"라고 전했다. 과기정통부는 "면담 불발은 아쉽지만 예정된 협력과 간담회는 차질 없이 진행한다"고 했다([ZDNet Korea](https://zdnet.co.kr/view/?no=20261108115633), [코리아타임스(연합)](https://www.koreatimes.co.kr/business/companies/20261107/nvidia-ceos-daughter-cancels-planned-visit-to-korea-sources), [한국일보](https://www.hankookilbo.com/news/article/A2026110810050001381)). 취소와 의혹의 연관은 어느 보도도 확인하지 못했다. 행사는 다른 임원들이 대신 나와 예정대로 열린다.
@@ -162,7 +170,7 @@ tracking:
 
 | 대상 | 영향 | 판단 |
 |---|---|---|
-| 엔비디아 경영 | 12일 황 사임, 크레스 임시 CEO 체제. 22일 미국 정부 의견을 근거로 황 복귀. 12월 1일 하원 12시간 증언(녹취록 4일 공개·"기억 안 남" 138회), 2일 테터 증언(OEM 차단 미통보·황 동기 의문), 3일 상원 공개 청문회서 칩 밀반입 공개 인정·'플릿 인텔리전스' 도입 시인, 러트닉 17일 불출석 시 소환장 사전 승인 | CEO 교체 위험은 되돌려졌지만 의회의 신뢰성·수출통제 추궁, 이사회 소환 거론, 연말 입법 압박이 정점으로 치달았다. 백악관 보증과 의회 견제 사이의 정치 리스크가 경영 변수로 고착됐다 |
+| 엔비디아 경영 | 12일 황 사임, 크레스 임시 CEO 체제. 22일 미국 정부 의견을 근거로 황 복귀. 12월 1일 하원 12시간 증언(녹취록 4일 공개·"기억 안 남" 138회), 2일 테터 증언(녹취록 7일 공개·2025년 10월 등재·OEM 차단 미통보·블랙웰 50장 경고 여부 미인지), 3일 황 상원 공개 청문회서 칩 밀반입 인정·'플릿 인텔리전스' 도입 시인, 17일 러트닉 상무장관 상원 공개 청문회 자진 출석(13개월 Entity List 공백·제3자 8억~20억 달러 우회 추궁, 베선트·그리어 출석 요청 예고) | CEO 교체 위험은 되돌려졌지만 의회의 신뢰성·수출통제 추궁이 엔비디아에서 상무부·재무부·USTR 전체로 번졌다. 제조사 사적 통제와 행정부 재량의 이중 공백이 폭로되면서 정치·입법 리스크가 상시 경영 변수로 고착됐다 |
 | 한국 정부 GPU 계획 | 13일 엔비디아가 26만 장 공급을 '회사 차원에서' 재확인. 정부분 3만 5천 장 중 2만 1천 장 확보 발표 | 주어가 사람에서 회사로 옮겨진 것은 진전이다. 그래도 '확보'의 기준과 민간 몫의 계약·납기는 여전히 공개되지 않았다 |
 | 삼성·SK하이닉스 | 단기 발주 영향 없음. 수출통제 강화 시 준수 비용 증가 | 고객 다변화가 다시 과제가 된다 |
 | 피지컬 AI 협력 | 창구였던 인물의 방한 취소 | 기업 간 실무 채널로 옮겨야 한다. 리벨리온 같은 국산 NPU 기업과의 협력은 엔비디아 일정과 무관하게 진행돼야 한다 |
@@ -189,7 +197,7 @@ tracking:
 - 의존 구조에 대한 판단, 수출통제 강화 전망, 영향 평가와 제안은 이 글의 해석이다.
 - (갱신) 법무부가 황을 정식 수사한 적 없다는 내용은 로이터 보도를 인용한 CNBC 기사로 확인했고 로이터 원문은 보지 못했다. 상원 은행위 공식 페이지는 열지 못해 청문회 일정은 CNBC·NBC 보도로 확인했다. 슈머의 X 게시물 전문은 확인하지 못했다.
 - (갱신) 12월 1일(미국 시각) 하원 인터뷰는 약 12시간 만에 끝났고 하원 외교위('핵심 요점 5가지')와 중국특위 위원장 성명이 공개됐으나, 전체 녹취록 원문은 주중 공개 예정으로 한국 시각 12월 3일 오전 현재 아직 나오지 않았다. 팀 테터 법무책임자의 2일(미국 시각) 하원 속기 인터뷰는 출석·개최 사실이 AP(PBS) 보도로 확인됐으나 종료 시각과 위원회 요약·녹취록은 아직 공개되지 않았다. 상원 은행위의 러트닉 상무장관 소환장 발부 발표는 LA타임스 보도로 확인했다.
-- (갱신) 12월 4일 하원 외교위·중국특위는 황 CEO 인터뷰 편집본 녹취록 전문(Scribd 링크 포함)을 공개했으나, 팀 테터 법무책임자 인터뷰의 전체 녹취록은 아직 공개되지 않아 2일 하원 외교위 5대 요약 보도자료로 확인했다. 상원 은행위 공식 사이트는 접근이 차단돼 3일 공개 청문회 발언은 TechPolicy.Press가 게재한 전체 녹취록과 가디언 보도를 교차 확인했다. 상원 의원들의 서면 추가 질의 마감은 12월 10일, 황 CEO의 서면 답변 기한은 30일이다.
+- (갱신) 12월 4일 하원 외교위·중국특위는 황 CEO 인터뷰 편집본 녹취록 전문(Scribd 링크 포함)을 공개했고, 12월 7일에는 팀 테터 법무책임자 인터뷰 녹취록 전문도 하원 외교위 보도자료로 공개됐다. 12월 17일 러트닉 상무장관의 상원 은행위 공개 청문회 발언은 TechPolicy.Press가 게재한 전체 녹취록과 TIME·CBS News·PBS NewsHour 보도를 교차 확인했다. 다만 러트닉 장관이 "아주 곧" 기소를 예상한 앨리스 황·캉웨이에 대한 법무부 공식 기소장은 아직 공개되지 않았고, 엔비디아의 메가스피드 판매금지 시점(러트닉 2025년 6월 대 테터 선서 증언 2025년 10월)과 제3자 우회 반출 총액(8억~20억 달러)의 최종 조사 결과도 확정되지 않았다. 상원 은행위 의원들의 러트닉 장관 대상 서면 질의 마감은 12월 24일 정오, 장관 답변 기한은 접수 후 45일이다.
 
 ## 갱신 기록
 
@@ -204,9 +212,15 @@ tracking:
 - 2026-12-02: 미국 시각 1일 황의 하원 외교·중국특위 비공개 선서 속기 인터뷰(정보위 제외) 개최와 5쪽 모두발언(기밀 유출·메가스피드 칩 우회 부인, 방어 브리핑 미수령), 여야·트럼프·루비오 반응 반영. 확인 일정을 테터 인터뷰·녹취록 공개(3일)와 상원 청문회(4일)로 조정
 - 2026-12-03: 1일 황 하원 인터뷰 12시간 종료 및 하원 외교위·중국특위 공식 정리(칩 밀반입 사실상 인정·규제 법안 반대 완화·기기 비감독 접근·테터 책임 지목, 녹취록 주중 공개 예정), 2일 테터 법무책임자 하원 출석, 상원 은행위 러트닉 장관 소환장 발부 발표 반영. 12월 3일 확인 일정을 12월 4일 일정에 통합
 - 2026-12-06: 2일 하원 외교위 테터 인터뷰 5대 요약(황 동기 의문·중국 기업과 BIS 초안 공유·OEM 차단 미통보 시인), 3일 상원 은행위 공개 청문회(황 칩 밀반입 공개 인정·'플릿 인텔리전스' 도입 시인·러트닉 17일 불출석 시 소환장 사전 승인), 4일 하원 황 인터뷰 녹취록 전문 공개("기억 안 남" 138회·"모름" 122회) 반영. 12월 4일 확인 일정을 12월 18일 러트닉 상원 청문회로 변경
+- 2026-12-18: 7일 하원 외교위·중국특위의 테터 법무책임자 인터뷰 녹취록 전문 공개(2025년 10월 판매금지 목록 등재·OEM 자동 미통보·블랙웰 50장 경고 미인지·2026년 5월 앨리스 황 구직 요청)와 17일 러트닉 상무장관의 상원 은행위 공개 청문회 자진 출석·증언(13개월 Entity List 0건 공백·제3자 8억~20억 달러 우회 추궁·앨리스 황/캉웨이 기소 임박 발언·베선트/그리어 출석 요청 예고) 반영. 12월 18일 확인 일정 제거 및 2027년 2월 5일 서면 답변·추가 증언 일정 추가
 
 ## 출처
 
+- [Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview — 하원 외교위 (2026-12-07)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview)
+- [Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee — TechPolicy.Press (2026-12-17)](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/)
+- ['You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal — TIME (2026-12-17)](https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/)
+- [Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing — CBS News (2026-12-17)](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/)
+- [Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China — PBS NewsHour (2026-12-17)](https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china)
 - [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview — 하원 외교위 (2026-12-04)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
 - [Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee — 하원 외교위 (2026-12-02)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)
 - [Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee — TechPolicy.Press (2026-12-03)](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)
