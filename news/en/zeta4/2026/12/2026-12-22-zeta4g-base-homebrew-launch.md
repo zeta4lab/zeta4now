@@ -4,6 +4,7 @@ slug: 2026-12-22-zeta4g-base-homebrew-launch
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:00:00+09:00
+updated_at: 2026-12-22T11:30:00+09:00
 summary: "Zeta4Lab has released Zeta4G Base Edition (v1.3.0) through its official Homebrew Tap. This cover story examines the five-binary native Rust package, strict 3,897-scenario openCypher TCK verification, the 365-day card-free trial, the HA and GX editions currently under verification, and how the Zeta4G Pantry plugin extends Base into Codex workflows."
 tags:
   - Zeta4G
@@ -44,6 +45,12 @@ Zeta4 Now is also operated by Zeta4Lab; this special issue compiles verifiable s
 | Trial & license | `Registered Use License 1.3`, 365-day card-free trial via Polar, optional subscription at US$5 or ₩7,000 per device/month, recovery mode (read/backup/export) after expiry |
 | Upcoming editions | `HA` (3+ node Raft cluster) and `GX` (distributed Pregel/BSP computing) currently under verification |
 | Agent ecosystem | `Zeta4G Pantry` (`0.3.0-beta.2`) Codex plugin for persistent project memory via [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plugins) |
+
+## Watch the Official Zeta4G Intro Short
+
+The official Zeta4Lab YouTube channel ([`@zeta4lab`](https://www.youtube.com/@zeta4lab)) has published both English and Korean intro Shorts summarizing Zeta4G Base's core pitch—running a local graph database on Apple Silicon or Linux so coding agents retain yesterday's decisions instead of re-explaining them every session, paired with Homebrew installation and the 365-day card-free trial. A [Korean intro Short](https://www.youtube.com/shorts/eHxZfTOZGOA) is also available on the same channel.
+
+[Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/DUCXGlKG7cA)
 
 ## Five Native Rust Binaries in One Lightweight Package
 
@@ -90,8 +97,15 @@ At the same time, [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g
 - The 3,897 strict openCypher TCK verification result is bound to the Linux ARM64 release artifacts in the `v1.3.0` release notes; all three platforms (macOS ARM64, Linux ARM64, Linux x86_64) passed native install and upgrade checks from `1.2.1`.
 - The `HA` and `GX` editions and official Docker images are currently under verification, and no public release dates or pricing terms have been announced for them yet.
 
+## Update Log
+
+- 2026-12-22: Added the official English and Korean Zeta4G YouTube Shorts intro videos from `@zeta4lab`.
+
 ## Sources
 
+- [Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/DUCXGlKG7cA)
+- [어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/eHxZfTOZGOA)
+- [Official Zeta4Lab YouTube Channel (`@zeta4lab`)](https://www.youtube.com/@zeta4lab)
 - [zeta4lab/homebrew-tap — GitHub Repository](https://github.com/zeta4lab/homebrew-tap)
 - [Zeta4G Base v1.3.0 Release Notes and Signed Manifest](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0)
 - [Zeta4G Base v1.2.1 Release Notes](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.2.1)

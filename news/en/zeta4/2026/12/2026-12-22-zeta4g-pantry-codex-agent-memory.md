@@ -4,6 +4,7 @@ slug: 2026-12-22-zeta4g-pantry-codex-agent-memory
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:15:00+09:00
+updated_at: 2026-12-22T11:30:00+09:00
 summary: "Published in zeta4lab/zeta4g-plugins as preview 0.3.0-beta.2, Zeta4G Pantry connects OpenAI Codex CLI sessions to project-scoped Zeta4G MCP memory and local recovery checkpoints. This deep dive covers its eight lifecycle hooks, four skills, Goal Contract and PR evidence chains, and least-privilege multi-device OAuth security."
 tags:
   - Zeta4G
@@ -42,6 +43,10 @@ Published in [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plug
 | Core components | **8 Codex lifecycle hooks** + **4 interactive skills** (`setup`, `doctor`, `status`, `handoff`) + `GOAL-CONTRACT` verifier |
 | Memory ontology | Built-in 8 types (`decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, `episode`) + custom database ontologies |
 | Security defaults | Read-only (`read`) and manual sessions by default, canonical Git root & linked worktree isolation, zero telemetry |
+
+The official Zeta4Lab YouTube Short below introduces the exact workflow problem Pantry solves—keeping yesterday's coding-agent decisions in a local Zeta4G graph database rather than re-explaining them in every new session (a [Korean intro Short](https://www.youtube.com/shorts/eHxZfTOZGOA) is also available).
+
+[Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/DUCXGlKG7cA)
 
 ## Six-Stage Handoff Loop Powered by Eight Codex Hooks
 
@@ -117,8 +122,14 @@ Once installed, configure your user-level `my-zeta4g` MCP connection (local stdi
 - `Zeta4G Pantry` is currently a GitHub development preview (`0.3.0-beta.2`); `docs/testing.md` notes additional live end-to-end validation on fresh Linux and Apple Silicon macOS profiles ahead of a stable release.
 - Like the Zeta4G server, Pantry permits personal and internal organizational use on user-controlled infrastructure, while requiring separate written permission for third-party SaaS, hosting, managed, or cloud service provision (earlier Apache-2.0 grants remain intact).
 
+## Update Log
+
+- 2026-12-22: Added the official English and Korean Zeta4G YouTube Shorts intro videos from `@zeta4lab`.
+
 ## Sources
 
+- [Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/DUCXGlKG7cA)
+- [어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/eHxZfTOZGOA)
 - [zeta4lab/zeta4g-plugins — GitHub Repository](https://github.com/zeta4lab/zeta4g-plugins)
 - [Zeta4G Pantry English README](https://github.com/zeta4lab/zeta4g-plugins/blob/main/README.md)
 - [Zeta4G Pantry Korean README](https://github.com/zeta4lab/zeta4g-plugins/blob/main/README.ko.md)

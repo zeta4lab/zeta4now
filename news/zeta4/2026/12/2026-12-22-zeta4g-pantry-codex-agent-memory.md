@@ -3,6 +3,7 @@ title: "AI 코딩 에이전트의 기억을 검증 가능한 인수인계로: Ze
 slug: 2026-12-22-zeta4g-pantry-codex-agent-memory
 topic: zeta4
 published_at: 2026-12-22T09:15:00+09:00
+updated_at: 2026-12-22T11:30:00+09:00
 summary: "zeta4lab/zeta4g-plugins로 공개된 Zeta4G Pantry(0.3.0-beta.2)는 Codex CLI 세션 사이의 설계 결정과 남은 검증 항목을 Zeta4G MCP 장기 기억과 로컬 체크포인트로 연결하는 플러그인이다. 8개 훅, 4개 스킬, Goal Contract와 PR 증거 체인, 그리고 최소 권한·OAuth 다중 기기 연동 구조까지 정리했다."
 tags:
   - Zeta4G
@@ -41,6 +42,10 @@ AI 코딩 에이전트로 며칠에 걸친 기능을 구현할 때 가장 자주
 | 구성 요소 | Codex 라이프사이클 **훅 8개** + 대화형 **스킬 4개** (`setup`, `doctor`, `status`, `handoff`) + `GOAL-CONTRACT` 검증 도구 |
 | 내장 기억 온톨로지 | `decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, `episode` (8종) + 사용자 정의 온톨로지 확장 가능 |
 | 기본 보안 정책 | 읽기 전용(`read`) · 수동 세션(`manual`) 기본값, 정식 Git 루트·linked worktree 개별 등록, 텔레메트리 없음 |
+
+아래 제타포랩 공식 유튜브 쇼츠는 코딩 에이전트와 전날 결정한 사항을 매 세션 다시 설명하지 않고 로컬 Zeta4G에 기억해 두는 문제의식을 1분 안에 요약해 보여 준다([영문 소개 쇼츠](https://www.youtube.com/shorts/DUCXGlKG7cA) 병행 공개).
+
+[어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/eHxZfTOZGOA)
 
 ## 6단계 라이프사이클과 8개 Codex 훅의 작동 원리
 
@@ -116,8 +121,14 @@ codex plugin add zeta4g-pantry@zeta4g
 - `Zeta4G Pantry`는 현재 GitHub 개발 프리뷰(`0.3.0-beta.2`) 단계이며, 공식 문서에서도 안정판 선언 전 Linux·Apple Silicon macOS 실환경 통합 검증과 패키징 점검이 추가로 예정돼 있음을 밝히고 있다.
 - 플러그인 라이선스 역시 Zeta4G 서버와 동일하게 개인 및 직접 통제하는 인프라에서의 조직 내부 사용을 허용하며, 제3자 대상 유·무료 SaaS·호스팅·관리형 서비스 제공에는 별도 서면 허가가 필요하다(기존 Apache-2.0 부여분은 유지).
 
+## 갱신 기록
+
+- 2026-12-22: 제타포랩 공식 유튜브 채널(`@zeta4lab`)의 한국어·영문 Zeta4G 소개 쇼츠 영상과 재생 카드를 추가
+
 ## 출처
 
+- [어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/eHxZfTOZGOA)
+- [Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/DUCXGlKG7cA)
 - [zeta4lab/zeta4g-plugins — GitHub 저장소](https://github.com/zeta4lab/zeta4g-plugins)
 - [Zeta4G Pantry 한국어 README](https://github.com/zeta4lab/zeta4g-plugins/blob/main/README.ko.md)
 - [Zeta4G Pantry English README](https://github.com/zeta4lab/zeta4g-plugins/blob/main/README.md)

@@ -3,6 +3,7 @@ title: "brew install 한 줄로 여는 Rust 그래프 DB: Zeta4G Base v1.3.0 Hom
 slug: 2026-12-22-zeta4g-base-homebrew-launch
 topic: zeta4
 published_at: 2026-12-22T09:00:00+09:00
+updated_at: 2026-12-22T11:30:00+09:00
 summary: "제타포랩이 Rust 기반 그래프 데이터베이스 Zeta4G의 단일 노드 Base 에디션(v1.3.0)을 공식 Homebrew Tap으로 공개했다. 5개 네이티브 바이너리 구성과 3,897개 openCypher TCK 검증 결과, 카드 없는 365일 무료 체험, 검증 중인 HA·GX 에디션과 Pantry 플러그인 연계까지 특집 커버스토리로 정리했다."
 tags:
   - Zeta4G
@@ -43,6 +44,12 @@ Zeta4 Now 역시 제타포랩이 운영하는 미디어이며, 이 특집 시리
 | 체험·라이선스 | `Registered Use License 1.3`, 카드 없는 365일 무료 체험(Polar), 선택 구독 기기당 월 7,000원 또는 US$5, 만료 후 복구 모드(읽기·백업·내보내기) 제공 |
 | 후속 에디션 현황 | `HA`(3+ 노드 Raft 클러스터) · `GX`(분산 Pregel/BSP 그래프 연산) 현재 검증 중 |
 | 에이전트 연계 | [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plugins)의 Codex용 장기 기억 플러그인 `Zeta4G Pantry`(`0.3.0-beta.2`) 공개 프리뷰 |
+
+## 1분 쇼츠로 보는 Zeta4G 공식 소개
+
+제타포랩 공식 유튜브 채널([`@zeta4lab`](https://www.youtube.com/@zeta4lab))에는 Zeta4G Base의 핵심 사용 맥락—어제 코딩 에이전트와 정한 결정을 다음 세션에서 다시 설명하지 않고 로컬 그래프 데이터베이스에 기억해 두는 흐름과 Homebrew 설치, 카드 없는 365일 무료 체험—을 짧게 요약한 한국어·영어 공식 소개 쇼츠가 함께 올라와 있다. 글로벌 독자용 [영문 소개 쇼츠(`Still re-explaining yesterday's decisions?`)](https://www.youtube.com/shorts/DUCXGlKG7cA)도 같은 채널에서 확인할 수 있다.
+
+[어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/eHxZfTOZGOA)
 
 ## 왜 단일 Homebrew 패키지로 5개 바이너리를 묶었나
 
@@ -89,8 +96,15 @@ Zeta4G Base는 오픈소스 도구와 상용 데이터베이스 사이의 현실
 - openCypher TCK 3,897개 strict 시나리오 통과 기록은 `v1.3.0` 릴리스 노트 기준 Linux ARM64 릴리스 패키지에 결부된 검증 결과이며, macOS ARM64·Linux x86_64 포함 전 플랫폼은 `1.2.1 → 1.3.0` 네이티브 설치·업그레이드 검증을 통과했다.
 - `HA`와 `GX` 에디션 및 공식 Docker 이미지는 현재 검증 진행 중이며, 공개 일정과 배포 조건은 아직 확정·공표되지 않았다.
 
+## 갱신 기록
+
+- 2026-12-22: 제타포랩 공식 유튜브 채널(`@zeta4lab`)의 한국어·영문 Zeta4G 소개 쇼츠 영상과 재생 카드를 추가
+
 ## 출처
 
+- [어제 정한 걸 오늘 또 설명하나요? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/eHxZfTOZGOA)
+- [Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Zeta4Lab 공식 유튜브](https://www.youtube.com/shorts/DUCXGlKG7cA)
+- [Zeta4Lab 공식 YouTube 채널 (`@zeta4lab`)](https://www.youtube.com/@zeta4lab)
 - [zeta4lab/homebrew-tap — GitHub 저장소](https://github.com/zeta4lab/homebrew-tap)
 - [Zeta4G Base v1.3.0 릴리스 노트 및 서명 매니페스트](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0)
 - [Zeta4G Base v1.2.1 릴리스 노트](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.2.1)
