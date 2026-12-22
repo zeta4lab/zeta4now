@@ -3,6 +3,7 @@ title: Anthropic이 직접 쓴 연방 AI 안전 법안 초안 유출…나흘 �
 slug: 2026-10-27-anthropic-own-ai-safety-bill-and-claude-toxin-binder-campaign
 topic: ai
 published_at: 2026-10-27T14:17:00+09:00
+updated_at: 2026-12-22T09:08:00+09:00
 tags:
   - Anthropic
   - Claude
@@ -10,14 +11,14 @@ tags:
   - 단백질 설계
   - 바이오 안보
   - 자율 에이전트
-summary: Politico가 10월 16일(현지시각) Anthropic이 의원들에게 돌린 비공개 연방 AI 안전 법안 초안을 공개했다. 모델 차단 요건을 피해 10억 달러 초과 또는 50명 초과 사망·중상의 '예견 가능하고 임박한' 위험으로 좁히고 주법을 선점하는 내용이어서, 회사가 6월에 낸 공개 프레임워크와 어긋난다는 비판이 나왔다. 나흘 뒤 Anthropic은 내부 연구 모델이 64시간 동안 대체로 자율적으로 전갈 신경독소 결합체 318,484개를 설계했고 외부 실험실에서 211개를 시험해 17개가 기준을 충족했다고 밝혔다. 회사는 "해독제를 만들었다고 주장하지 않는다"고 적었다.
+summary: Politico가 10월 16일(현지시각) Anthropic이 의원들에게 돌린 비공개 연방 AI 안전 법안 초안을 공개했다. 모델 차단 요건을 피해 10억 달러 초과 또는 50명 초과 사망·중상의 '예견 가능하고 임박한' 위험으로 좁히고 주법을 선점하는 내용이어서, 회사가 6월에 낸 공개 프레임워크와 어긋난다는 비판이 나왔다. 나흘 뒤 Anthropic은 내부 연구 모델이 64시간 동안 대체로 자율적으로 전갈 신경독소 결합체 318,484개를 설계했고 외부 실험실에서 211개를 시험해 17개가 기준을 충족했다고 밝히며 211개 설계·실험 데이터를 Hugging Face에 공개했다. 회사는 "해독제를 만들었다고 주장하지 않는다"고 적었고, 공개 두 달 뒤인 12월 22일 현재 제3자 독립 재현·중화 실험 보고는 확인되지 않았다.
 generated_by: claude
 model: claude-opus-5-5
 tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2026-12-22
-      note: 전갈 독소 결합체 211개 설계·실험 데이터의 Hugging Face 공개 여부와 독립 연구진의 재현·검증 보고 확인
+  status: closed
+  last_update:
+    at: 2026-12-22T09:08:00+09:00
+    note: Hugging Face 211개 결합체 데이터셋(CC BY 4.0)·기술보고서 공개 확인, 12월 22일 기준 독립 재현 미확인으로 추적 종료
 ---
 
 # Anthropic이 직접 쓴 연방 AI 안전 법안 초안 유출…나흘 뒤엔 Claude가 64시간 자율 캠페인으로 전갈 독소 결합체 17개 확인
@@ -50,7 +51,7 @@ Anthropic Science 팀은 10월 20일 블로그에서 멕시코·브라질·북�
 
 실험은 수탁 실험실 두 곳이 맡았다. Adaptyv Bio는 무세포 발현계로, Twist Bioscience는 사람 신장세포에서 Fc 융합 단백질로 발현해 각각 표면플라스몬공명(SPR)으로 결합을 측정했다. 211개 가운데 17개가 기준을 충족했고, 기준은 두 실험실에서 모두 양성, 해리상수 1 µM 이하, 비표적 대조 단백질 CLEC12A에는 신호 없음이었다. 충족한 17개는 각각 단일 독소에만 결합했다. 독소별로는 Cn2 7개, AaH II 4개, AaH I 4개, LqhIII 2개다. 단일 독소를 겨냥한 설계는 60개 중 11개(18%)가 결합했고, 여러 독소를 동시에 겨냥한 설계 가운데 둘 이상에 결합 기준을 충족한 것은 없었다. 가장 강한 Cn2-B1과 Cn2-B2는 한 자릿수 나노몰 수준의 친화도를 보였고, 경쟁 실험에서는 생쥐에서 Cn2를 중화한다고 보고된 LR 항체와 같거나 가까운 부위에 붙는 것으로 나타났다([Anthropic](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)).
 
-회사가 직접 적은 한계가 결과만큼 중요하다. 결합은 재조합(실험실에서 만든) 독소에만 시험했고 독에서 정제한 천연 독소로는 확인하지 않았다. 어떤 설계도 시험관 내 중화나 살아 있는 동물에서의 효능을 시험하지 않았다. 그래서 "해독제를 만들었다고 주장하지 않는다"는 문장이 들어갔다. 다음 단계로는 천연 독소 결합 확인, 패치클램프 기록으로 기능 확인, 생쥐 보호 실험을 들었고, 안전성·안정성·가격과 접근성 문제도 남았다고 했다. 시험한 211개의 서열과 실험 측정값은 Hugging Face에 공개하겠다고 밝혔다. 외부 전문가로는 스페인 CNIO의 수사나 바스케스 토레스와 덴마크공대의 티모시 P. 젠킨스가 "유망한 첫걸음"이라고 평가했다고 적혔다([Anthropic](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)).
+회사가 직접 적은 한계가 결과만큼 중요하다. 결합은 재조합(실험실에서 만든) 독소에만 시험했고 독에서 정제한 천연 독소로는 확인하지 않았다. 어떤 설계도 시험관 내 중화나 살아 있는 동물에서의 효능을 시험하지 않았다. 그래서 "해독제를 만들었다고 주장하지 않는다"는 문장이 들어갔다. 다음 단계로는 천연 독소 결합 확인, 패치클램프 기록으로 기능 확인, 생쥐 보호 실험을 들었고, 안전성·안정성·가격과 접근성 문제도 남았다고 했다. 시험한 211개의 서열과 실험 측정값은 실제로 CC BY 4.0 라이선스의 Hugging Face 데이터셋(`Anthropic/scorpion-toxin-binder-design`, 10월 20일 최종 갱신)과 기술보고서 PDF로 공개됐으며, 211개 설계 전량의 서열·SPR 결과(`design.csv`), 컴퓨터 예측 점수(`in_silico_scores.csv`), Cn2 항체 경쟁 실험(`Cn2_competition_Twist_Bioscience.csv`), 다반응성 검사(`BVP_ELISA.csv`), 원시 SPR 센서그램과 구조 파일까지 포함돼 12월 22일 기준 누적 다운로드 3,929회를 기록했다([Hugging Face 데이터셋](https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design), [Anthropic 기술보고서 PDF](https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf)). 다만 데이터셋 안내문 스스로 `Cn2-B1`의 세포 패치클램프 중화 효능은 아직 시험되지 않은 예상 결과라고 명시했고, 공개 두 달 뒤인 2026년 12월 22일 현재 bioRxiv·PubMed 등 공개 학술 저장소에서 원 수탁기관(Adaptyv Bio·Twist Bioscience) 이외의 제3자 연구진이 이를 독립적으로 재현하거나 중화·동물 효능을 검증한 보고서는 확인되지 않았다. 외부 전문가로는 스페인 CNIO의 수사나 바스케스 토레스와 덴마크공대의 티모시 P. 젠킨스가 "유망한 첫걸음"이라고 평가했다고 적혔다([Anthropic](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)).
 
 이 캠페인은 처음이 아니다. Anthropic은 8월 18일 자 프리프린트에서 Claude Opus 4.8과 Mythos Preview가 표적 16개에 대해 사람의 설계 개입 없이 결합체를 설계했고, 해석 가능한 표적 15개 가운데 14개에서 결합체를 찾았다고 보고했다([Anthropic PDF](https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf)). 두 보고 모두 실험 자체는 외부 수탁 기관이 했지만, 설계·선별·결과 해석과 공개 범위는 회사가 정했다. 현재까지 제3자가 같은 실험을 독립적으로 재현해 공개한 기록은 확인되지 않았다.
 
@@ -64,11 +65,18 @@ Anthropic의 6월 프레임워크 2부는 '사회적 복원력' 항목에서 "AI
 
 - 법안은 발의되지 않았고 법도 아니다. 조항은 Politico가 공개한 비공개 논의용 초안 기준이며, 이 기사에서는 Politico 원문을 직접 열지 못해 복수의 인용 보도로 확인했다.
 - 피해 문턱(10억 달러, 50명 초과)과 선점 범위는 회사가 수정하겠다고 예고한 부분이다. 수정 문안이 나오기 전 조항으로 평가해야 한다.
-- 전갈 독소 결합체 수치 318,484개, 553,052쌍, 211개 시험, 17개 적합은 모두 Anthropic 공식 발표 수치다. 실험은 외부 수탁 실험실이 했지만 독립적인 제3자 재현 결과는 아직 없다.
+- 전갈 독소 결합체 수치 318,484개, 553,052쌍, 211개 시험, 17개 적합은 모두 Anthropic 공식 발표 수치다. 211개 설계 서열·SPR 원시 센서그램·구조 파일은 Hugging Face(`Anthropic/scorpion-toxin-binder-design`)에 공개됐으나, 2026년 12월 22일 현재 수탁기관 외 독립적인 제3자 재현·중화 실험 결과는 확인되지 않았다.
 - 17개는 모두 단일 독소 결합체이고 중화 실험과 동물 실험을 거치지 않았다. 해독제가 됐다는 뜻이 아니다.
 - 캠페인에 쓰인 모델은 "내부 연구 모델"로만 공개됐다. 공개 모델로 같은 결과가 나오는지는 알 수 없다.
 
+## 갱신 기록
+
+- 2026-12-22: 전갈 독소 결합체 211개 설계·SPR 원시 센서그램·구조 파일의 Hugging Face 공개(`Anthropic/scorpion-toxin-binder-design`, CC BY 4.0, 2026년 10월 20일 최종 갱신, 누적 3,929회 다운로드) 및 기술보고서 PDF 확인 결과를 반영. 공개 두 달 뒤인 12월 22일 현재 제3자 독립 재현·세포 중화 보고는 미확인 상태로 확인해 추적 종료(`status: closed`)
+
 ## 출처
+
+- [Hugging Face — Anthropic/scorpion-toxin-binder-design Dataset (211 designs, CC BY 4.0, 2026-10-20)](https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design)
+- [Anthropic, De novo design of protein binders against scorpion toxins with Claude (Technical Report PDF, 2026-10-20)](https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf)
 
 - [Anthropic, How Claude designed protein binders against scorpion neurotoxins (2026-10-20)](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)
 - [Anthropic's Advanced AI Framework (2026년 6월, PDF)](https://www-cdn.anthropic.com/files/4zrzovbb/website/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf)

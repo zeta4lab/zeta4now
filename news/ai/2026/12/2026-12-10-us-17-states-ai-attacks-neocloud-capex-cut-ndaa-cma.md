@@ -1,9 +1,10 @@
 ---
-title: 미 17개 주 행정망을 친 AI 공격, 40% 깎인 네오클라우드 투자, 국방수권법에 묶인 칩 통제 3법…'AI 무제한 확장'을 떠받친 세 기둥이 동시에 꺾였다
+title: 미 17개 주 행정망을 친 AI 공격, 40% 깎인 네오클라우드 투자, 국방수권법 좌초 뒤 별도 통과된 칩 통제 패키지…'AI 무제한 확장'을 떠받친 세 기둥이 동시에 꺾였다
 slug: 2026-12-10-us-17-states-ai-attacks-neocloud-capex-cut-ndaa-cma
 topic: ai
 published_at: 2026-12-10T12:30:00+09:00
-summary: 2026년 12월 4일부터 엿새간 미국 최소 17개 주 실업급여 시스템이 AI 공격에 노출돼 최소 7개 주가 포털을 내렸고, 로이터·입소스 조사에서는 미국인 52%가 AI를 인류에 해롭다고 답했다. 같은 주 블룸버그 인텔리전스는 네오클라우드의 2027~2030년 설비투자 전망을 40% 깎았고, 영국 Nscale은 16억 5,000만 달러 규모의 Anyscale 인수를 철회했으며, 미 의회는 반도체 수출통제 3법을 국방수권법에 묶고 영국 경쟁시장청은 메타의 WhatsApp 경쟁 AI 차단에 긴급 잠정조치를 예고했다. 이 글은 공공 신뢰·부채 기반 자금·규제 관용이라는 AI 무제한 확장의 세 기둥이 같은 시점에 동시에 꺾이며, 산업의 승부처가 '더 큰 투자 약속'에서 '현금 체력과 규제 적합성'으로 넘어갔다고 본다.
+updated_at: 2026-12-22T09:08:00+09:00
+summary: 2026년 12월 4일부터 엿새간 미국 최소 17개 주 실업급여 시스템이 AI 공격에 노출돼 최소 7개 주가 포털을 내렸고, 로이터·입소스 조사에서는 미국인 52%가 AI를 인류에 해롭다고 답했다. 같은 주 블룸버그 인텔리전스는 네오클라우드의 2027~2030년 설비투자 전망을 40% 깎았고, 영국 Nscale은 16억 5,000만 달러 규모의 Anyscale 인수를 철회했으며, 영국 경쟁시장청은 메타의 WhatsApp 경쟁 AI 차단에 긴급 잠정조치를 예고했다. 한편 당초 반도체 수출통제 3법을 묶었던 미 FY2027 국방수권법(NDAA)은 12월 16일 하원(205대 216)과 20일 상원(56대 42)에서 좌초해 65년 연속 처리 기록이 깨졌지만, 분리 입법된 칩 통제 패키지(S. 6088 수출통제현대화법)는 상원 만장일치와 21일 하원 331대 0으로 통과돼 백악관으로 넘어갔다. 이 글은 공공 신뢰·부채 기반 자금·규제 관용이라는 AI 무제한 확장의 세 기둥이 동시에 꺾이며, 산업의 승부처가 '더 큰 투자 약속'에서 '현금 체력과 규제 적합성'으로 넘어갔다고 본다.
 tags:
   - 글로벌AI브리핑
   - 네오클라우드
@@ -19,9 +20,12 @@ tags:
   - AI규제
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-22T09:08:00+09:00
+    note: FY2027 NDAA 좌초(하원 205-216·상원 56-42) 및 분리 입법된 칩 통제 패키지 S. 6088 331대 0 통과 반영
   checkpoints:
-    - date: 2026-12-22
-      note: 미 의회 FY2027 NDAA(반도체 수출통제 3법 포함) 하원·상원 최종 통과 및 대통령 서명 여부 확인
+    - date: 2027-01-03
+      note: 상·하원 만장일치 통과 수출통제현대화법(S. 6088) 대통령 서명·거부권 여부 및 120대 의회 FY2027 NDAA 재추진 확인
     - date: 2027-01-31
       note: 영국 CMA의 메타 WhatsApp AI 에이전트 차단 관련 긴급 잠정조치 최종 부과 여부 확인
     - date: 2027-03-31
@@ -30,7 +34,7 @@ generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# 미 17개 주 행정망을 친 AI 공격, 40% 깎인 네오클라우드 투자, 국방수권법에 묶인 칩 통제 3법…'AI 무제한 확장'을 떠받친 세 기둥이 동시에 꺾였다
+# 미 17개 주 행정망을 친 AI 공격, 40% 깎인 네오클라우드 투자, 국방수권법 좌초 뒤 별도 통과된 칩 통제 패키지…'AI 무제한 확장'을 떠받친 세 기둥이 동시에 꺾였다
 
 ## 판단: AI 산업의 브레이크는 기술 한계가 아니라 신뢰·자금·규제의 동시 수축에서 걸렸다
 
@@ -51,7 +55,7 @@ model: gemini-4-neon-high
 | 대중 여론 | 로이터·입소스 미국인 AI 인식 조사(12월 2~7일 조사, 9일 보도) | 미국인 52% "AI는 인류에 해롭다"(2025년 8월 47%→+5%p), 경제 긍정 15%, 젠슨 황 비호감 46% | [SBS/로이터 인용(12.10)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008886257) |
 | 자본·인프라 | 블룸버그 인텔리전스 네오클라우드 CapEx 전망 하향(12월 7~8일) | 2027~2030년 누적 설비투자 전망 1조 2,700억 달러→7,548억 달러(-40.6%, -5,152억 달러) | [Data Center Digest/BI 인용(12.7)](https://www.datacenterdigest.net/bloomberg-intelligence-cuts-neocloud-spending-forecast-to-754-8-billion-through-2030/) |
 | 기업 구조조정 | 영국 Nscale, Anyscale 인수 철회(12월 9일) | 16억 5,000만 달러 인수 상호 종료→OpenRouter 제휴 전환, Monarch 캠퍼스 완공에 최소 300억 달러 필요 | [Nscale 공식 발표(12.9)](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement), [Silicon Republic(12.9)](https://www.siliconrepublic.com/business/nscale-reportedly-drops-1-65bn-anyscale-deal-over-cost-concerns) |
-| 미 의회 입법 | FY2027 NDAA 반도체 수출통제 3법 편입(12월 8일 공개) | `AI Overwatch`(블랙웰급 18개월 봉쇄)·`Chip Security`(위치검증)·`MATCH`(동맹 장비통제, 삼성·SK 중국 팹 면제) | [미 하원 군사위(12.8)](https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792), [SBS/블룸버그 인용(12.9)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008885143) |
+| 미 의회 입법 | FY2027 NDAA 좌초(12월 16·20일) 및 칩 통제 패키지 `S. 6088` 상·하원 통과(12월 20·21일) | 당초 3법을 묶은 FY2027 NDAA는 하원 205-216(12.16)·상원 56-42(12.20) 부결로 65년 연속 통과 중단; 대신 분리 입법된 `수출통제현대화법(S. 6088)`(`OVERWATCH`·`Chip Security`·`MATCH`·`Remote Access`·`BLADE`·벌금 4배)이 상원 만장일치·하원 **331대 0**으로 통과돼 백악관 이송 | [MeriTalk(12.21)](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/), [미 하원 외교위(12.21)](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026), [Al Jazeera(12.21)](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal) |
 | 경쟁당국 | 영국 CMA, 메타 WhatsApp 반독점 조사(12월 9일) | 자체 AI `Muse` 출시 후 경쟁 에이전트 차단 혐의 조사 개시 및 긴급 잠정조치 부과 방침 통보 | [영국 CMA 공식 발표(12.9)](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp) |
 
 ## 공공 신뢰의 붕괴: 17개 주 실업급여망 마비와 여론의 과반 이탈
@@ -76,13 +80,15 @@ AI 위험이 연구실 보고서나 금융권의 추산에 머물던 단계는 �
 
 법안의 뼈대는 세 겹의 그물망이다. 첫째, `AI Overwatch Act`는 특정 성능 기준을 넘는 AI 칩의 중국 등 우려국 수출 면허를 전면 거부하도록 의무화하고 18개월 뒤에야 기준을 변경할 수 있게 해, 사실상 엔비디아 블랙웰급 칩의 대중 수출을 최소 18개월 봉쇄한다. 기준 이하 규제 칩도 중국·마카오 출하량을 미국 내 고객 공급량의 50% 이하로 묶고, 상무부가 면허를 승인하려면 최소 15일 전에 의회에 보고하도록 했다. 우려국 기업이 해외 데이터센터를 통해 클라우드로 첨단 칩에 원격 접속하는 경우도 일정 규모를 넘으면 상무부 승인을 받아야 한다. 둘째, `Chip Security Act`는 해외로 수출되는 데이터센터용 AI 칩에 우회 반출을 검증할 위치·보안 장치 탑재를 의무화한다. 셋째, `MATCH Act`는 네덜란드 ASML의 심자외선(DUV) 액침 노광장비와 첨단 하이브리드 본딩·열압착(TC) 본딩 장비를 겨냥해 발효 150일 내 상무부 규정을 만들고, 동맹국이 보조를 맞추지 않으면 미국 통제를 동맹국 장비로 확대하도록 했다. 여기에 AI 모델의 응답을 대량 수집해 유사 모델을 학습시키는 '증류(distillation)' 공격 가짜 계정 네트워크 운영자를 수출통제 명단에 올릴지 210일 안에 결정하는 조항까지 담겼다.
 
+**[2026년 12월 22일 추적 반영 — FY2027 NDAA 65년 만에 좌초, 칩 수출통제 패키지는 별도 법안(`S. 6088`)으로 331대 0 통과]** 당초 반도체 3법을 태워 연내 자동 통과를 노렸던 1조 1,500억 달러 규모의 FY2027 NDAA는 대이란 군사작전 제한 조항과 국방비 총액을 둘러싼 여야 대치 끝에 12월 16일 하원 본회의에서 **205대 216**으로 부결됐고, 12월 20일 상원 절차 표결(토론 종결)에서도 **56대 42**로 가결 정족수 60표에 4표 모자라 최종 좌초했다([MeriTalk](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/), [The Defense Post](https://thedefensepost.com/2026/12/21/us-senate-blocks-defense-bill/)). 이로써 미 의회의 65년 연속 NDAA 연내 처리 기록이 끊겼으며, NDAA 본체는 2027년 1월 3일 개원하는 120대 의회에서 원점 재추진하게 됐다([MeriTalk](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/)). 그러나 의회 내 대중 반도체 통제 의지는 NDAA 좌초로 꺾이지 않았다. 상·하원은 핵심 칩 수출통제 조항을 NDAA에서 떼어 내 **`수출통제현대화법(Export Controls Modernization Act of 2026, S. 6088)`**이라는 별도 통합 패키지로 묶었고, 12월 20일 상원 만장일치 통과에 이어 **12월 21일 하원 본회의에서 찬성 331표 대 반대 0표로 가결**해 도널드 트럼프 대통령의 책상으로 보냈다([미 하원 외교위원회](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026), [Al Jazeera / AFP·AP](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal)). `S. 6088`에는 당초 NDAA에 담겼던 `OVERWATCH Act`·`Chip Security Act`·`MATCH Act`에 더해 `Remote Access Security Act`(원격 클라우드 차단 법제화)·`BLADE Act`(AI 모델 절도 외국 행위자 제재)·수출통제 위반 민사 벌금 2배 상향(거래액 2배→4배) 및 공소시효 10년 연장 조항까지 일괄 포함됐다([미 하원 외교위원회](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)). 국방수권법 자체는 정치 갈등으로 멈춰 섰는데도 반도체 수출통제만큼은 단 한 표의 반대도 없이 분리 통과됐다는 사실은, 의회의 AI 하드웨어 통제가 이제 정파를 초월한 상수(常數)가 됐음을 보여 준다.
+
 대서양 건너 영국에서는 'AI 에이전트 유통망 독점'에 대한 첫 실력 행사가 시작됐다. 영국 경쟁시장청(CMA)은 12월 9일 메타(Meta)가 1998년 경쟁법을 위반했는지 공식 조사에 착수했다고 발표했다. 메타가 11월 23일 영국에서 자사 AI 에이전트 `Muse`를 WhatsApp 전면에 통합 출시하면서, 기존에 WhatsApp에서 활동하던 경쟁 제3자 AI 에이전트들의 접근을 회수·금지했다는 혐의다. 주목할 대목은 CMA가 본안 결론을 기다리지 않고 "경쟁 AI 에이전트가 기존 약관 조건대로 WhatsApp에서 계속 작동하도록 강제하는 긴급 잠정조치(interim measures)를 부과할 방침"이라고 메타에 통보한 점이다. CMA는 유럽연합 집행위원회(EC) 역시 유사한 조사와 잠정조치를 진행 중임을 명시했다. 사라 카델 CMA 청장은 "AI 에이전트가 막 시장에 진입하는 결정적 순간에 소비자 선택권과 경쟁이 질식하는 것을 막겠다"고 강조했다.
 
 ```mermaid
 flowchart TD
     S1["공공 신뢰 충격: 미 17개 주 실업급여망 AI 공격 · 미국인 52% 해롭다"] --> C["AI 무제한 확장의 세 빗장 동시 작동 (2026.12 둘째 주)"]
     S2["자본·부채 경색: 네오클라우드 CapEx 40% 하향 · Nscale 인수 철회 · 연준 25bp 인상"] --> C
-    S3["입법·경쟁 규제: FY27 NDAA 수출통제 3법 편입 · 영국 CMA 메타 잠정조치 예고"] --> C
+    S3["입법·경쟁 규제: NDAA 좌초 뒤 S. 6088 칩 통제 331-0 별도 통과 · 영국 CMA 메타 잠정조치 예고"] --> C
     C --> K1["한국 반도체·클라우드: 중국 팹 장비 면제 vs 국내 도입 GPU 보안검증 부담"]
     C --> K2["메모리·서버 수요 재편: 부채형 네오클라우드 위축 · 빅테크 현금 투자 쏠림"]
     C --> K3["국내 공공망·플랫폼 선례: 행정·금융 포털 방어 · 메신저 에이전트 독점 규제"]
@@ -97,11 +103,20 @@ flowchart TD
 ## 확인하지 못한 것
 
 - 미국 17개 주 실업급여 시스템 AI 공격의 정확한 배후(해외 조직 여부와 사용된 특정 AI 모델·도구), 실제 부정 수급 피해 규모는 미 노동부와 주 정부의 공식 발표가 나오지 않아 확인되지 않았다. AP가 확인한 포털 중단 9개 주 가운데 공격과 무관한 별도 시스템 점검이나 장애가 포함됐는지도 확정되지 않았다.
-- FY27 NDAA는 12월 8일 하원 군사위원장이 공개한 타협안 단계이며, 하원·상원 본회의 표결 및 대통령 서명 과정에서 `Chip Security Act`의 구체적 기술 요건이나 동맹국 면제 조항이 조정될 가능성이 남아 있다.
+- FY27 NDAA는 12월 16일 하원(205대 216)과 20일 상원(56대 42)에서 좌초해 120대 의회로 넘어갔고, 분리 입법된 `수출통제현대화법(S. 6088)`이 상원 만장일치·하원 331대 0으로 백악관에 이송됐으나 2026년 12월 22일 오전 9시(KST) 현재 트럼프 대통령의 서명·거부권 행사 여부는 확정되지 않았다.
 - 영국 CMA의 메타 잠정조치는 부과 방침을 통보한 단계이며, 메타의 의견서와 제3자 개발사 증거를 검토한 뒤 최종 결정된다. 현시점에서 메타의 위법 여부가 확정된 것은 아니다.
 - 블룸버그 인텔리전스의 네오클라우드 설비투자 전망 보고서 원문은 유료 단말기 전용이어서, 이 기사의 1조 2,700억 달러와 7,548억 달러 수치는 Data Center Digest와 Silicon Republic 등 복수의 2차 보도를 교차 확인해 인용했다.
 
+## 갱신 기록
+
+- 2026-12-22: FY2027 NDAA의 하원 부결(12월 16일 205대 216)·상원 절차표결 실패(12월 20일 56대 42, 65년 연속 처리 중단) 및 NDAA에서 분리 입법된 `수출통제현대화법(S. 6088)`의 상원 만장일치·하원 331대 0 통과(12월 21일)와 백악관 이송 결과를 제목·요약·본문·표·도표에 반영. 12월 22일 체크포인트 제거 및 2027년 1월 3일 대통령 서명·거부권 및 120대 의회 NDAA 재추진 체크포인트 추가
+
 ## 출처
+
+- [MeriTalk — Senate Fails to Advance FY 2027 NDAA (2026-12-21)](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/)
+- [The Defense Post — US Senate Blocks Annual Defense Policy Bill in 56-42 Vote (2026-12-21)](https://thedefensepost.com/2026/12/21/us-senate-blocks-defense-bill/)
+- [U.S. House Committee on Foreign Affairs — Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026 (331-0) (2026-12-21)](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)
+- [Al Jazeera / AFP / AP — US House votes to tighten AI chip exports to China amid Nvidia scandal (2026-12-21)](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal)
 
 - [The Independent / AP — AI attacks hit at least 17 states' unemployment systems, 7 take portals offline (2026-12-09)](https://www.independent.co.uk/news/government-wisconsin-texas-south-dakota-pennsylvania-b3100040.html)
 - [Anthropic — Updates to our Usage Policy and cyber safeguards for cryptanalysis (2026-12-08)](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
