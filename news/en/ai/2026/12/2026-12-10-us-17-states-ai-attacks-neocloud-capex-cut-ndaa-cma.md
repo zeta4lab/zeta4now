@@ -1,10 +1,11 @@
 ---
-title: AI Attacks Hit 17 U.S. State Portals, Neocloud CapEx Forecasts Drop 40%, and Congress Bundles Three Chip-Control Bills into the NDAA — All Three Pillars of Unbounded AI Expansion Cracked in One Week
+title: AI Attacks Hit 17 U.S. State Portals, Neocloud CapEx Forecasts Drop 40%, and Congress Passes Standalone Chip-Control Package After NDAA Stalls — All Three Pillars of Unbounded AI Expansion Cracked
 slug: 2026-12-10-us-17-states-ai-attacks-neocloud-capex-cut-ndaa-cma
 topic: ai
 lang: en
 published_at: 2026-12-10T12:30:00+09:00
-summary: Between December 4 and 9, 2026, AI-driven cyberattacks struck unemployment systems in at least 17 U.S. states, forcing at least seven offline, as a Reuters/Ipsos poll found 52% of Americans now view AI as harmful to humanity. In the same week, Bloomberg Intelligence slashed 2027–2030 neocloud CapEx forecasts by 40%, UK neocloud Nscale terminated its $1.65 billion Anyscale acquisition, U.S. lawmakers folded three semiconductor export-control bills into the FY2027 NDAA, and the UK CMA opened an antitrust probe into Meta over WhatsApp AI blocking with proposed interim measures. This analysis argues that public trust, debt-fueled financing, and regulatory forbearance have cracked simultaneously, shifting the AI race from grand spending pledges to cash resilience and compliance.
+updated_at: 2026-12-22T09:08:00+09:00
+summary: Between December 4 and 9, 2026, AI-driven cyberattacks struck unemployment systems in at least 17 U.S. states, forcing at least seven offline, as a Reuters/Ipsos poll found 52% of Americans now view AI as harmful to humanity. In the same week, Bloomberg Intelligence slashed 2027–2030 neocloud CapEx forecasts by 40%, UK neocloud Nscale terminated its $1.65 billion Anyscale acquisition, and the UK CMA opened an antitrust probe into Meta over WhatsApp AI blocking with proposed interim measures. While the FY2027 NDAA originally carrying three semiconductor export-control bills subsequently collapsed in the House (205–216 on Dec 16) and Senate (56–42 on Dec 20)—snapping a 65-year passage streak—lawmakers detached the chip provisions into a standalone package (S. 6088, Export Controls Modernization Act) that cleared the Senate unanimously and the House 331–0 on Dec 21. This analysis argues that public trust, debt-fueled financing, and regulatory forbearance have cracked simultaneously, shifting the AI race from grand spending pledges to cash resilience and compliance.
 tags:
   - GlobalAIBriefing
   - Neocloud
@@ -20,9 +21,12 @@ tags:
   - AIRegulation
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-22T09:08:00+09:00
+    note: Reflected FY2027 NDAA stall (House 205-216, Senate 56-42) and standalone 331-0 passage of chip-control package S. 6088
   checkpoints:
-    - date: 2026-12-22
-      note: Check House and Senate passage and presidential signature of FY2027 NDAA with the three chip export-control bills
+    - date: 2027-01-03
+      note: Check presidential signature or veto of S. 6088 (Export Controls Modernization Act) and 120th Congress NDAA revival
     - date: 2027-01-31
       note: Check whether the UK CMA imposes final interim measures on Meta over rival AI agent access on WhatsApp
     - date: 2027-03-31
@@ -31,7 +35,7 @@ generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# AI Attacks Hit 17 U.S. State Portals, Neocloud CapEx Forecasts Drop 40%, and Congress Bundles Three Chip-Control Bills into the NDAA — All Three Pillars of Unbounded AI Expansion Cracked in One Week
+# AI Attacks Hit 17 U.S. State Portals, Neocloud CapEx Forecasts Drop 40%, and Congress Passes Standalone Chip-Control Package After NDAA Stalls — All Three Pillars of Unbounded AI Expansion Cracked
 
 ## Editorial Judgment: The Brake on AI Expansion Came from Trust, Debt, and Regulation—Not Technical Limits
 
@@ -52,7 +56,7 @@ This article views the week's headlines not as isolated setbacks, but as the str
 | Public Opinion | Reuters/Ipsos U.S. AI poll (fielded Dec 2–7, reported Dec 9) | 52% say AI is "harmful" to humanity (up from 47% in Aug 2025); 15% see positive economic impact; 46% unfavorable view of Jensen Huang | [SBS citing Reuters (Dec 10)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008886257) |
 | Capital & Infrastructure | Bloomberg Intelligence neocloud CapEx revision (Dec 7–8) | 2027–2030 cumulative CapEx forecast cut from $1.27 trillion to $754.8 billion (-40.6%, -$515.2 billion) | [Data Center Digest citing BI (Dec 7)](https://www.datacenterdigest.net/bloomberg-intelligence-cuts-neocloud-spending-forecast-to-754-8-billion-through-2030/) |
 | Corporate Retrenchment | Nscale cancels Anyscale acquisition (Dec 9) | Mutually ended $1.65 billion July deal for an OpenRouter partnership; West Virginia Monarch Campus needs at least $30 billion | [Nscale Press Release (Dec 9)](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement), [Silicon Republic (Dec 9)](https://www.siliconrepublic.com/business/nscale-reportedly-drops-1-65bn-anyscale-deal-over-cost-concerns) |
-| U.S. Legislation | FY2027 NDAA folds three chip-control bills (Dec 8 text release) | `AI Overwatch` (18-month Blackwell-class freeze), `Chip Security` (overseas GPU tracking), `MATCH` (allied tool rules, Samsung/SK China fabs exempt) | [House Armed Services Committee (Dec 8)](https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792), [SBS citing Bloomberg/Reuters (Dec 9)](https://news.sbs.co.kr/news/endPage.do?news_id=N1008885143) |
+| U.S. Legislation | FY2027 NDAA stalls (Dec 16 & 20) while standalone chip-control package `S. 6088` passes 331–0 (Dec 20–21) | FY2027 NDAA defeated in House (205–216, Dec 16) and blocked in Senate (56–42, Dec 20), breaking a 65-year streak; detached **Export Controls Modernization Act (`S. 6088`)** (`OVERWATCH`, `Chip Security`, `MATCH`, `Remote Access`, `BLADE`, 4× fines) passed Senate unanimously and House **331–0**, sent to White House | [MeriTalk (Dec 21)](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/), [House Foreign Affairs Committee (Dec 21)](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026), [Al Jazeera (Dec 21)](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal) |
 | Antitrust Enforcement | UK CMA Meta WhatsApp AI probe (Dec 9) | Competition Act 1998 investigation into rival AI blocking after Meta launched `Muse`, plus notice of intent to impose interim measures | [UK CMA / GOV.UK (Dec 9)](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp) |
 
 ## Erosion of Public Trust: 17 State Portals Hit and Majority Skepticism
@@ -77,13 +81,15 @@ As trust eroded and financing tightened, legislatures and competition enforcers 
 
 The legislative package closes three distinct vectors. First, the `AI Overwatch Act` mandates denial of export licenses for AI chips exceeding performance thresholds to countries of concern such as China, with benchmark updates barred for 18 months—effectively freezing Blackwell-class exports for at least 18 months—while capping lower-tier regulated shipments to China and Macau at 50% of domestic U.S. supply, requiring 15-day advance notice to Congress before Commerce approvals, and requiring Commerce authorization for large-scale remote cloud access by covered foreign entities. Second, the `Chip Security Act` mandates post-export anti-diversion security and location-verification mechanisms on data-center AI chips shipped overseas. Third, the `MATCH Act` targets advanced toolmaking—specifically ASML's deep ultraviolet (DUV) immersion lithography systems, hybrid bonding, and thermocompression (TC) bonding equipment—directing Commerce to issue rules within 150 days and expand U.S. controls if allies do not align. The bill also requires a decision within 210 days on export-controlling fake account networks conducting model "distillation" attacks.
 
+**[Tracking Update — December 22, 2026: FY2027 NDAA Fails for First Time in 65 Years, While Detached Chip Controls Pass 331–0 as `S. 6088`]** The $1.15 trillion FY2027 NDAA originally chosen to carry the three chip-control bills collapsed amid partisan clashes over restrictions on U.S. military operations against Iran and top-line defense spending: the House rejected the negotiated defense bill **205–216** on December 16, and the Senate failed to reach the 60-vote cloture threshold in a **56–42** procedural vote early Sunday, December 20, ending a 65-year consecutive streak of annual NDAA enactment and leaving the defense bill to be restarted in the 120th Congress in January 2027 ([MeriTalk](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/), [The Defense Post](https://thedefensepost.com/2026/12/21/us-senate-blocks-defense-bill/)). Even so, bipartisan momentum to tighten AI semiconductor controls survived intact: lawmakers stripped the export-control provisions out of the stalled NDAA into a standalone package, the **Export Controls Modernization Act of 2026 (`S. 6088`)**, which cleared the Senate unanimously on December 20 and passed the House **331–0** on December 21 before heading to President Donald Trump's desk ([U.S. House Foreign Affairs Committee](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026), [Al Jazeera / AFP & AP](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal)). Alongside the `OVERWATCH Act`, `Chip Security Act`, and `MATCH Act`, `S. 6088` bundles the `Remote Access Security Act`, the `BLADE Act` targeting foreign AI model theft, doubled civil penalties (from 2× to 4× transaction value), and a 10-year statute of limitations ([U.S. House Foreign Affairs Committee](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)). That chip export controls cleared both chambers without a single dissenting vote even as the annual defense bill collapsed underscores how durable congressional hardware restrictions have become.
+
 Across the Atlantic, competition regulators fired the first direct shot over AI agent distribution lock-in. On December 9, the UK Competition and Markets Authority (CMA) opened a formal investigation under the Competition Act 1998 into whether Meta abused a dominant position by restricting or withdrawing WhatsApp access for rival third-party AI agents while integrating its own AI agent, `Muse` (launched in the UK on November 23), prominently across WhatsApp. Crucially, the CMA notified Meta that it is "minded to impose interim measures" to restore prior terms for rival agents while the probe runs, noting that the European Commission has already imposed parallel interim measures. CMA Chief Executive Sarah Cardell emphasized the urgency of protecting consumer choice and preventing competition from being stifled at the critical adoption moment for AI agents.
 
 ```mermaid
 flowchart TD
     S1["Public Trust Shock: 17+ U.S. State Portals Hit and 52% Poll Skepticism"] --> C["Three Simultaneous Locks on Unbounded AI Expansion (Dec 2026)"]
     S2["Capital Squeeze: Neocloud CapEx Cut 40%, Nscale Retreats, Fed +25bp"] --> C
-    S3["Regulatory Shift: FY27 NDAA 3 Chip Bills and UK CMA Interim Notice"] --> C
+    S3["Regulatory Shift: NDAA Stalls but S. 6088 Chip Package Passes 331-0; UK CMA Interim Notice"] --> C
     C --> K1["Korea Chips & Cloud: China Fab Exemption vs Overseas GPU Tracking Costs"]
     C --> K2["Memory & Server Demand: Debt-Heavy Neoclouds Shrink, Hyperscalers Dominate"]
     C --> K3["Domestic Precedents: Public Portal Defense and Messenger Agent Antitrust"]
@@ -98,11 +104,20 @@ At home, the security and competition precedents are equally direct. The wave of
 ## What Remains Unverified
 
 - Neither the U.S. Department of Labor nor affected state agencies have publicly confirmed the exact perpetrators, specific AI models or frameworks used, or total financial losses from the attacks on at least 17 state unemployment systems. It also remains unconfirmed whether all nine portal outages observed by the AP on December 9 were caused by the attacks rather than routine maintenance or unrelated glitches.
-- The FY27 NDAA text released on December 8 by House Armed Services Chairman Mike Rogers still requires final House and Senate passage and presidential signature; technical standards under the `Chip Security Act` or allied exemption language could still be modified before enactment.
+- Although the FY27 NDAA failed in the House (205–216 on December 16) and Senate (56–42 on December 20) and the detached Export Controls Modernization Act (`S. 6088`) cleared both chambers (unanimously in the Senate and 331–0 in the House), whether President Trump will sign, veto, or pocket-veto `S. 6088` before the 119th Congress ends remains unconfirmed as of 09:00 KST on December 22, 2026.
 - The UK CMA's interim measures against Meta are currently proposed rather than final; the regulator will evaluate representations from Meta and third-party developers before making a binding decision, and no infringement finding has been made.
 - Because Bloomberg Intelligence's full neocloud research report is restricted to terminal subscribers, the $1.27 trillion and $754.8 billion figures cited here were cross-checked across secondary trade and business coverage including Data Center Digest and Silicon Republic.
 
+## Update Log
+
+- 2026-12-22: Reflected the collapse of the FY2027 NDAA (House 205–216 on Dec 16; Senate 56–42 on Dec 20, ending a 65-year streak) alongside the unanimous Senate and 331–0 House passage (Dec 21) of the detached Export Controls Modernization Act of 2026 (`S. 6088`) sent to President Trump; updated title, summary, body, table, and diagram, removed the Dec 22 checkpoint, and added a Jan 3, 2027 checkpoint for presidential action on `S. 6088` and 120th Congress NDAA reintroduction.
+
 ## Sources
+
+- [MeriTalk — Senate Fails to Advance FY 2027 NDAA (2026-12-21)](https://www.meritalk.com/articles/senate-fails-to-advance-fy-2027-ndaa/)
+- [The Defense Post — US Senate Blocks Annual Defense Policy Bill in 56-42 Vote (2026-12-21)](https://thedefensepost.com/2026/12/21/us-senate-blocks-defense-bill/)
+- [U.S. House Committee on Foreign Affairs — Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026 (331–0) (2026-12-21)](https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026)
+- [Al Jazeera / AFP / AP — US House votes to tighten AI chip exports to China amid Nvidia scandal (2026-12-21)](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal)
 
 - [The Independent / Associated Press — AI attacks hit at least 17 states' unemployment systems, 7 take portals offline (2026-12-09)](https://www.independent.co.uk/news/government-wisconsin-texas-south-dakota-pennsylvania-b3100040.html)
 - [Anthropic — Updates to our Usage Policy and cyber safeguards for cryptanalysis (2026-12-08)](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
