@@ -4,7 +4,8 @@ slug: 2026-12-17-korea-crpa-workout-law-sunset-308-distressed-firms
 topic: economy
 lang: en
 published_at: 2026-12-17T23:20:00+09:00
-summary: On December 16, 2026, South Korea's Financial Supervisory Service designated 308 distressed firms—a 39.4% jump and a 17-year high—just days before the Corporate Restructuring Promotion Act (CRPA) expires on December 25 and the savings-bank special account sunsets on December 31. Both extension bills cleared the Legislation and Judiciary Committee on December 8 with bipartisan backing yet remain stalled amid Chief Justice impeachment gridlock and an opposition boycott. This analysis argues the deeper defect is 25 years of temporary sunset legislation—enacted seven times and lapsed five times—that holds financial safety nets hostage to political calendars.
+updated_at: 2026-12-22T18:15:00+09:00
+summary: On December 16, 2026, South Korea's Financial Supervisory Service designated 308 distressed firms—a 39.4% jump and a 17-year high—days before the Corporate Restructuring Promotion Act (CRPA) expires on December 25 and the savings-bank special account sunsets on December 31. When the CRPA extension reached the National Assembly plenary floor as Item 1 on December 22, the opposition People Power Party launched a filibuster over Chief Justice Jo Hee-dae's impeachment, pushing the vote to the afternoon of December 23 and delaying the Depositor Protection Act and seven other sunset bills. This analysis argues the deeper defect is 25 years of temporary sunset legislation—enacted seven times and lapsed five times—that holds financial safety nets hostage to political calendars.
 tags:
   - CRPA
   - CorporateWorkout
@@ -17,9 +18,12 @@ tags:
   - NationalAssembly
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-22T18:15:00+09:00
+    note: Dec 22 plenary tabled CRPA first; PPP filibustered, pushing cloture vote to Dec 23 afternoon and delaying Bill 2217135
   checkpoints:
-    - date: 2026-12-22
-      note: Verify National Assembly plenary vote on CRPA extension (Bill 2223695) and Depositor Protection Act (Bill 2217135)
+    - date: 2026-12-23
+      note: Verify Dec 23 post-14:44 cloture vote and floor passage of CRPA (2223695) and Depositor Protection Act (2217135)
     - date: 2026-12-25
       note: Verify expiration of current CRPA (Act No. 19852) at midnight and whether FSC activates voluntary creditor pact
     - date: 2026-12-29
@@ -52,7 +56,7 @@ The official legislative record inside Bill 2223695 documents a quarter-century 
 | **5th** | Mar 2016 – Jun 30, 2018 | **~3.5-month lapse** (Jul 1 – Oct 15, 2018) | Expanded statutory scope to all for-profit enterprises |
 | **6th** | Oct 16, 2018 – Oct 15, 2023 | **71-day lapse** (Oct 16 – Dec 25, 2023) | 5-year term; FSC relied on interim voluntary creditor agreement during gap |
 | **7th (Current)** | Dec 26, 2023 – **Dec 25, 2026** | **8 days from cliff** (Dec 22 plenary) | Added 3rd-party new-credit priority (Art. 18) & officer immunity (Art. 34); **Taeyoung E&C filed 2 days after re-enactment** |
-| **Bill 2223695** | Cleared Judiciary Comm Dec 8 | **Stalled on plenary floor** | Defers permanent law; **4-year sunset to Dec 31, 2030** + Jun 2027 reform report mandate |
+| **Bill 2223695** | Cleared Judiciary Comm Dec 8 · **Tabled Dec 22** | **Filibustered (vote pushed to Dec 23 p.m.)** | Defers permanent law; **4-year sunset to Dec 31, 2030** + Jun 2027 reform report mandate |
 
 Sources: [Bill 2223695](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75), [Act No. 19852](https://www.law.go.kr/lsInfoP.do?lsiSeq=257389&efYd=20231226), [FSC Dec 2023](https://www.fsc.go.kr/no040103/81223), [BKL](https://www.bkl.co.kr/law/insight/newsletter/5551)
 
@@ -62,9 +66,10 @@ That 71-day lapse in late 2023 demonstrated why voluntary bank agreements fail u
 
 ```mermaid
 flowchart TD
-  STALL["Cleared Judiciary Comm Dec 8 · Stalled by Impeachment & Boycott"] --> DEC22["Dec 22, 2026 Plenary (Only Pre-Sunset Window)"]
-  DEC22 --> PASS["Passage & Promulgation Before Dec 25: CRPA to 2030 · Account to 2027"]
-  DEC22 --> FAIL["Misses Dec 22 (Deferred to Dec 29 or Unpassed)"]
+  STALL["Cleared Judiciary Comm Dec 8 → CRPA Tabled First on Dec 22"] --> FILI["PPP Filibusters Over Impeachment (Depositor Act & 7 Bills Delayed)"]
+  FILI --> DEC23["Dec 23, 2026 Post-14:44 Cloture Vote & Floor Decision"]
+  DEC23 --> PASS["Passage & Promulgation Before Dec 25: CRPA to 2030 · Account to 2027"]
+  DEC23 --> FAIL["Vote or Promulgation Delayed (Dec 29 or Unpassed)"]
   FAIL --> GAP1["Dec 26 CRPA Lapse: New Workouts Frozen (Active Cases Unaffected)"]
   FAIL --> GAP2["Dec 31 Special Account Expiry: KRW 1.2-1.6T Deficit Shifts to Savings Banks"]
   GAP1 --> HIT["308 Distressed Firms (122 Grade C · 272 SMEs) & 27% Non-Bank Zombie Exposure"]
@@ -76,7 +81,9 @@ Real estate project-finance (PF) cleanup remains unfinished as well: as of end-J
 
 ## December 22 Is the Last Pre-Sunset Shot—and June 2027 Must End the Sunset Cycle
 
-On December 17, ruling Democratic Party floor leader Han Byung-do announced plans to convene plenary sessions on **December 22 and December 29** to pass expiring economic and livelihood bills ([News1 Dec 17](https://www.news1.kr/politics/assembly/6389962)). Because the CRPA expires at midnight on December 25, **December 22 is effectively the sole plenary window** to avoid a sixth legal vacuum—and even passage on December 22 requires rapid cabinet promulgation before December 25 to prevent a gap.
+On December 17, ruling Democratic Party floor leader Han Byung-do announced plans to convene plenary sessions on **December 22 and December 29** to pass expiring economic and livelihood bills ([News1 Dec 17](https://www.news1.kr/politics/assembly/6389962)). Because the CRPA expires at midnight on December 25, **December 22–23 is effectively the final plenary window** to avoid a sixth legal vacuum—and even passage on December 23 requires rapid cabinet promulgation before December 25 to prevent a gap.
+
+**[Tracking Update — December 22, 2026: CRPA Tabled First, Immediately Filibustered, Pushing Vote to December 23]** On December 22, the National Assembly convened its first plenary session since the December 10 impeachment of Chief Justice Jo Hee-dae with **nine agenda items** centered on expiring year-end statutes—including the **four-year CRPA extension (Bill 2223695)**, the **Depositor Protection Act amendment (Bill 2217135)**, and the Youth Employment Promotion Special Act—and tabled the bipartisan CRPA bill first ([Yonhap News Dec 22](https://www.yna.co.kr/view/AKR20261222123351001), [Karnews / News1 Dec 22](https://www.karnews.or.kr/news/articleView.html?idxno=27062)). Even though Democratic Party Rep. Kim Hyun-jung noted in his floor introduction that the substitute consolidated three bipartisan proposals from both parties, the opposition People Power Party launched a **filibuster** against Item 1 in protest of the Chief Justice's impeachment. Taking the podium first, PPP floor leader Jeong Jeom-sik acknowledged that *"we also believe the CRPA amendment is necessary,"* yet argued that *"an independent judiciary must come first"* ([Yonhap News Dec 22](https://www.yna.co.kr/view/AKR20261222123351001), [Karnews / News1 Dec 22](https://www.karnews.or.kr/news/articleView.html?idxno=27062)). The filibuster immediately stalled the remaining eight items—including the **Depositor Protection Act (Bill 2217135)**—from even being introduced on December 22. Democratic Party lawmakers (Rep. Chun Joon-ho and 161 signatories) filed a **cloture motion at around 2:44 p.m. KST**; under the National Assembly Act, a secret-ballot cloture vote (requiring three-fifths of seated members) cannot occur until 24 hours later, pushing any CRPA floor vote to **after 2:44 p.m. on December 23**—just 33 hours before the December 25 midnight sunset ([Yonhap News Dec 22](https://www.yna.co.kr/view/AKR20261222123351001), [Karnews / News1 Dec 22](https://www.karnews.or.kr/news/articleView.html?idxno=27062)). As of 6:00 p.m. KST on December 22, the National Assembly Bill Information System still showed blank voting dates and outcomes for both Bills 2223695 and 2217135 ([Bill 2223695](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75), [Bill 2217135](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_S2Q6Q0O2X2X5V1W4U4V6T3U2C3C0B7)), vividly illustrating how temporary sunset legislation leaves even uncontested financial safety nets trapped in partisan brinkmanship. This is editorial interpretation.
 
 Beyond this month's emergency, Bill 2223695 itself points to the real fix. Attached to the committee substitute is an explicit rider requiring **the FSC to consult the Supreme Court Administration and report a structural restructuring reform plan—addressing lead-bank neutrality and dissenting-creditor property rights—to the Political Affairs Committee by the end of June 2027** ([Bill 2223695](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75), [Greened](https://www.greened.kr/news/articleView.html?idxno=357347)).
 
@@ -86,14 +93,21 @@ Beyond this month's emergency, Bill 2223695 itself points to the real fix. Attac
 
 ## What We Could Not Verify
 
-- **Whether December 22 plenary passage will occur without a filibuster**: As of December 17, the ruling party slated December 22 and 29 sessions, but the boycotting opposition's attendance and filibuster posture remained unconfirmed.
+- **Outcome of the December 23 cloture vote and subsequent Depositor Protection Act (Bill 2217135) handling**: While CRPA's floor tabling, the PPP filibuster, and the Democratic Party's 2:44 p.m. cloture filing on December 22 are confirmed, actual passage after 2:44 p.m. on December 23—and whether the opposition will filibuster subsequent sunset bills including Bill 2217135—remains unconfirmed.
 - **Exact number and identities of firms awaiting new workout filings**: The FSS disclosed the aggregate count of 122 Grade C firms without identifying companies preparing workout applications around the December 25 cutoff.
 - **End-2026 PF figures and the Bank of Korea's December Financial Stability Report**: The latest official PF release covers end-June 2026 (published October 13), and the BOK's December 2026 Financial Stability Report had not yet been issued as of December 17.
-- **Cabinet promulgation timing if Bill 2223695 passes on December 22**: Whether an extraordinary cabinet meeting will promulgate the law before December 25 was not yet confirmed.
+- **Cabinet promulgation timing if Bill 2223695 passes on December 23**: Whether an extraordinary cabinet meeting will promulgate the law before the December 25 midnight sunset was not yet confirmed.
 - **Scope of editorial interpretation**: Framing the root defect as 25 years of temporary sunset design rather than mere partisan strife, and advocating permanent hybrid insolvency integration by June 2027, represent this article's editorial judgment grounded in primary official data.
+
+## Update Log
+
+- 2026-12-22: Incorporated December 22 National Assembly plenary outcome (CRPA Bill 2223695 tabled first, immediately filibustered by PPP over Chief Justice impeachment; Depositor Protection Act Bill 2217135 and seven other items delayed; Democratic Party filed cloture at 2:44 p.m., pushing floor vote to December 23 afternoon). Removed December 22 checkpoint and added December 23 vote checkpoint.
 
 ## Sources
 
+- [Corporate Workout Law Extension Tabled at Plenary; PPP Launches Filibuster Over Chief Justice Impeachment (Comprehensive) — Yonhap News (2026-12-22)](https://www.yna.co.kr/view/AKR20261222123351001)
+- [Four-Year CRPA Extension Tabled at Plenary as PPP Enters Filibuster — Yonhap News (2026-12-22)](https://www.yna.co.kr/view/AKR20261222123300001)
+- [PPP Filibusters Expiring Bills as Democratic Party Submits Cloture Motion at 2:44 p.m. — Karnews / News1 (2026-12-22)](https://www.karnews.or.kr/news/articleView.html?idxno=27062)
 - [Corporate Restructuring Promotion Act Amendment Substitute (Bill No. 2223695) — National Assembly Bill Information System (2026-12-08)](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75)
 - [Depositor Protection Act Amendment (Bill No. 2217135, Savings Bank Special Account Extension) — National Assembly Bill Information System (2026-02-27)](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_S2Q6Q0O2X2X5V1W4U4V6T3U2C3C0B7)
 - [Corporate Restructuring Promotion Act (Act No. 19852, Enacted Dec 26, 2023) — Korea Ministry of Government Legislation (2023-12-26)](https://www.law.go.kr/lsInfoP.do?lsiSeq=257389&efYd=20231226)
