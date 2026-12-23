@@ -3,7 +3,7 @@ title: 화웨이 칩 커널·훈련 인프라 내부 평가를 공개한 딥시�
 slug: 2026-12-15-deepseek-v41-ascend-rsi-g20-amodei-vite-ai-agent-backdoor
 topic: ai
 published_at: 2026-12-15T02:00:48+09:00
-updated_at: 2026-12-16T18:15:00+09:00
+updated_at: 2026-12-23T09:10:00+09:00
 summary: 2026년 12월 14일 딥시크는 엔비디아·화웨이 Ascend 950DT 공동 훈련 사실을 중문 공지와 영문 변경 기록에 밝히며, 화웨이 칩 커널 작성(3.57배 가속)과 훈련 인프라 과제의 내부 평가를 담은 오픈웨이트 모델 V4.1-Flash-1214를 공개했다. 앞서 다리오 아모데이는 CBS 60 Minutes에서 RSI 가속을 경고했고, 마이애미 G20 정상회의(현지 12월 14~15일) 개막 전날 기업 간담회·사전 회동에서 각국 정상들은 빅테크 수장을 압박했으며, 보안 현장에서는 외부 노출 Vite 개발 서버의 치명적 취약점을 악용해 AI 코딩 에이전트 로그인 정보를 노리는 백도어 캠페인이 포착됐다. 이 글은 칩 통제·외교 거버넌스·개발자 보안이 동시에 흔들리는 지금, 한국 반도체·AI 생태계가 CUDA 종속과 에이전트 보안 공백을 함께 풀어야 한다고 본다.
 tags:
   - 글로벌AI브리핑
@@ -19,11 +19,9 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-16T18:15:00+09:00
-    note: 12월 15일 트럼프-시진핑 도럴 만찬 중 외교부 발표 반영(미 반도체 추가 수출 용의·협력 합의, AI 가드레일·미 백악관 별도 발표 없음)
+    at: 2026-12-23T09:10:00+09:00
+    note: CISA KEV 마감 후 Vite CVE-2026-140097 별도 Havoc C2 캠페인(Orca)·Vite 4/5 무패치 공백 반영(특정 계정 피해 미공개)
   checkpoints:
-    - date: 2026-12-22
-      note: CISA KEV CVE-2026-140097 마감(12월 14일) 이후 Vite AI 코딩 자격증명 탈취 백도어 추가 피해 및 기업 패치 현황 확인
     - date: 2027-01-31
       note: 딥시크 V4.1-Flash-1214의 화웨이 Ascend 950DT 커널·RSI 성능 외부 독립 재현 결과 및 후속 모델 공개 여부 확인
 generated_by: gemini
@@ -89,6 +87,8 @@ Lupovis가 자사 Vite 개발 서버 센서에서 포착한 신규 백도어(`/_
 
 가장 서늘한 대목은 **탈취 우선순위 1번**이다. Lupovis가 센서에서 수집한 페이로드를 해독한 결과, 이 악성코드는 기업 DB나 랜섬웨어 암호화보다 먼저 개발자 홈 디렉터리의 **AI 코딩 에이전트 자격증명**을 수집하도록 짜여 있었다([Lupovis](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity)). 구체적으로 앤트로픽 **클로드 코드**(`~/.claude/.credentials.json`, `~/.claude.json`, macOS 키체인 `Claude Code-credentials`), 오픈AI **코덱스**(`~/.codex/auth.json` 및 OAuth 클라이언트 ID), 구글 **안티그래비티**(`state.vscdb` OAuth 리프레시·액세스 토큰)와 **제미나이 CLI**, `opencode`·`OpenClaw`·`Hermes`, 그리고 API 공유 중계 도구(`cli-proxy-api`, `9router`, `sub2api`) 설정을 정밀 타격한다([Lupovis](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity)). 뒤이어 `.env`·클라우드·쿠버네티스 설정을 수집한 뒤, 비밀번호 없는 `sudo`나 **Docker 소켓(`/var/run/docker.sock`)**을 악용해 로컬 이미지로 특권 컨테이너를 띄워 호스트 `/etc`의 `sudoers`를 변조해 루트 권한을 장악하고, 공격자 SSH 키를 심으면서 피해자 SSH 개인키까지 빼내도록 설계됐다([Lupovis](https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity), [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)). Lupovis는 이 별개 캠페인 외에도 `LILITH_VITE_V3`라는 또 다른 AI 자격증명 탈취 패밀리가 이미 11월 15일부터 센서를 때리고 있었다고 밝혔다([The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)). 다만 이번 보도는 코딩 도구 로그인 정보를 노린 공격 캠페인과 페이로드 동작을 센서에서 포착·분석한 결과이며, 특정 개발자나 기업의 클로드·코덱스 계정 피해가 실제 확인됐다는 뜻은 아니다. 그럼에도 이 글은 개발자 PC의 AI 코딩 에이전트 계정이 이제 **① 고가 API·구독 쿼터의 암시장 현금화 수단**이자 **② 기업 소스코드·클라우드 인프라·CI/CD로 직행하는 만능 마스터키**로 공격자들의 최우선 표적이 됐음을 이 캠페인이 보여 준다고 본다. 이는 해석이다.
 
+**[2026년 12월 23일 추적 반영 — CISA KEV 마감 이후 Vite `CVE-2026-140097` 별도 Havoc C2 캠페인 및 패치 사각지대 확인]** 연방 기관 패치 마감일(12월 14일) 이후 공개된 클라우드 보안 기업 오르카 시큐리티(Orca Security, 12월 14일 UTC 오후 7시 16분·한국시간 15일 새벽) 분석에 따르면, `CVE-2026-140097`은 Lupovis가 포착한 `/_sw_rpc` AI 자격증명 탈취 캠페인뿐 아니라 **12월 10일부터 별도의 다단계 C2 침투 캠페인**에도 악용됐다([Orca Security](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)). 이 공격 사슬은 외부 노출 Vite 개발 서버에서 코드 실행 권한을 얻은 뒤 배터리 유틸리티로 위장한 러스트(Rust) 로더(`cellbudget.exe`)를 내려받아 가짜 배터리 화학 데이터 표 안에 스테가노그래피로 숨긴 셸코드를 복호화하고, 맞춤형 **하복 데몬(Havoc Demon) C2 임플란트**를 메모리에 띄워 30초마다 쿠버네티스 API(`/api/v1/pods`) 통신으로 위장해 `verify.windows-upgrade[.]app`과 교신하며 `dllhost.exe` 프로세스 할로잉과 커널 드라이버 드로퍼·권한 상승 도구(`167.254.242[.]39`)까지 준비한 것으로 확인됐다([Orca Security](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)). 패치 측면에서는 구형 **Vite 4·5 계열에 단독 보안 패치가 제공되지 않아** 상위 패치 분기(`6.4.6`·`7.3.8`·`8.1.7`·`8.2.5`·`8.3.7`)로 메이저 업그레이드가 필요하고, `Vite 8.1.7` 이상에서도 번들러 **Rolldown** 동반 업데이트(`1.1.7` 또는 `1.2.17`)가 필수여서 기업 환경의 패치 전환 부담이 크다는 점이 확인됐다([Orca Security](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)). 한편 12월 23일 현재 CISA KEV 카탈로그는 해당 취약점의 랜섬웨어 캠페인 악용 여부를 여전히 '미확인(Unknown)'으로 유지하고 있으며, 마감일 이후 특정 기업이나 개발자 AI 코딩 계정의 실제 침해 사례가 공개 확인되지는 않았다([CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)).
+
 ```mermaid
 flowchart TD
     Root["2026년 12월 13~14일 글로벌 AI 이중 통제 과제"] --> T1["상단 전선 1: 커널·인프라 내부 평가와 칩 자립"]
@@ -118,7 +118,7 @@ flowchart TD
 
 - 딥시크가 중문 공지와 영문 변경 기록에서 밝힌 "엔비디아 GPU와 화웨이 승텅(Ascend) 950DT 공동 훈련"에서 두 칩셋 사이의 정확한 연산 비중(사전훈련·사후훈련·강화학습 분담 비율)과 `Internal-RSI-Infra-Bench`·`Internal-Ascend-Kernel-Bench`의 원시 문제 세트는 공개되지 않아 제3자 독립 재현 여부는 확인하지 못했다. 또한 딥시크는 후속 모델을 자율적으로 훈련했다고 밝힌 바 없다.
 - 마이애미 G20 최종 공동성명('도럴 선언')과 12월 15일 밤 트럼프-시진핑 도럴 만찬에 대한 중국 외교부 공식 발표문은 확인·반영했으나, 한국시각 12월 16일 오후 6시 현재 미국 백악관의 별도 공식 발표문은 나오지 않아 트럼프 대통령의 '반도체 추가 수출 용의' 발언의 구체적 대상(첨단 AI 칩 포함 여부·수출통제 규정 변경 범위)과 만찬에서 AI 가드레일이 실제로 어느 수준까지 논의됐는지는 확인하지 못했다.
-- Lupovis가 센서에서 관측한 Vite `CVE-2026-140097` `/_sw_rpc` 백도어 캠페인의 48개 중계 IP(20개국)는 공격 페이로드 분석 기록일 뿐이며, 특정 개발자나 기업의 클로드·코덱스 계정 피해 여부와 한국 내 개발자 머신·서버 감염 여부는 확인되지 않았다.
+- Lupovis가 센서에서 관측한 Vite `CVE-2026-140097` `/_sw_rpc` 백도어 캠페인(48개 중계 IP)과 오르카 시큐리티가 공개한 별도 `cellbudget.exe`·Havoc Demon C2 침투 사슬 모두 기술적 악용 관측 기록이며, CISA KEV 마감일(12월 14일) 이후 12월 23일 현재까지도 특정 개발자·기업의 클로드·코덱스 계정 실제 침해 여부, 한국 내 감염 사례, 글로벌 기업 전체의 패치 완료율은 공개 확인되지 않았다.
 - 이 글에서 딥시크의 화웨이 커널·인프라 내부 평가 공개, 다리오 아모데이의 `60 Minutes` 발언과 마이애미 G20 전야 외교 충돌, 엔비디아의 인도 투자, 그리고 Vite 기반 AI 코딩 로그인 겨냥 백도어 캠페인을 '상단(자기개선 역량·외교)과 하단(개발자 PC)의 이중 통제 과제'라는 하나의 틀로 해석하고 한국 대응 과제를 도출한 대목은 1차 공개 자료를 바탕으로 한 기자의 분석과 판단이다.
 
 ## 갱신 기록
@@ -126,8 +126,11 @@ flowchart TD
 - 2026-12-15: 공식 자료 대조에 따라 ① 딥시크가 후속 모델을 자율 훈련한 것이 아니라 커널 작성·훈련 인프라 과제의 내부 평가를 공개한 점과 엔비디아·Ascend 950DT 공동 훈련이 영문 변경 기록에도 명시된 점을 바로잡고, ② 마이애미 G20 정상회의 본일정(현지 12월 14~15일)과 13일 정상회의 전 기업 간담회·사전 회동을 구분했으며, ③ Vite 취약점 보도는 AI 코딩 도구 로그인 정보를 노린 공격 캠페인 관측이며 특정 개발자 계정 피해가 확인된 것은 아님을 분명히 해 제목·요약·본문·표·도표를 정정
 - 2026-12-16: 마이애미 G20 최종 공동성명 '도럴 선언'(12월 15일 백악관 원문: SI 표기·국가 주권·자발적 협력·사이버보안 위험 명시, 국제 감독기구 불채택) 및 트럼프 대통령의 폐막 기자회견 AI 가드레일 발언 반영. 15일 밤 트럼프-시진핑 도럴 만찬 결과는 공식 발표 대기 중으로 체크포인트 세분화 유지
 - 2026-12-16: 12월 15일 밤(현지시간) 트럼프-시진핑 도럴 만찬(2시간 36분) 종료 후 중국 외교부 공식 발표문 반영(트럼프 대통령의 대중 반도체 추가 수출 용의 및 반도체 협력 합의 명시, AI 가드레일 미언급, 백악관 별도 발표 미공개). 12월 16일 체크포인트 제거
+- 2026-12-23: CISA KEV 마감일(12월 14일) 이후 Vite `CVE-2026-140097` 후속 동향 반영(오르카 시큐리티의 별도 `cellbudget.exe`·Havoc Demon C2 침투 사슬 공개, Vite 4·5 단독 패치 부재 및 Vite 8.1.7+ Rolldown 동반 업데이트 필요성, 12월 23일 현재 CISA KEV 랜섬웨어 악용 '미확인' 및 특정 기업·계정 피해 미공개 확인). 12월 22일 체크포인트 제거
 
 ## 출처
+
+- [Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant — Orca Security (2026-12-14 UTC / 2026-12-15 KST)](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)
 
 - [Chinese President Xi Jinping Attends Dinner U.S. President Donald J. Trump Hosted for Him — Ministry of Foreign Affairs of the PRC (2026-12-16)](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)
 - [习近平出席美国总统特朗普举行的晚宴 — 중화인민공화국 외교부 (2026-12-16)](https://www.mfa.gov.cn/zyxw/202612/t20261216_12080788.shtml)

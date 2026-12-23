@@ -3,8 +3,8 @@ title: AI 해킹에 미국 사상 첫 '주 비상사태'가 선포됐다…실�
 slug: 2026-12-13-maryland-ai-cyber-emergency-unemployment-g20-tech
 topic: ai
 published_at: 2026-12-13T20:20:00+09:00
-updated_at: 2026-12-20T09:04:00+09:00
-summary: 2026년 12월 11일 미국 메릴랜드주 웨스 무어 주지사가 AI 기반 사이버 공격으로 실업급여 포털(BEACON)이 중단되자 미국 최초로 AI 사이버 위협에 따른 '주 비상사태'를 선포하고 주방위군을 투입했다. 12월 18~19일 공식 발표 기준 메릴랜드 BEACON은 여전히 복구 일정을 잡지 못한 채 기존 수급자용 임시 우회 인증만 가동했고 신규 신청은 막혀 있으며, 미주리주가 두 번째 주 비상사태를 선포하고 코네티컷·조지아주에서 개인정보 유출이 확인된 데 이어 미국 주간 신규 실업수당 청구 통계까지 왜곡됐다. 이 글은 AI 보안 위협이 서민 생계 급여를 멈추고 거시경제 지표마저 흔드는 '민생·인프라 재난' 단계로 넘어왔으며, 중앙 집중형인 한국의 고용24·정부24에 오프라인 비상 대응 점검이 시급하다고 본다.
+updated_at: 2026-12-23T09:10:00+09:00
+summary: 2026년 12월 11일 미국 메릴랜드주 웨스 무어 주지사가 AI 기반 사이버 공격으로 실업급여 포털(BEACON)이 중단되자 미국 최초로 AI 사이버 위협에 따른 '주 비상사태'를 선포하고 주방위군을 투입했다. 12월 22일(현지) 공식 발표 결과 코네티컷 ReEmployCT는 테스트 중 중대한 보안 문제가 발견돼 당일 예정됐던 재가동이 무기한 연기됐으며(개인정보 유출 6만 6,399명 확정·미 사회보장국 본인확인망 차단으로 신규 신청도 지연), 메릴랜드 BEACON 역시 복구 시점과 신규 신청 재개 일정 없이 중단이 길어지고 있다. 이 글은 AI 보안 위협이 서민 생계 급여와 연방·주 행정 연계망까지 멈추는 '민생·인프라 재난' 단계로 넘어왔으며, 중앙 집중형인 한국의 고용24·정부24에 오프라인 비상 대응 점검이 시급하다고 본다.
 tags:
   - AI사이버공격
   - 메릴랜드비상사태
@@ -15,11 +15,11 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-20T09:04:00+09:00
-    note: 메릴랜드 BEACON 미복구·12/18 임시 주간인증 가동(신규청구 중단), 미주리 비상사태·조지아/코네티컷 유출·실업수당 통계 왜곡 반영
+    at: 2026-12-23T09:10:00+09:00
+    note: 12/22 코네티컷 ReEmployCT 보안 결함으로 재가동 연기(유출 66,399명·SSA 검증 차단)·메릴랜드 BEACON 미복구 지속 반영
   checkpoints:
-    - date: 2026-12-23
-      note: 코네티컷 ReEmployCT 재가동(12/22 예정) 결과 및 메릴랜드 BEACON 완전 복구·신규 신청 재개 일정 확인
+    - date: 2026-12-30
+      note: 크리스마스 연휴 이후 코네티컷 ReEmployCT·메릴랜드 BEACON 복구 여부 및 미 SSA 본인확인망 연동 재개 확인
     - date: 2027-01-15
       note: 메릴랜드 BEACON 포렌식 최종 결과·소급 지급 완료 여부 및 미 노동부 OIG 연방 형사수사 중간 발표 확인
 generated_by: gemini
@@ -47,7 +47,7 @@ model: gemini-4-neon-high
 | 구분 | 과거의 일반 랜섬웨어·해킹 | 2026년 12월 미국 주정부 AI 사이버 공격 |
 | --- | --- | --- |
 | 취약점 탐색 속도 | 해커가 수일~수주간 수작업 분석 | AI 에이전트가 다수 주정부 웹사이트의 허점을 자동·동시 탐색 |
-| 피해 범위 | 특정 기관 1~2곳 집중 공격 | 최소 17개 주 → 20여 개 주 이상 동시다발 위협; 코네티컷(~6.6만 계정)·조지아 유출 확인 |
+| 피해 범위 | 특정 기관 1~2곳 집중 공격 | 최소 17개 주 → 20여 개 주 이상 동시다발 위협; 코네티컷(6만 6,399명 확정)·조지아 유출 확인 및 미 사회보장국(SSA) 본인확인 연동 일시 차단 |
 | 정부 대응 수위 | IT 부서 복구 및 사후 패치 | 메릴랜드(12/11)·미주리(12/15) 잇단 주 비상사태 선포 + 포털 장기 셧다운 + 주방위군 투입 + 임시 오프라인·종이 접수 |
 | 거시·외교 파장 | 개별 보안 사고로 처리 | 미국 주간 실업수당 청구 통계(18.1만 건) 왜곡 우려 + G20서 호주 총리가 AI 빅테크 CEO들에 직접 책임 요구 |
 
@@ -71,6 +71,8 @@ flowchart LR
 - **코네티컷·조지아 개인정보 유출 확인 및 오프라인 종이 접수 복귀**: 코네티컷 노동부는 12월 13일 `ReEmployCT` 포털을 긴급 차단한 뒤 일부 수급자 계정 노출을 확인해 신용 모니터링을 지원하기로 했고(코네티컷 미러에 따르면 주 노동부는 약 6만 6,000개 계정 침해를 추산했으며 부정 계좌로의 자금 유출은 확인되지 않았다고 밝혔다), 12월 19일 공지에서 **12월 22일(화) 잠정 재가동**을 목표로 제시했다([코네티컷 노동부](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery), [CT Mirror](https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/)). 조지아 노동부도 12월 18일 `MyUI` 청구 포털과 고용주 포털 등을 일시 중단하고 일부 수급자 개인정보에 대한 무단 접근을 확인했다고 밝혔으며, 검토가 끝날 때까지 실업급여 지급을 일시 보류하는 대신 신규 신청자는 주 취업지원센터(GDOL Career Centers)에 직접 방문해 **종이 서류로 접수**하도록 안내했다([조지아 노동부](https://dol.georgia.gov/blog-post/2026-12-18/unemployment-insurance-system-temporarily-offline)).
 - **미국 주간 실업수당 청구 통계 왜곡과 연방 형사수사 지속**: 12월 17일 미 노동부가 발표한 주간 신규 실업수당 청구 건수는 전주 대비 1만 4,000건 줄어든 18만 1,000건으로 1969년 5월(17만 9,000건) 이후 거의 60년 만의 최저치 수준을 기록했다([Fortune](https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report/)). 그러나 옥스퍼드 이코노믹스(매슈 마틴 수석 이코노미스트)와 제프리스 분석진은 이번 급감에 "큰 별표(large asterisk)"가 붙는다며, 포털 중단이 확인된 9개 주(텍사스·메릴랜드·뉴저지·미주리·위스콘신·캔자스·펜실베이니아·사우스캐롤라이나·사우스다코타)에서 주간 청구가 35% 급감한 반면 나머지 주에서는 18% 감소에 그쳐 셧다운에 따른 신청 차단이 고용 지표를 실제보다 좋게 보이게 왜곡했다고 지적했다([Fortune](https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report/)). 한편 앤서니 데스포지토 미 노동부 감찰관(OIG)은 연방·주 합동 형사수사가 진행 중이며 연방 인프라는 침해되지 않았다고 밝혔으나([Nextgov/Route Fifty](https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/), [Fortune](https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report/)), 12월 20일 현재 배후 조직이나 사용 AI 모델에 관한 중간 수사 결과는 공개되지 않았다.
 
+**[2026년 12월 23일 추적 반영 — 코네티컷 ReEmployCT 12/22 재가동 무산·SSA 검증망 차단 여파 및 메릴랜드 BEACON 장기 중단]** 12월 22일(현지시간) 코네티컷과 메릴랜드 주정부의 공식 공지를 확인한 결과, 성탄절 연휴를 앞두고 양 주의 실업급여 포털 정상화는 모두 무산됐다. 코네티컷 노동부(CTDOL) 단테 바르톨로메오 장관은 12월 22일 공식 보도자료를 통해 시스템 복구 테스트 도중 **중대한 보안 우려(critical concerns)**가 발견돼 당일 예정됐던 `ReEmployCT` 재가동을 연기한다고 발표했다([코네티컷 노동부 12.22 보도자료](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing), [코네티컷 노동부 복구 페이지](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)). CTDOL·주 행정서비스부(DAS) IT국·시스템 공급사 타타 컨설턴시 서비스(Tata Consultancy Services)가 결함 보완 후 매 회 5~11시간이 걸리는 재테스트를 진행 중이며 새 재가동 시점은 미정이다. CTDOL은 앞서 침해 규모를 전·현직 신청자 220만 명 중 **3%(6만 6,399명, 대다수는 비활성 계정)**의 개인정보·은행정보 노출로 공식 확인했으며, 12월 11~13일 접수된 계속 청구분은 수동 처리해 12월 21일부터 계좌 입금이 시작됐으나 나머지 신청자의 지급은 시스템 재가동 때까지 보류됐다([코네티컷 노동부 유출 공지](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update), [코네티컷 노동부 복구 페이지](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)). 특히 CTDOL은 향후 `ReEmployCT`가 열리더라도 기존 수급자·재개 신청자만 우선 이용 가능하며, **신규 실업급여 신청은 미 사회보장국(SSA)이 연방 데이터베이스 보호를 위해 주정부 실업보험망과의 본인확인 연동을 일시 차단함에 따라 대체 검증 수단을 마련할 때까지 추후 재개된다**고 밝혔다([코네티컷 노동부 12.22 보도자료](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing), [CNN](https://edition.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states), [StateScoop](https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/)). 메릴랜드 노동부가 12월 22일 갱신한 공식 FAQ에서도 `BEACON` 본 포털은 여전히 **복구 예정 시점을 제시하지 못한 채 중단 상태**이며 신규 신청과 고용주 계정 접근도 막혀 있다([메릴랜드 노동부 FAQ 12.22](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)). 임시 온라인 양식(`unemployment.maryland.gov`)은 현재 12월 19일 종료 주간 인증을 우선 접수 중이며(12월 5일·12일 종료 주간은 추후 추가 예정), 성탄절 연휴로 전화·대면 창구는 12월 24~25일, 임시 온라인 양식은 12월 25일 휴무에 들어간다([메릴랜드 노동부 FAQ 12.22](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)).
+
 ## 한국 공공망에 던지는 경고: 미국은 50개로 쪼개져 있었지만 한국은 하나로 묶여 있다
 
 이 사건이 한국에 훨씬 더 무겁게 다가오는 이유는 행정망의 구조 차이 때문이다. 미국은 실업급여 시스템이 50개 주마다 따로 흩어져 있어 메릴랜드 포털이 꺼져도 다른 주 전체가 한꺼번에 멈추지는 않는다. 반면 한국은 고용24(실업급여), 정부24, 국민건강보험, 국세청 홈택스처럼 전 국민이 쓰는 핵심 민생·복지 포털이 중앙 집중형으로 통합돼 있다. 실제로 메릴랜드는 비상사태를 선포하고도 1주일이 지나서야 기존 수급자용 임시 우회 창구만 간신히 열었고 신규 신청은 여전히 막혀 있으며, 조지아주는 결국 취업센터 종이 서류 접수로 되돌아갔다.
@@ -83,14 +85,20 @@ flowchart LR
 ## 확인하지 못한 것
 
 - 메릴랜드 BEACON 실업급여 포털을 비롯해 미국 여러 주 행정망을 노린 AI 기반 공격의 배후 조직(국가 지원 해커인지 금전 목적 범죄 조직인지)과 사용된 구체적 AI 모델명은 미 연방 노동부 감찰관실(OIG)의 형사수사가 진행 중이어서 2026년 12월 20일 현재까지 공개되지 않았다.
-- 메릴랜드 BEACON 포털의 정확한 전면 재가동 시점, 신규 실업급여 신청 재개 및 소급 지급 완료 일정, 그리고 차단 기간 중 메릴랜드 주민 개인정보가 실제로 유출됐는지 여부는 주 정부의 최종 포렌식 조사와 후속 발표를 기다려야 한다(코네티컷·조지아주와 달리 메릴랜드주는 12월 18일 발표까지 유출 확정 수치를 공개하지 않았다).
+- 메릴랜드 BEACON 포털과 코네티컷 ReEmployCT의 정확한 전면 재가동 시점, 미 사회보장국(SSA) 본인확인 연동 재개 및 신규 실업급여 신청 정상화 일정, 소급 지급 완료 시점, 그리고 차단 기간 중 메릴랜드 주민 개인정보가 실제로 유출됐는지 여부는 주·연방 정부의 최종 포렌식 조사와 후속 발표를 기다려야 한다(12월 22일 갱신 공지까지 메릴랜드주는 유출 확정 수치를 공개하지 않았다).
 - 이 글에서 메릴랜드·미주리 비상사태와 코네티컷·조지아 유출, 미 주간 실업수당 통계 왜곡, 호주 총리의 G20 발언을 묶어 AI 보안 위기가 '민생·인프라 재난 단계'에 진입했다고 평가하고, 중앙 집중형인 한국 공공 포털(고용24·정부24)의 취약성과 오프라인 비상 지급 필요성을 도출한 대목은 공개 사실을 토대로 한 기자의 분석과 판단이다.
 
 ## 갱신 기록
 
 - 2026-12-20: 메릴랜드 BEACON 포털 미복구 및 12월 18일 기존 수급자용 임시 우회 인증 가동(신규 청구·소급 지급 미완료), 미주리주 12월 15일 두 번째 주 비상사태(EO 26-23) 선포, 코네티컷(약 6.6만 계정 침해 추산·12/22 잠정 재가동)·조지아(12/18 무단 접근 확인·종이 접수 전환) 유출, 미 주간 실업수당 청구 통계(18.1만 건) 왜곡 및 미 노동부 OIG 수사 미공개 현황 반영
+- 2026-12-23: 12월 22일(현지) 코네티컷 ReEmployCT 테스트 중 중대한 보안 문제 발견으로 재가동 연기(유출 규모 6만 6,399명 확정·12/11~13 접수분 12/21 수동 입금 개시·미 사회보장국 SSA 본인확인망 차단으로 신규 신청 추후 재개) 및 메릴랜드 노동부 12월 22일 FAQ 기준 BEACON 미복구·신규 신청 중단 지속·성탄절 연휴 휴무 일정 반영. 12월 23일 체크포인트 제거 및 12월 30일 체크포인트 추가
 
 ## 출처
+
+- [CT Dept. of Labor ReEmployCT Launch Delayed Due to Critical Issues During Testing — 코네티컷 노동부 (2026-12-22)](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing)
+- [CT Dept. of Labor: ReEmployCT Cyberattack Update; Data Exposure; Timelines (66,399명 유출 확정) — 코네티컷 노동부 (2026-12)](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update)
+- [Social Security Administration cuts off some computer connections from states amid cyberattacks — CNN (2026-12-12)](https://edition.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states)
+- [Social Security disables connections with state unemployment insurance systems following slew of cyberattacks — StateScoop (2026-12)](https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/)
 
 - [Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents — 메릴랜드 주지사실 (2026-12-11)](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)
 - [Gov. Moore, Maryland Department of Labor Announce New Options for Unemployment Claimants Amid Ongoing Cyber Incident Response — 메릴랜드 주지사실 (2026-12-18)](https://governor.maryland.gov/news/press-releases/gov-moore-maryland-department-labor-announce-new-options-unemployment-claimants-amid-ongoin)
