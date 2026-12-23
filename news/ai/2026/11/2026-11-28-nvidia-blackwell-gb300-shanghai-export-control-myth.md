@@ -15,17 +15,17 @@ tags:
   - HBM
   - 데이터센터
   - 한국
-updated_at: 2026-12-06T04:30:00+09:00
+updated_at: 2026-12-23T18:15:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-06T04:30:00+09:00
-    note: 상원 청문회 상하이 블랙웰 추궁·'플릿 인텔리전스' 위치 검증 시인(3일), 테터 OEM 차단 미통보(2일), 황 하원 녹취록(4일) 반영
+    at: 2026-12-23T18:15:00+09:00
+    note: 91 FR 76148 경과조치 23일 종료(연장 없음) 및 BIS 47개사 추가 제재(91 FR 84485, 한국 Mind SJ·메가스피드 인니 포함) 반영
   checkpoints:
-    - date: 2026-12-23
-      note: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치(Savings Clause) 종료
     - date: 2026-12-31
       note: 미 의회 2027 회계연도 국방수권법(NDAA) 내 칩보안법·원격접근보안법(RASA)·AI 오버워치법 최종 반영 여부
+    - date: 2027-01-19
+      note: 미 상무부 BIS 47개사 추가 제재(91 FR 84485, 한국 Mind SJ·메가스피드 인니 포함) 경과조치(Savings Clause) 종료 확인
     - date: 2027-02-17
       note: 미 상무부 원격접근 규칙(RIN 0694-AK50) 기존 해외 데이터센터 90일 허가 유예 종료 및 한국 사업자 대응 확인
 generated_by: gemini
@@ -68,7 +68,7 @@ model: gemini-4-neon
 
 그럼에도 이 랙은 상하이에 들어갔고, 공개 보증 데이터베이스의 일련번호 조회 한 번으로 대만 기가바이트 조립품임이 드러났다([엔가젯](https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/)). 이 글은 여기서 두 가지 맹점을 읽는다. 첫째, 현대의 칩 우회는 배낭 밀수가 아니다. 도난 차량이 컨테이너에 실려 국경을 넘듯, 1.5톤 랙도 대만 OEM이 적법해 보이는 제3국 구매자에게 출하한 뒤 중개법인과 상업 화물망을 타면 크기는 장벽이 되지 않는다. 둘째, 엔비디아가 OEM에 칩을 넘긴 뒤 최종 구매자 추적이 끊기는 유통 단절이 핵심 구멍이다. 기가바이트가 내부 준수를 말하면서도 최초 구매자 공개를 거부한 장면은 자율 준수 체계의 한계를 드러낸다. 이는 해석이다.
 
-타이밍도 엔비디아에 최악이다. 엔비디아 이사회는 11월 12일 사임했던 젠슨 황을 22일(공시 23일) 도널드 트럼프 대통령과 미국 정부 고위층의 보증을 근거로 CEO에 전격 복귀시키며 독립이사 중심의 국가안보·수출통제위원회 신설과 최고준법책임자(CCO) 도입을 약속했다([엔비디아 SEC 공시](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm), [이전 기사](https://now.zeta4.net/a/2026-11-09-nvidia-huang-probe-korea-gpu-dependence)). 그러나 바로 그날(23일 시행, 25일 연방관보 게재) 미국 상무부 산업안보국(BIS)은 메가스피드 싱가포르 본사(Megaspeed International Pte. Ltd.)와 말레이시아·태국 계열사, 스위프트데이터, 에이펙스 엔터프라이즈 등 동남아 7개 법인을 '첨단 연산 품목의 비인가 최종 사용자 전용 위험'을 이유로 거래제한 명단(Entity List)에 올렸고, 원칙적 거부(presumption of denial) 심사를 적용했다([미국 연방관보 91 FR 76148](https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list), [알자지라](https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list)). 기존 선적분 경과조치(Savings Clause)는 12월 23일 종료된다([미국 연방관보 91 FR 76148](https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list)). 백악관이 황 CEO 복귀에 정치적 보증을 선 지 나흘 만에, 의회 증언을 불과 나흘 앞두고 상하이 GB300의 실물이 터져 나온 셈이다.
+타이밍도 엔비디아에 최악이다. 엔비디아 이사회는 11월 12일 사임했던 젠슨 황을 22일(공시 23일) 도널드 트럼프 대통령과 미국 정부 고위층의 보증을 근거로 CEO에 전격 복귀시키며 독립이사 중심의 국가안보·수출통제위원회 신설과 최고준법책임자(CCO) 도입을 약속했다([엔비디아 SEC 공시](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm), [이전 기사](https://now.zeta4.net/a/2026-11-09-nvidia-huang-probe-korea-gpu-dependence)). 그러나 바로 그날(23일 시행, 25일 연방관보 게재) 미국 상무부 산업안보국(BIS)은 메가스피드 싱가포르 본사(Megaspeed International Pte. Ltd.)와 말레이시아·태국 계열사, 스위프트데이터, 에이펙스 엔터프라이즈 등 동남아 7개 법인을 '첨단 연산 품목의 비인가 최종 사용자 전용 위험'을 이유로 거래제한 명단(Entity List)에 올렸고, 원칙적 거부(presumption of denial) 심사를 적용했다([미국 연방관보 91 FR 76148](https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list), [알자지라](https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list)). 기존 선적분 경과조치(Savings Clause)는 별도 연장이나 예외 고시 없이 12월 23일 종료됐으며, BIS는 오히려 그 하루 전인 12월 22일(18일 시행) 연방관보에 **47개 법인 추가 및 기존 3개 항목 수정 규칙(91 FR 84485)**을 게재해 제재망을 대폭 넓혔다([미국 연방관보 91 FR 76148](https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list), [미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 이 후속 규칙에는 메가스피드 말레이시아 법인명 정정(Megaspeed International Sdn. Bhd.)과 MSFusion·스위프트데이터 주소 보완, 그리고 인도네시아 계열사(**Pt Megaspeed International Indonesia**) 신규 등재까지 포함됐다([미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 백악관이 황 CEO 복귀에 정치적 보증을 선 지 한 달도 안 돼 상하이 블랙웰 파문은 개별 기업 제재를 넘어 글로벌 유통망 일괄 봉쇄로 번졌다.
 
 ## 국경 통제에서 '위치 핑'과 '연산 KYC'로: 워싱턴의 이중 압박
 
@@ -97,7 +97,7 @@ flowchart LR
 
 ## 한국에 남는 청구서: 동맹국 예외는 끝나고, 데이터센터와 HBM 양쪽이 감사대에 오른다
 
-한국의 시각에서 상하이 GB300 사건이 남기는 가장 뼈아픈 사실은 **서류 위에 등장한 제3국이 동남아만이 아니라는 점**이다. 지금까지 국내 업계와 정부는 BIS가 11월 16일 원격 접근 규칙에서 국가 단위 허가 대상으로 지정한 5개국(말레이시아·싱가포르·태국·인도네시아·브라질)에 한국이 빠졌다는 점에 안도해 왔다([BIS 규칙 원문](https://www.bis.gov/media/documents/rin-0694-ak50.pdf), [이전 기사](https://now.zeta4.net/a/2026-11-18-us-remote-access-rule-compute-kyc-korea)). 그러나 이번 블룸버그·차이신 추적에서 드러난 GB300 랙의 조립처는 미국의 핵심 반도체 파트너인 대만의 기가바이트였고, GB200과 H200을 보유한 상하이커잔의 지분 83.3%를 간접 지배한 회사는 미국의 최우방 동맹국인 일본 도쿄 소재 넥스파워였다([연합뉴스](https://www.yna.co.kr/view/AKR20261128002400072), [코리아중앙데일리](https://www.koreajoongangdaily.com/business/nvidias-blackwell-chips-found-at-china-data-center-linked-to-alice-huang/12995289)).
+한국의 시각에서 상하이 GB300 사건이 남기는 가장 뼈아픈 사실은 **서류 위에 등장한 제3국이 동남아만이 아니라는 점**이다. 지금까지 국내 업계와 정부는 BIS가 11월 16일 원격 접근 규칙에서 국가 단위 허가 대상으로 지정한 5개국(말레이시아·싱가포르·태국·인도네시아·브라질)에 한국이 빠졌다는 점에 안도해 왔다([BIS 규칙 원문](https://www.bis.gov/media/documents/rin-0694-ak50.pdf), [이전 기사](https://now.zeta4.net/a/2026-11-18-us-remote-access-rule-compute-kyc-korea)). 그러나 이번 블룸버그·차이신 추적에서 드러난 GB300 랙의 조립처는 미국의 핵심 반도체 파트너인 대만의 기가바이트였고, GB200과 H200을 보유한 상하이커잔의 지분 83.3%를 간접 지배한 회사는 미국의 최우방 동맹국인 일본 도쿄 소재 넥스파워였다([연합뉴스](https://www.yna.co.kr/view/AKR20261128002400072), [코리아중앙데일리](https://www.koreajoongangdaily.com/business/nvidias-blackwell-chips-found-at-china-data-center-linked-to-alice-huang/12995289)). 그리고 이 글이 경고했던 '동맹국 예외 종료'는 불과 한 달 만에 **한국 소재 법인의 BIS 거래제한 명단 직접 등재**로 현실이 됐다. 12월 22일 게재(18일 시행)된 BIS 최종규칙(**91 FR 84485**)은 메가스피드 인도네시아 법인(Pt Megaspeed International Indonesia)과 대만 12곳(Ubitus Taiwan Limited 등)·일본 3곳(Ubitus KK 등)뿐 아니라 **서울 용산구 선인상가 4층에 주소를 둔 한국 법인 `Mind SJ Corporation`(별칭 Mind PC·YK Business·YKBH)**을 중국의 초지능(SI) 연구개발용 첨단 연산 품목 우회 반입 위험 및 최종용도 점검(end-use check) 회피 사유로 거래제한 명단에 올리고 해외직접생산품규칙(FDPR·각주 4)과 원칙적 거부 심사를 적용했다([미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 신규 47개사 제재의 선적 경과조치는 2027년 1월 19일 종료된다([미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 원격접근 규칙의 5개국 명단에 한국이 빠졌다고 안심할 단계는 이미 지났다. 이는 해석이다.
 
 이 글은 이 지점이 한국 산업에 두 방향의 압박을 만든다고 본다. **첫째, 한국 하이퍼스케일 데이터센터와 26만 장 GPU 도입 계획이다.** BIS 원격 접근 규칙(§744.24)은 목적지를 가리지 않고 중국 등 우려국 최종 모회사 기업에 총 처리 성능(TPP) 1,200만 이상 연산을 제공하면 수출 허가를 요구하며, 데이터센터가 고객 확인 자료를 못 내면 칩 공급자가 위반을 안 것으로 추정한다([BIS 규칙 원문](https://www.bis.gov/media/documents/rin-0694-ak50.pdf)). 동맹국 OEM과 법인을 거친 우회가 드러난 이상, 내년 2월 17일 90일 허가 유예 종료에 맞춰 엔비디아·미 당국·글로벌 은행의 고객 실사 요구는 한국 데이터센터에도 한층 촘촘하게 내려온다. 칩보안법의 위치 핑이나 사전 접속 허가 검증까지 입법되면 네이버클라우드·SK텔레콤·KT·삼성·현대차와 국가AI컴퓨팅센터의 GPU 클러스터는 반입 이후에도 미국 측 텔레메트리와 라이선스 검증 체계 아래 놓인다. 이는 해석이다.
 
@@ -119,14 +119,17 @@ flowchart LR
 - 상하이 GB300 사건이 제3국 유통망의 정상화를 드러낸다는 진단, 칩 위치 추적·연산 KYC로의 비가역적 전환 전망, 그리고 한국 데이터센터·HBM 공급망의 감사 부담과 대응 과제는 이 글의 해석과 판단이다.
 - (갱신) 12월 1일(미국 시각) 황 CEO의 하원 비공개 인터뷰 전체 녹취록은 주중 공개 예정으로 한국 시각 12월 3일 오전 현재 공개되지 않았다. 따라서 비공개 신문 안에서 상하이 GB300 담보 보도나 칩보안법 위치 핑 조항이 구체적으로 어떻게 문답됐는지는 녹취록 원문과 3일(미국 시각) 상원 공개 청문회에서 추가로 확인해야 한다. 2일 테터 법무책임자 인터뷰 결과도 아직 공개되지 않았다.
 - (갱신) 12월 4일 하원 외교위·중국특위가 황 CEO 비공개 인터뷰 편집본 녹취록 전문을 공개했고 3일 상원 공개 청문회에서는 상하이 데이터센터 블랙웰 72개 유입 보도와 칩 위치 감시 기술('플릿 인텔리전스')이 직접 문답됐다. 다만 팀 테터 법무책임자 인터뷰는 2일 하원 외교위 5대 요약만 공개돼 전체 녹취록은 확인하지 못했으며, 엔비디아 '플릿 인텔리전스'의 기술 명세·폐쇄망 예외 조건과 상하이 GB300 자체의 구체적 경유지 조사 결과는 아직 공개되지 않았다.
+- (갱신) 12월 23일 기준 BIS의 91 FR 76148(메가스피드 계열 7개사) 경과조치에 대한 별도 연장 고시는 연방관보에 게재되지 않았으며, 12월 22일 게재된 후속 규칙(91 FR 84485)으로 한국 법인 Mind SJ Corporation과 메가스피드 인도네시아 등 47개사가 추가 지정된 사실은 연방관보 원문으로 직접 확인했다. 다만 Mind SJ Corporation이 취급한 구체적 칩 모델·물량과 국내 수사·통관 당국의 후속 조사 여부는 공개되지 않아 확인하지 못했다.
 
 ## 갱신 기록
 
 - 2026-12-03: 12월 1일(미국 시각) 젠슨 황 CEO 하원 외교·중국특위 12시간 비공개 선서 인터뷰 결과(칩 밀반입 사실상 인정·2025년 발언 후퇴·규제 법안 반대 완화·캉웨이 부인·테터 지목), 2일 테터 법무책임자 하원 출석, 상원 은행위 러트닉 장관 소환장 발부 발표 반영. 12월 3일 확인 일정을 12월 4일(상원 공개 청문회 및 하원 녹취록 공개)로 조정
 - 2026-12-06: 2일 하원 외교위 테터 인터뷰 요약(블랙웰 50개 위치 미확인 기준·OEM 판매 차단 미통보 시인), 3일 상원 은행위 공개 청문회(상하이 블랙웰 72개 추궁·황 칩 밀반입 공개 인정·자체 위치 검증 기술 '플릿 인텔리전스' 부과 시인·러트닉 불출석 시 소환장 사전 승인), 4일 하원 황 인터뷰 녹취록 전문 공개 반영. 12월 4일 확인 일정 제거
+- 2026-12-23: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치 12월 23일 연장 없이 종료 확인 및 12월 22일 게재(18일 시행) BIS 47개사 추가·3개사 수정 규칙(91 FR 84485 — 메가스피드 인도네시아·한국 Mind SJ Corporation·일본 3곳·대만 12곳 포함, 경과조치 2027년 1월 19일 종료) 반영. 12월 23일 체크포인트 제거 및 2027년 1월 19일 체크포인트 추가
 
 ## 출처
 
+- [Additions and Revisions to the Entity List (91 FR 84485, Doc. 2026-26009) — 미국 연방관보 (2026-12-22 게재, 12-18 시행)](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
 - [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview — 하원 외교위 (2026-12-04)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
 - [Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee — 하원 외교위 (2026-12-02)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)
 - [Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee — TechPolicy.Press (2026-12-03)](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/)
