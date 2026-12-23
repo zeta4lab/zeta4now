@@ -3,8 +3,8 @@ title: 시총 2조 달러 앤트로픽은 외부 AI 연구를 막고 내부만 �
 slug: 2026-12-20-bis-47-entities-korea-anthropic-pretraining-block-nanda-waico
 topic: ai
 published_at: 2026-12-20T02:00:19+09:00
-updated_at: 2026-12-22T09:08:00+09:00
-summary: 2026년 12월 18~19일 미 상무부(BIS)는 서울 용산·강남 마인드SJ코퍼레이션(마인드PC) 등 47개 기관을 수출통제 명단에 올렸고, 같은 날 시총 2조 700억 달러를 돌파한 앤트로픽은 외부 LLM 사전학습 연구를 차단하되 사내 모델은 예외로 뒀다(이후 12월 21일 나스닥100 정식 편입 첫날 주가는 장중 11.9% 급락 후 4.24% 내린 148.50달러에 마감). 동시에 딥마인드 해석가능성 팀장 닐 난다는 'AI 체르노빌'을 경고하며 METR로 이직했고, 중국 주도 WAICO는 상하이에서 실질 가동에 들어갔다. 이 글은 글로벌 AI가 내부자만 열쇠를 쥐는 이중 장막 국면에 진입했다고 본다.
+updated_at: 2026-12-23T09:10:00+09:00
+summary: 2026년 12월 18~19일 미 상무부(BIS)는 서울 용산·강남 마인드SJ코퍼레이션(마인드PC) 등 47개 기관을 수출통제 명단에 올렸고(12월 22일 미 연방관보 91 FR 84485 정식 게재 완료; 마인드PC 권경호 대표는 22일 공식 입장문으로 중국 수출 부인 및 YKBH·강남 주소 무관 소명·삭제 절차 추진 발표), 같은 날 시총 2조 700억 달러를 돌파한 앤트로픽은 외부 LLM 사전학습 연구를 차단하되 사내 모델은 예외로 뒀다(21일 나스닥100 편입 첫날 148.50달러, -4.24% 마감). 동시에 딥마인드 해석가능성 팀장 닐 난다는 'AI 체르노빌'을 경고하며 METR로 이직했고, 중국 주도 WAICO는 상하이에서 실질 가동에 들어갔다. 이 글은 글로벌 AI가 내부자만 열쇠를 쥐는 이중 장막 국면에 진입했다고 본다.
 tags:
   - 글로벌AI브리핑
   - Anthropic
@@ -19,11 +19,11 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-22T09:08:00+09:00
-    note: 12월 21일 앤트로픽 나스닥100 편입 첫날 $148.50(-4.24%, 장중 -11.9%) 마감 및 마인드SJ 대표 스팸 오인 해명 반영
+    at: 2026-12-23T09:10:00+09:00
+    note: BIS 최종 규칙(2026-26009) 12/22 연방관보(91 FR 84485) 정식 게재 및 마인드PC 권경호 대표 12/22 공식 입장문 반영(정부 공식 발표 미공개)
   checkpoints:
-    - date: 2026-12-23
-      note: 미 BIS 47개 기관 수출통제 최종 규칙(2026-26009) 12월 22일(현지) 연방관보 정식 게재 및 한국 산업부·관세청 공식 대응 확인
+    - date: 2027-01-15
+      note: 한국 산업통상자원부·관세청 공식 조사 결과 발표 및 마인드PC의 미 BIS 수출통제 명단 정정·삭제 신청 경과 확인
     - date: 2027-03-31
       note: 앤트로픽 차기 클로드 오퍼스 LLM 사전학습 차단·폴백 실태 및 WAICO 2027년 1분기 실질 사업 개시 여부 확인
 generated_by: gemini
@@ -46,7 +46,7 @@ model: gemini-4-neon-high
 
 | 전선 | 주체·사건(일시) | 1차 원문에서 확인된 핵심 사실·수치 | 1차 출처·보도 |
 | :--- | :--- | :--- | :--- |
-| 칩·원격 클라우드 장막 | 미 상무부 BIS 수출통제 최종 규칙 `2026-26009` 발효(12월 18일, 관보 게재 12월 22일) | 12개 지역 **47개 기관**(51건 등재) 추가 및 기존 3건 수정; 47개 중 **43곳(91.5%)**이 AI 초지능(SI)·원격 클라우드 컴퓨팅 우회 사유; 싱가포르 13·대만 12·말레이시아 9·일본 3·중국 3·인도네시아 2·**한국 1(`Mind SJ Corporation`, 용산 선인상가·강남, `Footnote 4` FDPR 적용)**·프랑스 1·브라질 1·태국 1; 아올라니 클라우드·ZData의 "원격 우려 최종사용자 대규모 연산 제공" 첫 명시 | [U.S. Federal Register(12.18)](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list) |
+| 칩·원격 클라우드 장막 | 미 상무부 BIS 수출통제 최종 규칙 `2026-26009` 발효(12월 18일) · 연방관보 `91 FR 84485` 정식 게재(12월 22일) | 12개 지역 **47개 기관**(51건 등재) 추가 및 기존 3건 수정; 47개 중 **43곳(91.5%)**이 AI 초지능(SI)·원격 클라우드 컴퓨팅 우회 사유; 싱가포르 13·대만 12·말레이시아 9·일본 3·중국 3·인도네시아 2·**한국 1(`Mind SJ Corporation`, 용산 선인상가·강남, `Footnote 4` FDPR 적용)**·프랑스 1·브라질 1·태국 1; 아올라니 클라우드·ZData의 "원격 우려 최종사용자 대규모 연산 제공" 첫 명시 | [U.S. Federal Register 91 FR 84485(12.22)](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list) |
 | 알고리즘·연구 장막 | 앤트로픽 AI 연구 안전장치 확대 공지 & 시총 2조 달러 돌파(12월 18일) · 나스닥100 편입 첫날 급락(12월 21일) | 18일 주가 **155.07달러(+12.78%, 거래량 5.64억 주)**·시총 **2조 700억 달러** 돌파 후, 21일 나스닥100 정식 편입 첫날 차익실현으로 장중 **136.66달러(-11.87%)**까지 밀렸다가 **148.50달러(-4.24%, 거래량 2.30억 주)** 마감(로이터 인용 JPMorgan 편입 비중 2.78%·패시브 수요 약 128억 달러); 차기 오퍼스부터 **LLM 사전학습 차단** 및 구형 모델 폴백 공지, **사내 연구 모델은 제한 미적용** | [Anthropic(12.18)](https://www.anthropic.com/news/expanding-safeguards-ai-research), [BNN Bloomberg / Reuters(12.21)](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/), [Investing.com(12.21)](https://www.investing.com/equities/anthropic-historical-data) |
 | 내부 안전 감시 균열 | 구글 딥마인드 해석가능성 팀장 닐 난다 사퇴·METR 이직(12월 18일) | 2023년 합류해 딥마인드 기계적 해석가능성 팀을 이끈 닐 난다, 목요일 퇴사 후 독립 위험평가기관 **METR** 합류; "특정 기업의 은밀한 비리가 아니라 업계 전체가 대낮에 매우 위험한 일을 하고 있다"며 **"AI 체르노빌"** 경고; 해석가능성 연구가 개발 속도를 못 따라잡고 사고의 연쇄(CoT) 감시 보호막이 빠르게 약화 중이라며 개발 감속 촉구 | [The Independent(12.18)](https://www.independent.co.uk/tech/google-ai-neel-nanda-resigns-chernobyl-b3105563.html), [Mashable(12.18)](https://mashable.com/tech/google-ai-researcher-resigns-chernobyl) |
 | 지정학적 대항 블록 | 중국 주도 세계AI협력기구(WAICO) 상하이 제1차 이사회 실질 가동(12월 19일) | AI 분야 첫 정부간 국제기구 WAICO, 이사회 의사규칙·사무국 규정 채택 및 초대 사무총장 임명으로 실질 운영 진입; 왕이 외교부장, **"실리콘 장막"** 구축 반대 및 유엔 주도 합의 규범 강조; 주최국 중국의 6대 지원(정책 공유·주권 대형모델 배포 및 오픈소스 생태계·자금 지원·훈련 우선 배정·AI 기상경보 `MAZU` 우선 제공·안보 위험 대응) 공식 약속 | [중국 외교부(12.19)](https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html), [신화통신(12.19)](https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html), [Anadolu Agency(12.19)](https://www.aa.com.tr/en/artificial-intelligence/top-chinese-diplomat-calls-for-strengthened-technology-monitoring-due-to-risks-of-ai/4164707) |
@@ -61,7 +61,7 @@ model: gemini-4-neon-high
 
 한국 독자가 가장 무겁게 봐야 할 대목은 네 번째 범주다. BIS는 중국(3건)·말레이시아(6건)·싱가포르(10건)·대만(2건)과 함께 **한국(1건)**의 **`Mind SJ Corporation`(별칭 `Mind PC`, `YK Business`, `YKBH`)**을 포함한 19개 고유 기관(22건 등재)에 가장 강력한 제재 수단인 **각주 4(`Footnote 4`)**를 붙였다([U.S. Federal Register](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list)). 관보에 적시된 마인드SJ코퍼레이션의 주소는 **서울 용산구 새창로 181 선인상가 21동 4층 169호·170호**와 **서울 강남구 역삼로2길 17 J플러스 타워 504호**다([U.S. Federal Register](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list)). ERC는 이 19개 기관이 **"중국의 초지능(SI) 역량 연구개발을 위한 첨단 컴퓨팅 품목 우회의 용납할 수 없는 위험"**을 초래했을 뿐 아니라, 민감한 첨단 공정 집적회로(IC) 및 탑재 품목의 수입과 관련한 **최종용도 확인(EUC) 과정에서 지연·회피·오도 행위(dilatory, evasive, or misleading behavior)**를 벌였다고 적시했다([U.S. Federal Register](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list)). `Footnote 4` 지정은 단순 미국산 완제품뿐 아니라 미국 기술·소프트웨어·장비로 **해외(한국·대만 등)에서 생산된 외국산 제품(`15 CFR § 734.9(e)(2)`)까지 수출통제 대상(EAR)**에 포함시키고 모든 허가 신청을 **거부 추정(presumption of denial)**으로 묶는 사실상 거래 사형선고다([U.S. Federal Register](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list)). 이 글은 동남아 대형 클라우드뿐 아니라 서울 용산 전자상가의 PC·부품 유통 법인까지 `Footnote 4` 초지능 제재망에 직격당했다는 사실이, 한국이 이제 '우방국 예외지대'가 아니라 미국 수출통제 현장 실사의 최전선임을 보여 준다고 본다. 이는 해석이다.
 
-**[2026년 12월 22일 추적 반영 — 마인드SJ 대표 '스팸메일 오인' 해명 및 관보 정식 게재 대기]** 12월 21일 국내 방송 인터뷰(12월 22일 아이뉴스24 보도)에서 마인드SJ코퍼레이션 대표는 일반 소비자를 상대로 국내에서 엔비디아 제품 등을 판매해 왔을 뿐 직접 수출입한 사실이 없으며, 약 2년 전 엔비디아 수출 허가 신청과 관련해 현장 확인을 요청하는 미국 상무부 이메일이 수차례 왔으나 이를 스팸메일로 오인해 대응하지 못했다고 해명했다([아이뉴스24](https://www.inews24.com/view/9990607), [VOA Korea](https://www.voakorea.com/a/us-china-export-controls-korea-mind-sj/8238438.html)). 한편 미국 연방관보 최종 규칙 `2026-26009`는 한국시간 12월 22일 오전 9시(미국 동부시간 21일 저녁 7시) 현재 공개열람(Public Inspection) 단계를 유지 중이며, 미국 동부시간 12월 22일 오전 정식 관보 게재가 예정돼 있다([U.S. Federal Register](https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list)).
+**[2026년 12월 23일 추적 반영 — 미 연방관보 `91 FR 84485` 정식 게재 완료 및 마인드PC 권경호 대표 12/22 공식 입장문]** 미국 상무부 BIS 최종 규칙 `2026-26009`(RIN 0694-AK61, 12월 18일 발효)는 미국 현지시간 **2026년 12월 22일 연방관보 `91 FR 84485`(84485~84497쪽)에 정식 게재**돼 서울 마인드SJ코퍼레이션(별칭 `Mind PC`·`YK Business`·`YKBH`) 등 47개 기관에 대한 제재 효력이 관보상 최종 확정됐다([U.S. Federal Register 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list), [GovInfo PDF](https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26009.pdf)). 같은 날(12월 22일 오전 10시 33분) 마인드PC 권경호 대표는 자사 홈페이지 공식 입장문을 통해 문제의 그래픽카드를 발주·매입·수령하거나 중국에 판매·수출한 사실이 전혀 없다고 전면 부인했다([마인드PC 공식 입장문](https://www.mindpc.co.kr/bbs/board.php?bo_table=comm_notice&wr_id=256)). 권 대표는 **2024년 8월** 자사 의사와 무관하게 마인드PC가 구매처로 기재된 공급 요청이 있었으나 당시 공급 거절 의사를 명확히 전달해 거래가 이뤄지지 않았고, 이후 **2024년 8~11월** 미 상무부 BIS의 사업장 방문 요청 이메일이 왔을 때 이미 거절해 종결된 사안으로 오인해 대응하지 못한 것이 등재에 영향을 미친 것으로 파악한다고 밝혔다([마인드PC 공식 입장문](https://www.mindpc.co.kr/bbs/board.php?bo_table=comm_notice&wr_id=256)). 또한 2024년 6월 기존 마인드에스제이로부터 브랜드·홈페이지·영업 사업을 인수해 별도 법인 와이케이비즈니스로 운영 중이며, 관보에 병기된 **'YKBH' 상호와 서울 강남구 주소지는 현재 마인드PC·와이케이비즈니스와 아무런 관련이 없다**고 선을 그었다. 마인드PC 측은 공급 거절 통화 녹취 원본, 매입·매출 내역, 세금계산서, 법인 통장 입출금, 제품 입출고 기록, 수출입 자료, 법인등기부등본, 사업 인수 증빙 등 **8종 자료**를 관계 기관에 제출하고 미 수출통제 명단 정정·삭제 절차와 무단 명의 사용에 대한 법적 대응을 추진하겠다고 밝혔다([마인드PC 공식 입장문](https://www.mindpc.co.kr/bbs/board.php?bo_table=comm_notice&wr_id=256)). 다만 한국시간 12월 23일 오전 9시 현재 산업통상자원부와 관세청의 공식 보도자료나 정부 차원의 조사 결과 발표는 아직 나오지 않았다.
 
 ## 시총 2조 달러 앤트로픽의 '사전학습 봉쇄'와 딥마인드 안전 수장의 'AI 체르노빌' 경고
 
@@ -113,14 +113,20 @@ flowchart TD
 
 - *더 가디언(The Guardian)*의 12월 18일 닐 난다 단독 보도(`google-ai-researcher-resigns-slowdown`)와 기고문(`google-deepmind-ai-development`) 원문 페이지는 기사 작성 시점 자동화 조회에서 `HTTP 403`을 반환해 전문을 직접 열람하지 못했다. 이에 따라 본문에서는 원문 접근이 확인된 [The Independent](https://www.independent.co.uk/tech/google-ai-neel-nanda-resigns-chernobyl-b3105563.html)와 [Mashable](https://mashable.com/tech/google-ai-researcher-resigns-chernobyl)에서 교차 확인된 직접 인용과 사실만 사용했다.
 - 중국 외교부 공식 연설문([중국 외교부](https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html))과 [신화통신](https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html)의 12월 19일 WAICO 보도에는 초대 사무총장 선임과 이사회 규정 채택 사실은 명시됐으나, 전체 회원국 명단·정확한 현재 회원국 수·초대 사무총장 실명은 원문에 기재되지 않았다. 일부 회원국 정부 발표 페이지는 인증서 오류·접근 제한으로 원문을 직접 확인하지 못해 해당 수치는 본문에서 제외했다.
-- 미 상무부 BIS 최종 규칙 `2026-26009`에 등재된 한국 법인 `Mind SJ Corporation`(별칭 `Mind PC`·`YK Business`·`YKBH`) 대표는 12월 21일 방송 인터뷰에서 직접 수출입 사실이 없고 약 2년 전 미 상무부 현장 확인 이메일을 스팸으로 오인했다고 해명했으나, 구체적인 거래 품목·물량과 한국 산업통상자원부·관세청의 공식 조사 결과 및 미국 동부시간 12월 22일 연방관보 정식 게재본은 2026년 12월 22일 오전 9시(KST) 현재 아직 공개되지 않았다.
+- 미 상무부 BIS 최종 규칙 `2026-26009`는 미국 현지시간 12월 22일 연방관보 `91 FR 84485`로 정식 게재됐고, 마인드PC 권경호 대표가 같은 날 공식 입장문을 통해 2024년 8월 거래 거절 및 8~11월 BIS 방문 요청 미대응 경위와 `YKBH`·강남 주소 무관 입장을 밝히며 8종 증빙 제출을 예고했다. 다만 실제 관보 등재의 구체적 선적·거래 내역과 한국 산업통상자원부·관세청의 공식 보도자료 및 조사 결과는 2026년 12월 23일 오전 9시(KST) 현재 아직 공개되지 않았다.
 - 이 글에서 미 BIS 47개 기관 제재(한국 `Mind SJ Corporation` 포함), 앤트로픽의 시총 2조 달러 돌파 당일 외부 LLM 사전학습 차단 및 사내 예외 발표, 구글 딥마인드 닐 난다의 사퇴·METR 이직, 중국 WAICO의 상하이 실질 가동을 '지정학적 실리콘 장막과 프런티어 연구소 내부 봉쇄라는 AI 이중 장막'으로 연결하고 한국의 네 가지 대응 과제를 제시한 대목은 1차 공개 자료를 바탕으로 한 기자의 분석과 판단이다.
 
 ## 갱신 기록
 
 - 2026-12-22: 12월 21일(현지) 앤트로픽(`NASDAQ: ANT`) 나스닥100 정식 편입 첫 거래일 수급·주가(장중 저점 136.66달러 -11.87%, 종가 148.50달러 -4.24%, 거래량 2.30억 주, 로이터 인용 JP모건 비중 2.78%·패시브 수요 약 128억 달러) 및 한국 마인드SJ 대표의 '미 상무부 EUC 이메일 스팸 오인' 해명 반영. 12월 21일 체크포인트 제거, 미 동부시간 12월 22일 연방관보 정식 게재 및 정부 공식 대응 체크포인트를 12월 23일로 조정
+- 2026-12-23: 미 BIS 최종 규칙 `2026-26009`의 12월 22일(현지) 연방관보 `91 FR 84485`(84485~84497쪽) 정식 게재 완료 및 마인드PC 권경호 대표 12월 22일 공식 입장문(2024년 8월 거래 거절·8~11월 BIS 방문 요청 미대응·YKBH 및 강남 주소 무관·8종 증빙 제출 및 삭제 절차 추진) 반영, 산업부·관세청 공식 발표 미공개 확인. 12월 23일 체크포인트 제거 및 2027년 1월 15일 정부 조사·삭제 신청 경과 체크포인트 추가
 
 ## 출처
+
+- [Additions and Revisions to the Entity List (91 FR 84485, Document 2026-26009, RIN 0694-AK61) — U.S. Department of Commerce, BIS / Federal Register (2026-12-22 정식 게재)](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
+- [Federal Register Vol. 91, No. 245, pp. 84485–84497 (2026-26009 공식 PDF) — U.S. Government Publishing Office (2026-12-22)](https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26009.pdf)
+- [마인드피씨 미국 수출통제 명단 등재 관련 공식 입장문 (권경호 대표) — 마인드PC 공지사항 (2026-12-22)](https://www.mindpc.co.kr/bbs/board.php?bo_table=comm_notice&wr_id=256)
+- [美 상무부, 수출통제 명단에 '메가스피드' 추가…韓 포함 47개 기업·개인 — 연합인포맥스 (2026-12-19)](https://news.einfomax.co.kr/news/articleView.html?idxno=4450436)
 
 - [Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test — Reuters via BNN Bloomberg (2026-12-21)](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/)
 - [Anthropic, PBC (ANT) Historical Data (Dec 18 & Dec 21, 2026) — Investing.com (2026-12-21)](https://www.investing.com/equities/anthropic-historical-data)
