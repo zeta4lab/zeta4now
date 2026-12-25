@@ -12,15 +12,15 @@ tags:
 summary: 메타가 9월 Connect 2026에서 레이밴 메타 3세대와 카메라 없는 오디오 안경을 내놓았고, 3세대는 10월 12일 국내에서도 74만 원부터 판매를 시작했다. 2021년 첫 모델부터 세대별 변화와 장단점을 정리하고, 이 기기가 맞는 사람과 기다려도 되는 사람을 나눠 봤다.
 generated_by: claude
 model: claude-opus-5-5
-updated_at: 2026-12-15T22:26:00+09:00
+updated_at: 2026-12-25T09:05:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-27T08:51:00+09:00
-    note: 11월 26일 암스테르담 지방법원 가처분 심리(원고·메타·에실로룩소티카 주장)와 12월 24일 판결 선고 일정 반영
+    at: 2026-12-25T09:05:00+09:00
+    note: 12월 24일 암스테르담 지방법원, 메타 카메라 안경 네덜란드 판매·AI 학습 즉시 금지 가처분 인용(1월 18일부터 일 10만 유로) 및 메타 항소 예고 반영
   checkpoints:
-    - date: 2026-12-24
-      note: 암스테르담 지방법원 가처분 판결 선고(오전 10시). 판매 금지 또는 설정 변경 명령 여부
+    - date: 2027-01-18
+      note: 암스테르담 지방법원 메타 카메라 안경 판매·AI 학습 금지 가처분 이행강제금(일 10만 유로) 발효 및 메타 항소 진행 확인
 ---
 
 # 메타 AI 안경 5년…세대별로 무엇이 달라졌고 누구에게 필요한가
@@ -37,7 +37,7 @@ Connect 2026의 발표는 '선택지 확대'로 요약된다. 레이밴 메타 3
 
 시장은 메타가 사실상 독주하고 있다. 카운터포인트리서치에 따르면 2026년 상반기 AI 안경 출하량은 1년 전보다 263% 늘었고, 디스플레이 없는 AI 안경 시장에서 메타 점유율은 94%였다([9to5Mac](https://9to5mac.com/2026/09/21/report-ai-glasses-shipments-surged-263-in-h1-2026-as-apple-prepares-to-enter-the-market/)). 생산을 맡은 에실로룩소티카는 2분기 AI 안경 매출이 전년 대비 거의 두 배가 됐다고 밝혔다([Investing.com](https://www.investing.com/news/transcripts/earnings-call-transcript-essilorluxottica-posts-solid-h1-2026-growth-93CH-4817816)). 삼성·구글은 젠틀몬스터·와비파커와 만든 안드로이드 XR 안경 4종을 "올가을" 출시한다고 밝혔지만 가격은 공개하지 않았다([Road to VR](https://roadtovr.com/samsung-google-smart-glasses-designs-gentle-monster-warby-parker-release/)).
 
-사생활 논란은 오히려 커졌다. 네덜란드 안경 체인 한스 안데르스는 10월 초 네덜란드·벨기에에서 메타 안경 판매를 무기한 중단했다. 네덜란드 소비자연맹은 촬영 표시등(LED)을 스티커로 가린 채 촬영할 수 있었다며 메타에 10월 13일을 기한으로 이행 최고장을 보냈다([VRT](https://www.vrt.be/vrtnws/nl/2026/10/02/hans-anders-schort-verkoop-van-meta-camerabril-op-ook-in-belgie/)). 메타는 최신 모델은 LED를 가리면 카메라가 꺼진다고 설명한다. 기한인 10월 13일 메타는 네덜란드에서 판매를 중단하지 않겠다고 밝혔다. 안경 사업을 맡은 알렉스 하이멜은 기자간담회에서 이 논란을 카메라 달린 스마트폰이 처음 나왔을 때에 비유했다. 오프리미츠와 더파이어월 두 재단은 가처분 소송(kort geding)을 내기로 했고, 소비자연맹은 법적 조치를 검토한다고 했다([iBestuur](https://ibestuur.nl/data-en-ai/ethiek/meta-weigert-camerabrillen-uit-verkoop-te-halen)). 두 재단은 13일 오후 법원에 가처분 심리 기일을 신청했고, 몰래 촬영할 수 있는 한 안경을 시장에서 빼라고 요구한다([Villamedia](https://www.villamedia.nl/artikel/consumentenbond-offlimits-en-the-firewall-stappen-naar-rechter-om-meta-bril)). 소비자연맹도 15일 메타를 상대로 소송을 낸다고 밝혔고, 심리는 11월 26일 암스테르담 지방법원에서 열린다([Consumentenbond](https://www.consumentenbond.nl/nieuws/2026/consumentenbond-start-rechtszaak-tegen-meta-om-camerabril)). 소비자연맹은 메타가 판결 뒤 2주 안에 안경과 기본 설정을 고치고 촬영물을 AI 학습에 쓰지 말라고 요구한다. 메타가 법에 맞출 수 없다고 하면 판매 금지를 청구하되, 의료상 필요한 경우는 예외로 해 달라고 했다([MIXED](https://mixed-news.com/en/consumentenbond-court-case-meta-camera-glasses-sales-ban/)). 두 사건은 11월 26일 오전 암스테르담 지방법원에서 함께 심리됐다. 원고 측은 메타를 "세계 최대의 사생활 침해자"라고 불렀고, 오프리미츠 변호인은 직접 안경을 써 봤더니 "몰래 엿보는 사람이 된 기분이었지만 아무도 알아보지 못했다", "많은 피해자는 자신이 촬영된 사실조차 모른다"고 했다. 메타는 안경이 몰래 녹화하는 장치로 설계되거나 판매되지 않았고 소수 사용자의 오용까지 책임질 수 없으며, 판매 금지는 판사가 아니라 정치권과 감독기관이 정할 일이고 가처분이 아니라 본안 소송에서 다룰 사안이라고 맞섰다. 안경 데이터로 AI를 학습시킨다는 주장은 부인했다. 에실로룩소티카는 "사용자가 내리는 결정은 안경의 속성이 아니다"라고 했다([TPO](https://tpo.nl/2026/11/26/meta-camerabril-kort-geding-verkoopverbod-amsterdam/), [Adformatie](https://www.adformatie.nl/tech/artificial-intelligence/organisaties-eisen-in-kort-geding-verkoopverbod-meta-bril)). 판결은 12월 24일 오전 10시에 선고된다([The Firewall](https://www.thefirewall.eu/metabril)). 쟁점은 결국 하나로 모인다. 오용을 막을 책임이 쓰는 사람에게 있는가, 오용이 쉬운 설계를 판 회사에 있는가다. 법원이 어느 쪽 손을 들든, 국내에서 같은 안경을 사는 사람에게는 촬영 표시등이 상대에게 보이는지가 여전히 가장 현실적인 확인 사항이다. 이는 해석이다.
+사생활 논란은 오히려 커졌다. 네덜란드 안경 체인 한스 안데르스는 10월 초 네덜란드·벨기에에서 메타 안경 판매를 무기한 중단했다. 네덜란드 소비자연맹은 촬영 표시등(LED)을 스티커로 가린 채 촬영할 수 있었다며 메타에 10월 13일을 기한으로 이행 최고장을 보냈다([VRT](https://www.vrt.be/vrtnws/nl/2026/10/02/hans-anders-schort-verkoop-van-meta-camerabril-op-ook-in-belgie/)). 메타는 최신 모델은 LED를 가리면 카메라가 꺼진다고 설명한다. 기한인 10월 13일 메타는 네덜란드에서 판매를 중단하지 않겠다고 밝혔다. 안경 사업을 맡은 알렉스 하이멜은 기자간담회에서 이 논란을 카메라 달린 스마트폰이 처음 나왔을 때에 비유했다. 오프리미츠와 더파이어월 두 재단은 가처분 소송(kort geding)을 내기로 했고, 소비자연맹은 법적 조치를 검토한다고 했다([iBestuur](https://ibestuur.nl/data-en-ai/ethiek/meta-weigert-camerabrillen-uit-verkoop-te-halen)). 두 재단은 13일 오후 법원에 가처분 심리 기일을 신청했고, 몰래 촬영할 수 있는 한 안경을 시장에서 빼라고 요구한다([Villamedia](https://www.villamedia.nl/artikel/consumentenbond-offlimits-en-the-firewall-stappen-naar-rechter-om-meta-bril)). 소비자연맹도 15일 메타를 상대로 소송을 낸다고 밝혔고, 심리는 11월 26일 암스테르담 지방법원에서 열린다([Consumentenbond](https://www.consumentenbond.nl/nieuws/2026/consumentenbond-start-rechtszaak-tegen-meta-om-camerabril)). 소비자연맹은 메타가 판결 뒤 2주 안에 안경과 기본 설정을 고치고 촬영물을 AI 학습에 쓰지 말라고 요구한다. 메타가 법에 맞출 수 없다고 하면 판매 금지를 청구하되, 의료상 필요한 경우는 예외로 해 달라고 했다([MIXED](https://mixed-news.com/en/consumentenbond-court-case-meta-camera-glasses-sales-ban/)). 두 사건은 11월 26일 오전 암스테르담 지방법원에서 함께 심리됐다. 원고 측은 메타를 "세계 최대의 사생활 침해자"라고 불렀고, 오프리미츠 변호인은 직접 안경을 써 봤더니 "몰래 엿보는 사람이 된 기분이었지만 아무도 알아보지 못했다", "많은 피해자는 자신이 촬영된 사실조차 모른다"고 했다. 메타는 안경이 몰래 녹화하는 장치로 설계되거나 판매되지 않았고 소수 사용자의 오용까지 책임질 수 없으며, 판매 금지는 판사가 아니라 정치권과 감독기관이 정할 일이고 가처분이 아니라 본안 소송에서 다룰 사안이라고 맞섰다. 안경 데이터로 AI를 학습시킨다는 주장은 부인했다. 에실로룩소티카는 "사용자가 내리는 결정은 안경의 속성이 아니다"라고 했다([TPO](https://tpo.nl/2026/11/26/meta-camerabril-kort-geding-verkoopverbod-amsterdam/), [Adformatie](https://www.adformatie.nl/tech/artificial-intelligence/organisaties-eisen-in-kort-geding-verkoopverbod-meta-bril)). 그러나 **2026년 12월 24일 암스테르담 지방법원 가처분 재판부는 원고 측 청구를 받아들여 메타에 네덜란드 내 카메라 안경 판매·제공 즉시 금지와 네덜란드 거주자 촬영물의 AI 학습·처리 금지를 명령했다**(사건번호 `ECLI:NL:RBAMS:2026:12601`·`12602`, [네덜란드 법원(Rechtspraak)](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)). 재판부는 평범한 안경과 구분하기 어려운 외형과 촬영 표시등(LED)의 불충분한 효과가 몰래 촬영 문턱을 낮춰 대규모·구조적 사생활 침해로 이어질 개연성이 충분하며, 모든 일반 안경이 촬영 기기일 수 있다는 인식이 시민이 거리낌 없이 자신답게 행동할 자유(`onbevangenheid`)의 핵심을 훼손한다고 판단했다. 또 개별 사용자에게 책임이 있더라도 충분한 안전장치 없이 제품을 시장에 내놓은 메타에 직접 책임이 있으며, 동의나 적법한 근거 없이 촬영 데이터를 처리·업로드한 것은 EU 개인정보보호법(AVG/GDPR) 위반이라고 못 박았다([네덜란드 법원(Rechtspraak)](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden), [The Firewall](https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)). 메타가 명령을 지키지 않으면 **2027년 1월 18일부터 하루 10만 유로(최대 1,000만 유로)**의 이행강제금(`dwangsom`)이 부과되며, 에실로룩소티카를 상대로 한 청구는 입증 부족으로 기각됐다([네덜란드 법원(Rechtspraak)](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)). 소비자연맹과 오프리미츠 등 원고 측은 사생활 보호의 중대한 승리라며 환영했고, 메타는 판결이 제품과 보호 장치에 대한 잘못된 평가에 근거했다며 **항소**를 예고했다([Consumentenbond](https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak), [The Guardian / AP](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)). 유럽 법원이 '사용자 오용 책임'이라는 메타의 방어 논리를 배척하고 '설계·공급자 책임'을 정면으로 인정한 첫 사법 판단이 나오면서, 국내에서 같은 안경을 사는 사람에게도 촬영 표시등의 실효성과 개인정보보호위원회 기준이 한층 현실적인 확인 사항이 됐다. 이는 해석이다.
 
 ## 세대별 비교
 
@@ -99,8 +99,14 @@ Connect 2026의 발표는 '선택지 확대'로 요약된다. 레이밴 메타 3
 - 2026-10-31: 오프리미츠·더파이어월의 가처분 심리 기일 신청(10월 13일), 소비자연맹 소송 제기(10월 15일)와 11월 26일 암스테르담 지방법원 심리 일정 반영
 - 2026-11-27: 11월 26일 암스테르담 지방법원 가처분 심리 내용과 12월 24일 판결 선고 일정 반영. 11월 26일 확인 일정을 12월 24일로 변경
 - 2026-12-15: 삼성·구글 대 메타 AI 안경 전략 비교 후속 기사 내부 링크 추가
+- 2026-12-25: 12월 24일 암스테르담 지방법원 가처분 판결 결과(네덜란드 내 메타 카메라 안경 판매·AI 학습 즉시 금지, 2027년 1월 18일부터 미이행 시 일 10만 유로·최대 1,000만 유로 이행강제금, 에실로룩소티카 청구 기각, 메타 항소 예고) 반영. 12월 24일 체크포인트 제거 및 2027년 1월 18일 이행·항소 확인 일정 추가
 
 ## 출처
+
+- [Verkoop Meta-bril in Nederland verboden (ECLI:NL:RBAMS:2026:12601·12602) — Rechtbank Amsterdam (2026-12-24)](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)
+- [Offlimits en The Firewall winnen kort geding: rechter verbiedt Meta-bril per direct — The Firewall (2026-12-24)](https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+- [Verbod op camerabril van Meta: Consumentenbond ontzettend blij met uitspraak — Consumentenbond (2026-12-24)](https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak)
+- [Dutch court bans sale of Meta smart glasses over personal privacy concerns — The Guardian / AP (2026-12-24)](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)
 
 - [Meta camerabril kort geding verkoopverbod Amsterdam — TPO (2026-11-26)](https://tpo.nl/2026/11/26/meta-camerabril-kort-geding-verkoopverbod-amsterdam/)
 - [Organisaties eisen in kort geding verkoopverbod Meta-bril — Adformatie (2026-11-26)](https://www.adformatie.nl/tech/artificial-intelligence/organisaties-eisen-in-kort-geding-verkoopverbod-meta-bril)
