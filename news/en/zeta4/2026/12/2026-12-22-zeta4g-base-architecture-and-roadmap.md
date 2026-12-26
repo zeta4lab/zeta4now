@@ -1,21 +1,22 @@
 ---
-title: "Graph, Full-Text, and Vector in One Transaction: Inside Zeta4G's Engine and the HA/GX Verification Roadmap"
+title: "Graph, Full-Text, and Vector Under One Snapshot: Inside Zeta4G Base v1.6.0 Architecture and Release Scope"
 slug: 2026-12-22-zeta4g-base-architecture-and-roadmap
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:05:00+09:00
-summary: "Zeta4G commits property graphs, Tantivy BM25 full-text indexes, HNSW vector indexes, and ontologies atomically inside a single redb transaction. This architectural deep dive explains the strict separation between server, indexer, MCP, and OAuth binaries, breaks down the v1.3.0 package footprint, and maps out the HA and GX editions currently under verification."
+updated_at: 2026-12-26T13:30:00+09:00
+summary: "Zeta4G Base v1.6.0 combines property graphs, OpenCypher over HTTP and Bolt, gRPC administration, shared and per-database ontologies, and derived BM25 full-text and HNSW vector indexes under a single MVCC snapshot. This architectural guide details the decoupled boundary binaries, compares v1.3.0 and v1.6.0 package footprints, clarifies zeta4g-driver 0.2.0's Base 1.5.0 test scope, and defines Base-only public boundaries."
 tags:
   - Zeta4G
   - architecture
   - GraphRAG
-  - redb
-  - Tantivy
+  - OpenCypher
   - HNSW
-  - Raft
-  - Pregel
+  - BM25
+  - MCP
+  - Bolt
 generated_by: gemini
-model: gemini-4-neon
+model: gemini-4-neon-high
 series:
   slug: zeta4g-base-launch
   part: 2
@@ -23,118 +24,130 @@ series:
   in_feed: false
 ---
 
-# Graph, Full-Text, and Vector in One Transaction: Inside Zeta4G's Engine and the HA/GX Verification Roadmap
+# Graph, Full-Text, and Vector Under One Snapshot: Inside Zeta4G Base v1.6.0 Architecture and Release Scope
 
-## The Single-Transaction Engine at a Glance
+## The Zeta4G Base v1.6.0 Architecture at a Glance
 
-Teams building retrieval-augmented generation (RAG) and GraphRAG pipelines frequently hit the same operational snag: state drift across separate databases. When document chunks live in one store, BM25 keyword indexes in a search engine, embeddings in a vector database, and entity relationships in a graph database, every document update or deletion risks leaving those four views out of sync.
+Teams building retrieval-augmented generation (RAG) and GraphRAG pipelines frequently hit state drift across separate stores. When document chunks, BM25 keyword indexes, HNSW vector indexes, and entity graphs reside in different services, updating or deleting a source document risks leaving those views out of sync.
 
-Zeta4G addresses that problem at the storage-engine level. Written in Rust, it combines a property graph, a Tantivy-backed BM25 full-text index, an HNSW vector index, corpus chunks, and ontology definitions inside the same logical database, committing changes atomically within a single embedded `redb` transaction. While sharing that unified single-transaction storage philosophy with Zeta4Lab's earlier Apache-2.0 community release [Zeta4j](https://github.com/zeta4lab/zeta4j), Zeta4G extends the platform into a complete product suite with a dedicated GraphRAG ingestion tool (`zeta4g-index`), an MCP bridge (`zeta4g-mcp`), an agent-memory ontology, an optional OAuth server (`zeta4g-auth`), and cluster-ready editions.
+Zeta4G Base `v1.6.0` brings those surfaces into a single-node Rust server (`zeta4gd`). As documented in the [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki), `zeta4gd` combines a property graph, OpenCypher over HTTP (`9044`) and Bolt (`9045`), gRPC administration (`9046`), shared and per-database ontology management, and **canonical derived BM25 full-text and HNSW vector indexes queried under a single MVCC snapshot**. Results remain consistent even while sources are updated or deleted, and external caches can track incremental changes per database and index name by comparing both `(generation, database_revision)`.
 
 | Layer | Component | Primary Responsibility |
 |---|---|---|
-| Core storage engine | `zeta4gd` (`redb`-backed) | Atomic single-transaction commits across property graph, BM25 full-text, HNSW vectors, corpus chunks, and ontologies |
-| Query & wire protocols | openCypher, HTTP/HTTPS (`9044`), Bolt (`9045`), gRPC (`9046`) | Neo4j-compatible Bolt connectivity, HTTP transaction & search endpoints, gRPC administration & ingest |
-| Document indexing | `zeta4g-index` | File, directory, URL, Git, and S3 ingestion, chunking, provider-neutral embeddings, GraphRAG extraction over gRPC |
-| Agent integration | `zeta4g-mcp` and `zeta4g-auth` | Scoped MCP gateway (stdio and remote HTTPS `/oauth/mcp`) plus optional Rust OAuth 2.0 server |
-| Unified client | `z4g` (`zeta4g-tools`, Apache-2.0) | Single CLI across Base, HA, and GX for Cypher shell, server lifecycle, enrollment, backups, and ontology management |
+| Core database server | `zeta4gd` (Base `1.6.0`) | Property graph, single-MVCC-snapshot derived BM25 full-text & HNSW vector search, shared & per-DB ontologies, HTTP/HTTPS (`9044`), Bolt (`9045`), gRPC (`9046`) |
+| Document indexing | `zeta4g-index` | File, directory, URL, Git (including `--allow-ssh`), and S3 ingestion, chunking, embeddings, `simple` RAG & `graphrag` extraction over gRPC |
+| Agent & auth boundary | `zeta4g-mcp` and `zeta4g-auth` | Local stdio or remote HTTPS (`/oauth/mcp`) MCP bridge (general graph/RAG or memory-only mode) plus optional standalone OAuth authorization server (RFC 7662 introspection) |
+| Unified client | `z4g` (via `homebrew-tap`) | Enrollment (`setup`), server lifecycle, Bolt Cypher `shell`, gRPC `admin`, DB `auth`, `ontology`, `search`, and remote `memory` CLI |
 
-## Strict Architectural Boundaries: Why the Server Never Calls External LLMs
+## Strict Architectural Boundaries and Base v1.6.0 Ingest & Query Guards
 
-A defining design choice in Zeta4G is keeping external AI provider calls completely outside the database server process. `zeta4gd` accepts no LLM or embedding API credentials and never makes outbound calls to model providers. Instead, external model interactions—chunk embedding, entity extraction, and GraphRAG claim generation—live exclusively in the standalone `zeta4g-index` binary, which streams structured payloads into the server over gRPC for atomic persistence.
+A core design rule in Zeta4G Base is **strict boundary separation**. The database server (`zeta4gd`) never accepts LLM or embedding API keys, never reads source files directly, and never calls external model providers. Document ingestion, embedding, and GraphRAG extraction run externally inside `zeta4g-index` (which references API keys only by environment variable name via `credential_env` and supports API-key-free `local`/`local-hash` embeddings and `local-rules` extraction), streaming structured payloads into the server over gRPC (`9046`).
 
 ```mermaid
 flowchart TB
   subgraph Sources["External Sources & Clients"]
     Docs["Local Docs, Git, URLs, S3"]
     App["Apps, Bolt Drivers, z4g CLI"]
-    Agent["Codex, Claude Code, Antigravity"]
+    Agent["General MCP Clients\n(Codex, Claude Code, Antigravity, etc.)"]
   end
 
   subgraph Edge["Decoupled Boundary Tools (Bundled via Homebrew)"]
-    Idx["zeta4g-index\nChunking, Embeddings, GraphRAG Extract"]
+    Idx["zeta4g-index\nChunking, Embeddings, RAG/GraphRAG Extract"]
     Mcp["zeta4g-mcp\nMCP stdio / HTTPS Gateway"]
-    Auth["zeta4g-auth\nOptional Rust OAuth 2.0 Server"]
+    Auth["zeta4g-auth (Optional)\nOAuth 2.0 Authorization Server"]
   end
 
-  subgraph Core["zeta4gd Single-Transaction Engine (redb)"]
+  subgraph Core["zeta4gd Base 1.6.0 Single-Node Server"]
     Proto["HTTP/HTTPS 9044 · Bolt 9045 · gRPC 9046"]
-    Graph["Property Graph & Ontologies"]
-    FT["Tantivy BM25 Full-Text Index"]
-    Vec["HNSW Vector Index & Corpus Chunks"]
+    Graph["Property Graph & Shared/Per-DB Ontologies"]
+    Search["Single-MVCC-Snapshot\nDerived BM25 Full-Text, HNSW Vectors & Chunks"]
   end
 
   Docs --> Idx
-  Idx -->|"Atomic gRPC Ingest"| Proto
+  Idx -->|"gRPC Ingest"| Proto
   App -->|"Bolt / HTTP / gRPC"| Proto
   Agent --> Mcp
-  Auth -.->|"OAuth Token Introspection"| Mcp
-  Mcp -->|"HTTP Search, Cypher & Memory APIs"| Proto
+  Auth -.->|"RFC 7662 Introspection"| Mcp
+  Mcp -->|"HTTP / mTLS"| Proto
   Proto --> Graph
-  Proto --> FT
-  Proto --> Vec
+  Proto --> Search
 ```
 
-This separation yields three practical advantages. First, database latency and uptime remain insulated from third-party LLM rate limits or network blips. Second, teams can swap between local embedding models and hosted APIs inside `zeta4g-index` without touching the database server or schema. Third, `zeta4g-mcp` exposes only canonical HTTP search, Cypher, and memory primitives enforced by server-side grants, allowing AI agents to query and save project memory without ever holding database administrator privileges.
+Across `v1.3.1` through `v1.6.0`, single-node safety guards and ingestion bounds were explicitly codified:
 
-## 31–36 MiB Native Footprint Across Three Platforms
+- **Base `1.6.0` large-RAG limits** ([CLI, Ontology, Search, and Index Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/CLI-Graph-Ontology-Search-and-Index)): A `simple` RAG session accepts up to **128 MiB** of encoded unique batches (staged to an anonymous temporary file inside the logical DB directory before publishing in one revision), while a `graphrag` session accepts up to **32 MiB**. Up to 2 concurrent ingest sessions are supported per service (256 MiB total Base RAG temp space), with up to 3 MiB per batch, 32,768 batches, 65,536 records per type, and 15-minute idle expiration.
+- **Query and import safeguards (`v1.3.1`)**: `LOAD CSV` is disabled by default until `[import] directory` is configured in `core.toml` and `ingest.write` is granted. Standard queries exceeding `query.max_result_size` (100,000 rows default) now fail with `CY-EXEC-004` and roll back the entire transaction rather than silently truncating results (streamable read queries over HTTP `/query/stream` and Bolt remain uncapped).
 
-Compiling the entire stack in native Rust keeps the distribution remarkably compact. Using exact byte sizes from the signed [`v1.3.0` `release-manifest.json`](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0), all five compressed archives together weigh between 31.03 MiB and 35.53 MiB depending on platform.
+## 31.5–36.1 MiB Native Footprint: v1.3.0 Launch Chart vs. v1.6.0 Latest Sizes
+
+Compiling the stack in native Rust keeps the entire five-binary package compact. The horizontal stacked bar chart below preserves the initial multi-platform **`v1.3.0` (December 21, 2026)** launch footprint (31.03 MiB on macOS ARM64, 33.01 MiB on Linux ARM64, and 35.53 MiB on Linux x86_64), while the updated table beneath it gives the exact **`v1.6.0` (December 26, 2026)** compressed `.tar.gz` archive sizes calculated from the public release assets.
 
 ![Horizontal stacked bar chart comparing the compressed archive sizes of Zeta4G Base v1.3.0's five native Rust binaries across macOS ARM64, Linux ARM64, and Linux x86_64](./2026-12-22-zeta4g-base-architecture-and-roadmap/v130-package-footprint-en.webp)
 
 *Photo: Zeta4 Now (chart built from GitHub release-manifest.json) · Source: https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0 · License: Zeta4 Now Original*
 
-| Component | macOS ARM64 | Linux ARM64 | Linux x86_64 |
+| Component (`v1.6.0` `.tar.gz` Archive) | macOS ARM64 | Linux ARM64 | Linux x86_64 |
 |---|---:|---:|---:|
-| `zeta4gd` (Base Server) | 12.85 MiB | 13.47 MiB | 14.61 MiB |
-| `zeta4g-index` (RAG/GraphRAG Indexer) | 6.15 MiB | 7.05 MiB | 7.49 MiB |
+| `zeta4gd` (Base Server) | 12.89 MiB | 13.51 MiB | 14.66 MiB |
+| `zeta4g-index` (RAG/GraphRAG Indexer) | 6.19 MiB | 7.12 MiB | 7.55 MiB |
 | `z4g` (Unified CLI) | 4.55 MiB | 4.70 MiB | 5.03 MiB |
-| `zeta4g-mcp` (MCP Bridge) | 4.12 MiB | 4.28 MiB | 4.65 MiB |
-| `zeta4g-auth` (Optional OAuth Server) | 3.36 MiB | 3.51 MiB | 3.75 MiB |
-| Total (all 5 archives) | 31.03 MiB | 33.01 MiB | 35.53 MiB |
+| `zeta4g-mcp` (MCP Bridge) | 4.45 MiB | 4.61 MiB | 5.02 MiB |
+| `zeta4g-auth` (Optional OAuth Server) | 3.43 MiB | 3.58 MiB | 3.83 MiB |
+| Total (all 5 archives, `v1.6.0`) | 31.51 MiB | 33.52 MiB | 36.09 MiB |
 
-Alongside these binaries, each release publishes SHA-256 checksums, a signed release manifest, a CycloneDX SBOM (`zeta4g-1.3.0-sbom.cdx.json`), and a license BOM. For application integration and auditing, the client CLI and wire protocol contracts are open-sourced under Apache-2.0 in [`zeta4lab/zeta4g-tools`](https://github.com/zeta4lab/zeta4g-tools), complemented by the Apache-2.0 Rust Bolt driver in [`zeta4lab/zeta4g-driver`](https://github.com/zeta4lab/zeta4g-driver).
+From `v1.3.0` to `v1.6.0`, the combined archive footprint grew by roughly 0.48–0.56 MiB—primarily in `zeta4g-mcp` and `zeta4g-auth` as account-wide autosave, repository linking, and personal folder verification were added—remaining within 31.5–36.1 MiB across all three platforms. Each release ships with SHA-256 checksums, a signed release manifest, a CycloneDX SBOM (`zeta4g-1.6.0-sbom.cdx.json`), and a license BOM.
 
-## Base Available Now; HA and GX Under Verification
+## Bolt Driver Ecosystem and the Exact Scope of Rust `zeta4g-driver` 0.2.0
 
-Zeta4G is architected as three editions sharing a single core engine, openCypher implementation, wire protocols, and `z4g` client CLI. Rather than gating full-text or vector search behind upper tiers, all three editions include property graph, BM25, HNSW vector, and ontology capabilities; editions differ strictly by **deployment topology and distributed execution**.
+Because `zeta4gd` implements Bolt `4.4` and `5.0`–`5.4` (`HELLO`, `LOGON`, `LOGOFF`, `TELEMETRY`, `ROUTE`), standard Python (`neo4j`) and Node.js (`neo4j-driver`) drivers connect directly. For Rust applications, Zeta4Lab published the standalone Apache-2.0 driver [`zeta4lab/zeta4g-driver`](https://github.com/zeta4lab/zeta4g-driver) `v0.2.0` on [crates.io](https://crates.io/crates/zeta4g-driver/0.2.0) (`zeta4g-driver = "0.2"`, declared minimum Rust 1.85, tested with Rust 1.99.1 on Linux ARM64).
 
-| Edition | Topology | Additional Capabilities | Status (Dec 2026) |
-|---|---|---|---|
-| `Base` | Single node | Property graph, BM25 full-text, HNSW vector, ontology, RAG/GraphRAG ingest, MCP, optional OAuth | **Public on Homebrew Tap (`v1.3.0`)** |
-| `HA` | 3+ node Raft cluster | Raft log replication, leader election & automatic failover, snapshot install & log compaction, dynamic membership | **Under verification (excluded from Homebrew release)** |
-| `GX` | HA cluster base | Distributed graph computing (Pregel/BSP engine) and `z4g compute` graph algorithm surface | **Under verification (excluded from Homebrew release)** |
+Version `0.2.0` resolves the `0.1.3` handshake rejection, negotiates Bolt `4.0`–`4.4` and `5.0`–`5.4` (including split `HELLO`/`LOGON` from 5.1 onward), enforces certificate and hostname verification for `bolt+s://` (with native or custom CA roots), and fixes connection-pool authentication and transaction lifecycle handling. Callers must specify port **`9045`** explicitly because omitting the port falls back to the legacy `7687` default.
 
-```mermaid
-flowchart LR
-  Base["Base Edition\nSingle Node · Released\nHomebrew v1.3.0"] -->|"Same Core Engine · openCypher · Bolt/HTTP/gRPC"| HA["HA Edition (Under Verification)\n3+ Node Raft Replication & Failover\nSnapshots & Dynamic Membership"]
-  HA -->|"Built on the Same Cluster Topology"| GX["GX Edition (Under Verification)\nPregel/BSP Distributed Graph Compute\nz4g compute & MCP Compute Tools"]
-```
+Verification boundaries should be stated precisely: the `v0.2.0` release notes document **302 default tests plus 21 live integration tests passing against the official Linux ARM64 Base `1.5.0` release and its CLI**. That evidence is not a full Base `1.6.0` interoperability claim, nor does it claim other platforms, MSRV verification, cluster routing, or general Bolt 4.x/5.x conformance. Separately, the earlier [`zeta4lab/zeta4g-tools`](https://github.com/zeta4lab/zeta4g-tools) repository is now archived as a retired `0.30.0` historical snapshot under Apache-2.0; current supported `z4g` CLI binaries come from `zeta4lab/homebrew-tap`.
 
-Both `HA` and `GX` are currently undergoing validation across multi-node replication consistency, snapshot recovery, failover scenarios, and distributed graph execution, and the Homebrew release notes explicitly state that `HA`, `GX`, and Docker images are not part of the current `Base` tap release. Because the query language, ontology model, ingestion protocol, and CLI surface are shared across editions, workloads prototyped on `Base` today align directly with the cluster editions once verification concludes.
+## Base-Only Public Scope and Three Memory MCP Deployment Modes
 
-## Custom Ontologies and Built-In Agent Memory
+As of December 26, 2026, only the single-node **`Base` edition** is publicly released through Homebrew (`zeta4lab/homebrew-tap`). The `HA` and `GX` cluster editions are not publicly released, and no public specifications, benchmarks, release timelines, or pricing are published for them in the tap or wiki.
 
-Pure vector similarity struggles with structural questions—such as tracing which engineering decision caused a regression, or listing bug fixes that still lack regression tests. Zeta4G supports logical-database-scoped ontologies for schema validation, inference, and graph constraints.
+Within the publicly released Base `1.6.0` stack, the [Remote Personal OAuth and Memory MCP Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Remote-Personal-OAuth-and-Memory-MCP) defines three supported memory deployment modes:
 
-As illustrated in [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plugins), an operations team can define incidents, root causes, fixes, and regression tests as distinct ontology classes in a separate database and query uncovered fixes directly. Out of the box, Zeta4G also provides a built-in agent-memory ontology supporting eight structured memory types—`decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, and `episode`—which powers the `Zeta4G Pantry` Codex plugin examined in Part 4.
+| Deployment Mode | Transport & Flags | Intended Audience & Rules |
+|---|---|---|
+| Local stdio bridge | `zeta4g-mcp --memory-policy <file>` or `--personal-memory <subject>` | Single trusted machine targeting local Base loopback; no inbound MCP port; uses mTLS upstream to `zeta4gd` in `production` |
+| Remote personal OAuth | `zeta4g-mcp --memory-accounts <file>` (`/oauth/mcp`) + separate OAuth issuer (e.g., `zeta4g-auth`) | One owner across multiple devices and clients (Codex, Claude Code, `z4g memory`); isolated per owner `subject` (`personal: true`); explicit browser approval for folders, repos, and autosave |
+| Separately configured shared / organizational | Multi-account bearer at `/mcp` (`credentials`) or shared OAuth entries in `connections.json` (optional `shared_groups`) | Distinct users with explicit operator-assigned project grants; never auto-grants access or auto-creates projects; personal accounts cannot join `shared_groups` |
+
+## Per-Database Ontologies (`1.6.0`) and Built-In Agent Memory
+
+A notable feature highlighted in the Base `1.6.0` documentation is **per-database ontology scoping**. Whereas earlier ontologies resided solely in the shared system scope, Base `1.6.0` lets operators pass `--database <name>` (or the HTTP `x-zeta4g-database` header) to create and evolve database-scoped ontologies that override any same-named shared ontology inside that database. For instance, creating a `catalog` ontology in both `sales` and `support` lets `sales` define `Product`, run `VALIDATE ONTOLOGY FOR :Product`, and preview changes with `evolve --dry-run` without affecting `support` (`z4g` and `zeta4gd` should be upgraded together when using `--database` scoping).
+
+Alongside custom ontologies, Base ships a built-in `agent-memory` ontology supporting eight structured memory types—`decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, and `episode`—which underpins the `Zeta4G Pantry` (`0.3.0-beta.12`) workflow examined in Part 4.
 
 ## Notes on Data
 
-- Package footprint figures were calculated directly from the exact byte sizes published in `zeta4lab/homebrew-tap` `v1.3.0` `release-manifest.json`, divided by 1,048,576 and rounded to two decimal places in MiB.
-- The `HA` and `GX` editions remain under verification; public benchmarks, commercial release timelines, and pricing terms for cluster editions have not yet been announced.
-- The Zeta4G server engine source code is proprietary, whereas the client CLI and protocol contracts (`zeta4lab/zeta4g-tools`), Rust Bolt driver (`zeta4lab/zeta4g-driver`), and Homebrew Formula definitions (`zeta4lab/homebrew-tap`) are open-sourced under Apache-2.0.
+- Package footprint figures for `v1.6.0` were computed directly from exact byte counts in the public `zeta4lab/homebrew-tap` `v1.6.0` release assets divided by 1,048,576 and rounded to two decimal places in MiB; the embedded visual chart preserves the initial `v1.3.0` release footprint.
+- Live integration evidence for `zeta4g-driver 0.2.0` (302 default tests plus 21 live integration tests) applies to official Linux ARM64 Base `1.5.0` and is not claimed as full Base `1.6.0` interoperability or multi-platform coverage.
+- The `HA` and `GX` cluster editions are not publicly released; unverified internal storage-engine implementation details and unpublished cluster specifications have been omitted.
+- The Zeta4G server engine source code is proprietary, whereas the Homebrew tap definitions (`zeta4lab/homebrew-tap`), Rust Bolt driver (`zeta4lab/zeta4g-driver`), and archived `0.30.0` snapshot (`zeta4lab/zeta4g-tools`) use Apache-2.0.
+
+## Update Log
+
+- 2026-12-26: Updated architecture, per-database ontologies, Base large-RAG limits, `v1.6.0` archive size table, `zeta4g-driver 0.2.0` (Base `1.5.0` evidence boundary), `zeta4g-tools` archival status, and Base-only public scope from Base `v1.6.0` public releases and official wikis.
 
 ## Sources
 
-- [Zeta4G Base v1.3.0 Release and `release-manifest.json`](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0)
+- [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki)
+- [CLI Graph, Ontology, Search, and Index — Base Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/CLI-Graph-Ontology-Search-and-Index)
+- [Remote Personal OAuth and Memory MCP — Base Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Remote-Personal-OAuth-and-Memory-MCP)
+- [Zeta4G Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki)
+- [Zeta4G Base v1.6.0 Release and `release-manifest.json`](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.6.0)
+- [Zeta4G Base v1.3.1 Release Notes](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.1)
+- [Zeta4G Base v1.3.0 Release (Initial Package Footprint Baseline)](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0)
+- [Zeta4G Driver v0.2.0 Release Notes (`zeta4lab/zeta4g-driver`)](https://github.com/zeta4lab/zeta4g-driver/releases/tag/v0.2.0)
+- [zeta4g-driver 0.2.0 — crates.io](https://crates.io/crates/zeta4g-driver/0.2.0)
 - [zeta4lab/homebrew-tap README and Formula](https://github.com/zeta4lab/homebrew-tap)
-- [zeta4lab/zeta4g-tools — Apache-2.0 Client CLI and Protocol Contracts](https://github.com/zeta4lab/zeta4g-tools)
-- [zeta4lab/zeta4g-driver — Rust Bolt Protocol Driver](https://github.com/zeta4lab/zeta4g-driver)
-- [zeta4lab/zeta4g-plugins — Custom Ontology and Agent Memory Overview](https://github.com/zeta4lab/zeta4g-plugins)
+- [zeta4lab/zeta4g-tools — Archived 0.30.0 Historical Snapshot](https://github.com/zeta4lab/zeta4g-tools)
 - [Zeta4Lab Official Website](https://zeta4.net)
-- [zeta4lab/zeta4j — Apache-2.0 Community Edition Repository](https://github.com/zeta4lab/zeta4j)
 
 ---
 
