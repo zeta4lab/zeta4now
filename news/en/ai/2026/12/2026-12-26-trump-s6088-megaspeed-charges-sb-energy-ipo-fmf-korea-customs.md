@@ -21,7 +21,7 @@ tracking:
   status: ongoing
   last_update:
     at: 2026-12-28T18:12:00+09:00
-    note: Confirmed Megaspeed charges on Dec 28; qualified unsigned enactment of S. 6088 and distinguished bilateral extension from domestic implementing notices
+    note: Confirmed Megaspeed charges; clarified conditional S. 6088 enactment and trade extension
   checkpoints:
     - date: 2026-12-31
       note: Check whether all eight Accord firms designate internal assurance teams and external auditors
