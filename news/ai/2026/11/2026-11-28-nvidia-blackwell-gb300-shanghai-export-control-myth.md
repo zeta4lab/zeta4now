@@ -15,15 +15,17 @@ tags:
   - HBM
   - 데이터센터
   - 한국
-updated_at: 2026-12-23T18:15:00+09:00
+updated_at: 2026-12-31T09:34:42+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-23T18:15:00+09:00
-    note: 91 FR 76148 경과조치 23일 종료(연장 없음) 및 BIS 47개사 추가 제재(91 FR 84485, 한국 Mind SJ·메가스피드 인니 포함) 반영
+    at: 2026-12-31T09:34:42+09:00
+    note: NDAA 하원 부결·상원 절차 표결 실패 및 별도 수출통제법안 S. 6088 양원 통과 확인
   checkpoints:
-    - date: 2026-12-31
-      note: 미 의회 2027 회계연도 국방수권법(NDAA) 내 칩보안법·원격접근보안법(RASA)·AI 오버워치법 최종 반영 여부
+    - date: 2027-01-02
+      note: 별도 수출통제현대화법(S. 6088) 법률 성립 여부 및 칩보안·원격접근 관련 조항 확인
+    - date: 2027-01-04
+      note: 119대 의회 종료까지 2027 회계연도 국방수권법(NDAA) 최종 처리 여부 확인
     - date: 2027-01-19
       note: 미 상무부 BIS 47개사 추가 제재(91 FR 84485, 한국 Mind SJ·메가스피드 인니 포함) 경과조치(Savings Clause) 종료 확인
     - date: 2027-02-17
@@ -95,6 +97,10 @@ flowchart LR
 
 여기서 결정적인 사실 하나가 더해진다. 엔비디아가 회원사로 있는 미국반도체산업협회(SIA)는 지난 3월 칩보안법의 위치 추적 의무가 "새롭고 검증되지 않았으며 실행 불가능할 수 있다"고 반대했다([AI 거버넌스](https://aigovernance.com/news/nvidias-private-chip-tracking-admission-widens-export-control-compliance-gap)). 하지만 법안 공동 발의자인 빌 포스터 민주당 하원의원은 MIT 테크놀로지 리뷰와의 인터뷰에서, 엔비디아 관계자들이 비공개 기술 논의에서는 위치 검증 구현이 가능하냐는 질문에 "물론 할 수 있다(yeah, of course we can do this)"고 답했다고 폭로했다([AI 거버넌스](https://aigovernance.com/news/nvidias-private-chip-tracking-admission-widens-export-control-compliance-gap)). 현재 초안의 칩보안법은 칩이 온라인에 연결될 때 물리적 위치를 신호(ping)로 보고하는 수준이지만, 포스터 의원은 2027년 초 **유효한 수출 허가가 확인돼야 첨단 GPU가 네트워크에 연결되도록 하는 사전 접속 검증 법안**까지 추가 발의할 계획이라고 밝혔다([AI 거버넌스](https://aigovernance.com/news/nvidias-private-chip-tracking-admission-widens-export-control-compliance-gap)). 여기에 BIS에 원격 연산 규제 권한을 법률로 명시하는 원격접근보안법(RASA), 의회에 대중 첨단 칩 수출 허가 30일 심사·차단권을 주는 AI 오버워치법, 동맹국의 장비 통제 동조를 압박하는 MATCH법까지 NDAA 협상 테이블에 올라 있다([애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)). 내년 1월 민주당이 상원 은행위원회를 장악하고 엘리자베스 워런 의원이 위원장을 맡게 되면, 백악관의 정치적 보증만으로는 수출통제 완화를 밀어붙이기 더 어려워진다([애틀랜틱카운슬](https://www.atlanticcouncil.org/dispatches/huang-is-back-at-nvidia-but-the-fight-over-who-controls-chip-exports-is-just-beginning/)). 이는 기존 규칙([이전 기사](https://now.zeta4.net/a/2026-11-18-us-remote-access-rule-compute-kyc-korea))과 의회 동향을 종합한 이 글의 해석이다.
 
+**12월 31일 확인:** 국방수권법에 통제 조항을 묶으려던 경로와 별도 입법 경로가 갈렸다. 하원 제출안 H.R. 11244에는 칩보안 조항(10301~10306조)과 우려국 대상 반도체 수출 허가 조항(10321조)이 들어 있었으나, 12월 16일 신속처리 표결에서 찬성 205·반대 216으로 부결됐다. 상원에서도 12월 20일 S. 4784의 심의 개시를 위한 토론종결 표결이 찬성 56·반대 42로 필요한 60표에 미달했다([NDAA 제출안](https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm), [미 하원 표결](https://clerk.house.gov/FloorSummary/ViewFloorActions?date=2026-12-16), [미 상원 표결 340](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)).
+
+대신 별도 수출통제현대화법안 S. 6088은 상원을 통과한 뒤 12월 21일 하원에서 331대 0으로 가결되어 같은 날 대통령에게 이송됐다. 제출안 원문은 우려국 대상 수출 허가 및 원격 이용자 확인(2조), 반도체 장비 통제의 동맹국 공조(3조), 칩 보안(4조)을 담았다. 4조의 칩 보안은 위치 확인만 강제하는 단일 수단이 아니라 현장 점검, 재고 확인 등 여러 방안을 포함한다. 따라서 기존 국방수권법에 세 법안이 최종 반영됐다고 보거나 새 규칙이 이미 발효됐다고 할 수 없다. 미국 현지 연말이 지나기 전이며 S. 6088의 법률 성립 조건과 국방수권법 최종 처리는 계속 확인해야 한다([미 하원 12월 28일 의사일정](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm), [S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)).
+
 ## 한국에 남는 청구서: 동맹국 예외는 끝나고, 데이터센터와 HBM 양쪽이 감사대에 오른다
 
 한국의 시각에서 상하이 GB300 사건이 남기는 가장 뼈아픈 사실은 **서류 위에 등장한 제3국이 동남아만이 아니라는 점**이다. 지금까지 국내 업계와 정부는 BIS가 11월 16일 원격 접근 규칙에서 국가 단위 허가 대상으로 지정한 5개국(말레이시아·싱가포르·태국·인도네시아·브라질)에 한국이 빠졌다는 점에 안도해 왔다([BIS 규칙 원문](https://www.bis.gov/media/documents/rin-0694-ak50.pdf), [이전 기사](https://now.zeta4.net/a/2026-11-18-us-remote-access-rule-compute-kyc-korea)). 그러나 이번 블룸버그·차이신 추적에서 드러난 GB300 랙의 조립처는 미국의 핵심 반도체 파트너인 대만의 기가바이트였고, GB200과 H200을 보유한 상하이커잔의 지분 83.3%를 간접 지배한 회사는 미국의 최우방 동맹국인 일본 도쿄 소재 넥스파워였다([연합뉴스](https://www.yna.co.kr/view/AKR20261128002400072), [코리아중앙데일리](https://www.koreajoongangdaily.com/business/nvidias-blackwell-chips-found-at-china-data-center-linked-to-alice-huang/12995289)). 그리고 이 글이 경고했던 '동맹국 예외 종료'는 불과 한 달 만에 **한국 소재 법인의 BIS 거래제한 명단 직접 등재**로 현실이 됐다. 12월 22일 게재(18일 시행)된 BIS 최종규칙(**91 FR 84485**)은 메가스피드 인도네시아 법인(Pt Megaspeed International Indonesia)과 대만 12곳(Ubitus Taiwan Limited 등)·일본 3곳(Ubitus KK 등)뿐 아니라 **서울 용산구 선인상가 4층에 주소를 둔 한국 법인 `Mind SJ Corporation`(별칭 Mind PC·YK Business·YKBH)**을 중국의 초지능(SI) 연구개발용 첨단 연산 품목 우회 반입 위험 및 최종용도 점검(end-use check) 회피 사유로 거래제한 명단에 올리고 해외직접생산품규칙(FDPR·각주 4)과 원칙적 거부 심사를 적용했다([미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 신규 47개사 제재의 선적 경과조치는 2027년 1월 19일 종료된다([미국 연방관보 91 FR 84485](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)). 원격접근 규칙의 5개국 명단에 한국이 빠졌다고 안심할 단계는 이미 지났다. 이는 해석이다.
@@ -106,7 +112,7 @@ flowchart LR
 한국 정부와 기업이 지금 점검해야 할 과제는 분명하다.
 
 - **국내 하이퍼스케일 데이터센터의 공통 최종소유주(UBO) 실사 표준을 내년 2월 17일 전에 마련해야 한다.** 일본 도쿄 법인이 상하이 장비 보유사의 모회사로 등장했듯, 서류상 국적만으로는 중국계 자본이나 우회 임차를 거를 수 없다. 과기정통부·산업통상부와 국내 클라우드 사업자가 공동으로 최종 모회사 확인, 접속 IP·워크로드 감사 로그, 제3자 재임대 차단 약관을 표준화해 미국 상무부와 엔비디아의 실사 요구에 선제적으로 대응해야 한다.
-- **26만 장 GPU 도입 계약서에 위치 검증·텔레메트리·준수 책임 조항을 명시적으로 따져야 한다.** 칩보안법이 NDAA에 반영될 경우, 국가AI컴퓨팅센터와 공공·국방·금융 AI 인프라에 들어오는 GPU가 외부 위치 핑이나 원격 라이선스 인증에 종속될 때의 보안·가용성 경계(폐쇄망 운용 예외 등)를 미국 측과 사전에 협의해야 한다.
+- **26만 장 GPU 도입 계약서에 위치 검증·텔레메트리·준수 책임 조항을 명시적으로 따져야 한다.** S. 6088 등 칩보안 관련 법률이 성립하고 후속 규칙이 확정될 경우, 국가AI컴퓨팅센터와 공공·국방·금융 AI 인프라에 들어오는 GPU가 외부 위치 핑이나 원격 라이선스 인증에 종속될 때의 보안·가용성 경계(폐쇄망 운용 예외 등)를 미국 측과 사전에 협의해야 한다.
 - **삼성전자·SK하이닉스 등 HBM·패키징 공급망은 '직거래 없음'을 넘어 OEM 재수출 추적 리스크에 대비해야 한다.** 엔비디아·TSMC·대만 서버 OEM으로 이어지는 공급 사슬에서 일련번호·로트 추적과 최종 용도 확인(end-use verification) 요구가 강화될 가능성에 맞춰, 법무·통상 준수 체계를 부품 단위까지 정비할 필요가 있다.
 
 ## 확인하지 못한 것
@@ -121,14 +127,23 @@ flowchart LR
 - (갱신) 12월 4일 하원 외교위·중국특위가 황 CEO 비공개 인터뷰 편집본 녹취록 전문을 공개했고 3일 상원 공개 청문회에서는 상하이 데이터센터 블랙웰 72개 유입 보도와 칩 위치 감시 기술('플릿 인텔리전스')이 직접 문답됐다. 다만 팀 테터 법무책임자 인터뷰는 2일 하원 외교위 5대 요약만 공개돼 전체 녹취록은 확인하지 못했으며, 엔비디아 '플릿 인텔리전스'의 기술 명세·폐쇄망 예외 조건과 상하이 GB300 자체의 구체적 경유지 조사 결과는 아직 공개되지 않았다.
 - (갱신) 12월 23일 기준 BIS의 91 FR 76148(메가스피드 계열 7개사) 경과조치에 대한 별도 연장 고시는 연방관보에 게재되지 않았으며, 12월 22일 게재된 후속 규칙(91 FR 84485)으로 한국 법인 Mind SJ Corporation과 메가스피드 인도네시아 등 47개사가 추가 지정된 사실은 연방관보 원문으로 직접 확인했다. 다만 Mind SJ Corporation이 취급한 구체적 칩 모델·물량과 국내 수사·통관 당국의 후속 조사 여부는 공개되지 않아 확인하지 못했다.
 
+- (갱신) 12월 31일 오전 한국 시각 기준 국방수권법 최종 성립 및 해당 조항의 최종 반영 여부는 미확인이다. S. 6088 별도 법안은 양원을 통과했으나 법률 성립 및 구체 시행을 확인하지 못했다.
+
 ## 갱신 기록
 
 - 2026-12-03: 12월 1일(미국 시각) 젠슨 황 CEO 하원 외교·중국특위 12시간 비공개 선서 인터뷰 결과(칩 밀반입 사실상 인정·2025년 발언 후퇴·규제 법안 반대 완화·캉웨이 부인·테터 지목), 2일 테터 법무책임자 하원 출석, 상원 은행위 러트닉 장관 소환장 발부 발표 반영. 12월 3일 확인 일정을 12월 4일(상원 공개 청문회 및 하원 녹취록 공개)로 조정
 - 2026-12-06: 2일 하원 외교위 테터 인터뷰 요약(블랙웰 50개 위치 미확인 기준·OEM 판매 차단 미통보 시인), 3일 상원 은행위 공개 청문회(상하이 블랙웰 72개 추궁·황 칩 밀반입 공개 인정·자체 위치 검증 기술 '플릿 인텔리전스' 부과 시인·러트닉 불출석 시 소환장 사전 승인), 4일 하원 황 인터뷰 녹취록 전문 공개 반영. 12월 4일 확인 일정 제거
 - 2026-12-23: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치 12월 23일 연장 없이 종료 확인 및 12월 22일 게재(18일 시행) BIS 47개사 추가·3개사 수정 규칙(91 FR 84485 — 메가스피드 인도네시아·한국 Mind SJ Corporation·일본 3곳·대만 12곳 포함, 경과조치 2027년 1월 19일 종료) 반영. 12월 23일 체크포인트 제거 및 2027년 1월 19일 체크포인트 추가
 
+- 2026-12-31: 12월 16·20일 NDAA 하원·상원 절차 표결 실패 및 21일 별도 수출통제현대화법안 양원 통과·대통령 이송 원문 확인. 최종 성립 추적 유지.
+
 ## 출처
 
+- [H.R. 11244 제출안 — 미국 의회 (2026-12-08)](https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm)
+- [12월 16일 하원 표결 — 미 하원 Clerk (2026-12-16)](https://clerk.house.gov/FloorSummary/ViewFloorActions?date=2026-12-16)
+- [S. 4784 토론종결 표결 — 미 상원 (2026-12-20)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)
+- [S. 6088 대통령 이송 이력 — 미 하원 의사일정 (2026-12-28)](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm)
+- [S. 6088 의회 통과본 — 미국 의회](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)
 - [Additions and Revisions to the Entity List (91 FR 84485, Doc. 2026-26009) — 미국 연방관보 (2026-12-22 게재, 12-18 시행)](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
 - [Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview — 하원 외교위 (2026-12-04)](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
 - [Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee — 하원 외교위 (2026-12-02)](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee)

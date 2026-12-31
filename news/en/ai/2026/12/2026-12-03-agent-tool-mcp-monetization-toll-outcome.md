@@ -16,13 +16,17 @@ tags:
   - Antitrust
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T09:35:11+09:00
+    note: "Dec 4 Be My Agent opens; provider terms Art. 25 bar paid sales and settlement until paid service launch"
   checkpoints:
-    - date: 2026-12-31
-      note: Whether the Kakao consortium's agent marketplace opens by year-end and publishes fees and settlement terms
+    - date: 2027-01-31
+      note: "Check Be My Agent paid-service terms, commissions, settlement cycle and actual developer payouts"
     - date: 2027-02-28
       note: Salesforce's February target for enterprise and partner agents, metering notice and partner terms
 generated_by: claude
 model: claude-opus-5-5
+updated_at: 2026-12-31T09:35:11+09:00
 ---
 
 # MCP is a doorway, not a product. Agent money is splitting between whoever owns the outcome and whoever owns the door, and selling a tool alone is the narrowest place to stand
@@ -97,7 +101,11 @@ Korean law has a name for it. In June 2021 the Supreme Court defined margin sque
 
 Text transmission was then what a customer database is now: the upstream input. This article does not claim Salesforce has broken the law. It has not been found dominant in Korea, no meter is running, and the LG Uplus retail price was below its wholesale price, which is not shown here. The point is narrower. A toll that exempts the owner's own agent has the shape that case examined, and regulators should ask for the numbers before metering starts, not after rivals leave. This site wrote on November 25 that Google's Workspace mandate prices AI calls separately ([earlier article, in Korean](https://now.zeta4.net/a/2026-11-25-google-workspace-mcp-mandate-agent-toll)). Salesforce adds the next step: pricing the caller while sparing its own.
 
-Korea is also building a store with public money. A Kakao consortium is building an AI agent marketplace for the Ministry of Science and ICT, at about 11 billion won including private funds, with a first service planned within this year and functions through to settlement ([Asia Today](https://www.asiatoday.co.kr/kn/view.php?key=20260806010001956)). No coverage reviewed here gives fees or revenue shares. Kakao's PlayMCP had 468 public servers and about 109,000 calls a day in September ([ETNews](https://www.etnews.com/20260917000296)); no developer income was reported. A publicly funded store should publish money paid to developers, not tools registered. This article expects the first release to announce the second and not the first, and will check.
+Korea is also building a store with public money. A Kakao consortium is building an AI agent marketplace for the Ministry of Science and ICT, at about 11 billion won including private funds, with a first service then planned within the year and functions through to settlement ([Asia Today](https://www.asiatoday.co.kr/kn/view.php?key=20260806010001956)). No coverage reviewed here gives fees or revenue shares. Kakao's PlayMCP had 468 public servers and about 109,000 calls a day in September ([ETNews](https://www.etnews.com/20260917000296)); no developer income was reported. A publicly funded store should publish money paid to developers, not tools registered. This article expected the first release to announce the second and not the first.
+
+On December 4, the Ministry of Science and ICT and the National Information Society Agency announced the launch of the marketplace built by the Kakao consortium ([ministry announcement](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792362)). Be My Agent’s provider terms, effective that day, provide in Article 25 that posted call prices do not count as settlement revenue before paid services launch, and providers cannot sell products for payment through the service during that period. Deployment costs are deducted from provider credits. Commissions and settlement schedules are to be specified before paid service begins ([provider terms](https://www.be-myagent.ai/policy/provider-terms)).
+
+The opening is confirmed, but an operational revenue mechanism is not. Provider responsibilities and resource costs have been defined; the current terms do not establish developer sales revenue. Paid-service rules and actual payouts remain separate checks.
 
 ## If you are building one now
 
@@ -116,8 +124,15 @@ Korea is also building a store with public money. A Kakao consortium is building
 - The Cloudflare status is as of its July post.
 - The three judgments, the ticket arithmetic, the competition-law comparison and the advice are this article's own.
 
+## Update Log
+
+- 2026-12-31: Dec 4 Be My Agent opens; provider terms Art. 25 bar paid sales and settlement until paid service launch
+
 ## Sources
 
+- [AI agent marketplace launch — Ministry of Science and ICT (2026-12-04)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792362)
+- [AI agent marketplace opening and travel agent launch — Ministry of Foreign Affairs policy summary (2026-12-04)](https://www.mofa.go.kr/www/brd/m_29689/view.do?page=1&seq=395)
+- [Be My Agent Provider Terms, Article 25 (effective 2026-12-04)](https://www.be-myagent.ai/policy/provider-terms)
 - [Run by Apify 2026 keynote — Apify (2026-12-03)](https://blog.apify.com/run-by-apify-2026-keynote/)
 - [Apify Store Publishing Terms and Conditions (2026-09-15)](https://docs.apify.com/legal/store-publishing-terms-and-conditions)
 - [Actor developers — Apify](https://apify.com/partners/actor-developers)
