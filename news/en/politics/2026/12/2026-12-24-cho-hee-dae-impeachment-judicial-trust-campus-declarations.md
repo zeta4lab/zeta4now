@@ -1,10 +1,11 @@
 ---
-title: Chief Justice Jo Hee-dae's Impeachment Tests Accountability Against Judicial Independence…Zero Judicial Removals, Court Hierarchy, and Divided Campus Declarations Converge Ahead of Dec. 29 Hearing
+title: Chief Justice Impeachment Hearing Tests the Boundary Between Accountability and Judicial Independence
 slug: 2026-12-24-cho-hee-dae-impeachment-judicial-trust-campus-declarations
 topic: politics
 lang: en
 published_at: 2026-12-24T17:45:00+09:00
-summary: On December 24, 2026, South Korea's Supreme Court upheld the acquittal of former President Yoon Suk-yeol and political broker Myung Tae-kyun in a political funds case, five days before the Constitutional Court opens its first preparatory hearing in Chief Justice Jo Hee-dae's impeachment trial (2026Heon-Na1). Pro-impeachment constitutional scholars and reform advocates argue that zero judicial removals in Korean history and a top-heavy Supreme Court hierarchy have eroded institutional trust, while Jo's defense team, 25 law schools, campus student councils, and 112 political scientists warn that ruling-related impeachments threaten judicial independence under Article 103.
+updated_at: 2026-12-31T09:33:58+09:00
+summary: The Constitutional Court held its first preparatory hearing on December 29. It asked both parties to clarify their claims and left witness selection and the abuse-of-impeachment argument unresolved. The proceeding brings the debate over court hierarchy, accountability and judicial independence into an evidentiary process.
 tags:
   - SouthKorea
   - JoHeeDae
@@ -14,26 +15,25 @@ tags:
   - JudicialReform
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T09:33:58+09:00
+    note: First preparatory hearing held; further submissions and witness review pending
   checkpoints:
-    - date: 2026-12-29
-      note: Verify Constitutional Court first preparatory hearing in Chief Justice Jo's trial (2026Heon-Na1)
+    - date: 2027-01-12
+      note: Check officially confirmed next preparatory hearing and evidence or witness decisions
     - date: 2027-06-05
       note: Verify final Constitutional Court ruling (removal, dismissal, or rejection) before Jo's term ends
 generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# Chief Justice Jo Hee-dae's Impeachment Tests Accountability Against Judicial Independence…Zero Judicial Removals, Court Hierarchy, and Divided Campus Declarations Converge Ahead of Dec. 29 Hearing
+# Chief Justice Impeachment Hearing Tests the Boundary Between Accountability and Judicial Independence
 
-## Core Dispute: Three Constitutional Questions Colliding Before Dec. 29
+## Core Dispute: The First Hearing Moves the Debate to Evidence
 
-On December 24, 2026, South Korea's Supreme Court Second Division unanimously upheld the appellate acquittal of former President Yoon Suk-yeol and political broker Myung Tae-kyun on Political Funds Act charges (`2026Do16405`), sharpening debate just five days before the Constitutional Court opens its first preparatory hearing on December 29 in the impeachment trial of Chief Justice Jo Hee-dae (`2026Heon-Na1`) ([Supreme Court of Korea](https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&seqnum=3109), [Yonhap News](https://www.yna.co.kr/view/AKR20261224070651004)). On the same day, constitutional scholars invited by the National Assembly's impeachment prosecution team argued that judicial impeachment is a mechanism designed to protect—rather than undermine—judicial independence ([News1](https://www.news1.kr/politics/assembly/6397865)), while 112 Korean political scientists led by Professor Emeritus Choi Jang-jip issued a joint statement urging lawmakers to reconsider the impeachment, citing concerns over legislative majority overreach by the same standard applied to executive abuse two years earlier ([News1](https://www.news1.kr/society/incident-accident/6398045)).
+The Constitutional Court held the first preparatory hearing in Chief Justice Jo Hee-dae’s impeachment case (2026Heon-Na1) on December 29. The court asked both sides to specify the alleged conduct, legal violations and supporting material; it has not decided the defense’s claim of abusive impeachment or whether the disputed witnesses will be heard ([court notice](https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4272115&cbIdx=1127), [YTN](https://m.ytn.co.kr/news_view.php?key=202612292003023733&s_mcd=0103), [MoneyToday](https://www.mt.co.kr/society/2026/12/29/2026122916560111360)). The procedural questions are the immediate test of the competing arguments outlined below.
 
 The confrontation goes well beyond the fate of a single chief justice and centers on three intersecting questions about separation of powers. **First, should former President Yoon's impeachment be read as an enduring precedent for holding any head of a supreme constitutional organ accountable when institutional trust breaks down, or as a warning that unchecked power—executive or legislative—must be bounded by independent courts?** **Second, how should Korea confront the historical fact that no judge has ever been removed by impeachment alongside criticism that authority concentrated in the chief justice and a small bench of justices has ossified into a vertical "judicial ladder"?** **Third, do the wave of university and law-school declarations represent a formalistic defense of legal procedure disconnected from substantive public justice, or a legitimate civic protest defending Article 103 judicial independence?**
-
-![Infographic comparing South Korea's judicial impeachment record (2 impeached, 0 removed, 1 dismissed, 1 pending) with U.S. federal judges (15 impeached, 8 removed, 4 acquitted, 3 resigned) on the left, and the 2026 Supreme Court expansion law from 14 to 26 justices, December 2026 campus mobilization figures, and the Constitutional Court timeline on the right](./2026-12-24-cho-hee-dae-impeachment-judicial-trust-campus-declarations/judicial-impeachment-comparison-en.webp)
-
-*Photo: Zeta4 Now Infographic (based on Constitutional Court of Korea, Federal Judicial Center, Dong-A Ilbo, News1, Yonhap News, and MBC public records) · Source: https://www.fjc.gov/history/judges/impeachments-federal-judges · License: Zeta4 Now Original*
 
 ## Same Constitutional Continuum as Yoon's Impeachment, or a Different Track?
 
@@ -70,7 +70,7 @@ flowchart TD
   C --> C1["Trial-conduct impeachments rejected (Chase 1805) & lower-court strain"]
   C1 --> C2["Jo defense team, 25 law schools, campus councils & 112 scholars"]
   C2 --> C3["Legislative pressure turns rule of law into rule by majority"]
-  B3 --> D["Dec. 29 Constitutional Court First Preparatory Hearing"]
+  B3 --> D["Dec. 29 first preparatory hearing held"]
   C3 --> D
 ```
 
@@ -86,7 +86,7 @@ How to interpret those declarations has become a flashpoint in its own right. **
 
 At its core, the conflict asks how a constitutional democracy should restore trust when a supreme judicial institution faces deep public skepticism and internal centralization. If substantiated constitutional violations by a chief justice go unchecked behind a blanket shield of judicial independence, the judiciary risks remaining the sole branch without effective external accountability. Conversely, if legislative majorities normalize suspending chief justices over disputed judicial rulings rather than clear legal violations, future courts face sustained pressure to anticipate parliamentary majorities.
 
-Beginning with the **December 29** preparatory hearing, the Constitutional Court will have to draw that line on evidence and constitutional text rather than political slogans—separating administrative and parliamentary-duty allegations from protected judicial decision-making before Chief Justice Jo's mandatory retirement date on **June 5, 2027**.
+The December 29 hearing began that process. News1 and YTN reported a further preparatory hearing on January 12, while one Yonhap report gives January 13; the second date and the witness decisions are therefore subject to the court’s official confirmation ([News1](https://www.news1.kr/society/court-prosecution/6402214), [YTN](https://m.ytn.co.kr/news_view.php?key=202612292003023733&s_mcd=0103), [Yonhap](https://www.yna.co.kr/amp/view/AKR20261229174500004)). The court has not ruled on removal, dismissal or the merits. The central question remains whether the allegations can be proven and which conduct can properly be reviewed, before Jo’s mandatory retirement on June 5, 2027.
 
 ## What Remains Unverified
 
@@ -94,7 +94,17 @@ Beginning with the **December 29** preparatory hearing, the Constitutional Court
 - The full text of Chief Justice Jo's December 21 Constitutional Court defense brief and the complete 261-page (reported as 268 pages in some accounts) parliamentary impeachment resolution were not reviewed directly; analysis relies on verified excerpts published by major news outlets and primary legal texts.
 - This article contrasts the published positions of parliamentary-invited constitutional scholars, judicial reform groups, pro-impeachment student campaigns, Jo's defense team, law schools, general student councils, and 112 political scientists without prejudging the Constitutional Court's ruling.
 
+## Update Log
+
+- 2026-12-31: Reflected the first preparatory hearing and outstanding evidence decisions; removed the historical timeline illustration from the article.
+
 ## Sources
+
+- [Constitutional Court notice for case 2026Heon-Na1](https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4272115&cbIdx=1127)
+- [First preparatory hearing report — YTN, Dec. 29](https://m.ytn.co.kr/news_view.php?key=202612292003023733&s_mcd=0103)
+- [Court seeks further clarification — MoneyToday, Dec. 29](https://www.mt.co.kr/society/2026/12/29/2026122916560111360)
+- [Witness review — News1, Dec. 29](https://www.news1.kr/society/court-prosecution/6402214)
+- [Hearing report with differing next date — Yonhap](https://www.yna.co.kr/amp/view/AKR20261229174500004)
 
 - [Constitution of the Republic of Korea, Article 65 (Impeachment) — Korea Legislation Research Institute](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%ED%97%8C%EB%B2%95/%EC%A0%9C65%EC%A1%B0)
 - [Constitution of the Republic of Korea, Article 103 (Judicial Independence) — Korea Legislation Research Institute](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%ED%97%8C%EB%B2%95/%EC%A0%9C103%EC%A1%B0)
