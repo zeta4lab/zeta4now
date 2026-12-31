@@ -13,15 +13,17 @@ tags:
 summary: 민주당의 양원 장악으로 트럼프 관세가 풀릴 것이라는 기대는 접어야 한다. 대신 의회의 예산이 걸린 조선과 전작권은 트럼프와의 약속만으로 움직이지 않게 됐다. 핵잠은 정권 교체로 취소된 전례를 찾지 못했지만, 진짜 위험은 약속이 아직 법적 협정이 아니라는 점이다.
 generated_by: claude
 model: unspecified
-updated_at: 2026-11-10T20:47:00+09:00
+updated_at: 2026-12-31T09:35:25+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-11-10T20:47:00+09:00
-    note: 미시시피 콜럼 2,500표 이상·알래스카 펠톨라 2,517표 리드, 하원 254 대 163 반영
+    at: 2026-12-31T09:35:25+09:00
+    note: 12월 미 NDAA 하원 표결 부결·상원 토론 개시 절차 실패, 한미 핵잠 협의 가속화 추진 및 별도 협정 미완료 상태 반영
   checkpoints:
     - date: 2026-12-31
-      note: NDAA 처리와 반도체 세액공제 연장 여부, 한미 핵잠 2차 협의 개최 여부
+      note: 반도체 세액공제 연장 및 한미 핵잠 2차 협의 실제 개최 여부 확인
+    - date: 2027-01-04
+      note: 119대 미 의회 종료 시점 FY2027 NDAA 법제화 여부 및 후속 처리 확인(한국시각 편집 점검일)
     - date: 2027-01-03
       note: 새 의회 개원과 외교·군사·재무 위원장 확정, 최종 의석수
 ---
@@ -94,7 +96,13 @@ KEI의 분석처럼 이 MOU는 조약이 아니라 "관세 위협으로 집행"�
 
 **조선.** 공화당 다수 의회에서도 하원 NDAA와 세출안이 해외 건조를 제한했고, 상원 초안도 비전투 지원함 2척까지만 예외를 뒀다([서울경제](https://en.sedaily.com/international/2026/10/18/us-congress-shipbuilders-push-back-on-trumps-overseas)). 코트라는 SHIPS Act 등 초당적 분야의 기회를 말한다([아주경제](https://www.ajunews.com/view/20261105075610664)). 그러나 기회의 성격이 다르다. **미국 조선소 투자로 가는 돈은 환영받아도 한국 조선소에서 군함을 짓는 구상은 민주당에서도 표를 얻기 어렵다.** 마스가의 무게 중심을 현지 투자와 비전투함으로 현실화해야 한다. 이는 해석이다.
 
-**전작권·주한미군.** 하원 NDAA는 28,500명 하한과 전작권 완료 자금 제한을 담았고 상원 군사위안은 2030년까지 분기 보고를 요구한다([Stars and Stripes](https://www.stripes.com/theaters/asia_pacific/2026-07-28/usfk-congress-house-ndaa-south-korea-22386400.html), [Korea Times](https://www.koreatimes.co.kr/foreignaffairs/20260619/senate-defense-bill-includes-provision-calling-for-quarterly-pentagon-report-on-opcon-transfer)). 58차 SCM은 내년 초로 밀렸다([경향신문](https://www.khan.co.kr/article/202610281812001/)). 트럼프 임기 안 2028년 전환을 노리는 정부로서는 행정부 동의만으로 끝나지 않는 일이 늘어난다. 주한미군 감축 우려는 줄지만 전작권 시간표에는 부담이다. 동맹의 안정과 자주권 목표가 서로 다른 방향으로 움직이는 셈이다.
+**전작권·주한미군.** 하원 NDAA는 28,500명 하한과 전작권 완료 자금 제한을 담았고 상원 군사위안은 2030년까지 분기 보고를 요구한다([Stars and Stripes](https://www.stripes.com/theaters/asia_pacific/2026-07-28/usfk-congress-house-ndaa-south-korea-22386400.html), [Korea Times](https://www.koreatimes.co.kr/foreignaffairs/20260619/senate-defense-bill-includes-provision-calling-for-quarterly-pentagon-report-on-opcon-transfer)). 58차 SCM은 내년 초로 밀렸다([경향신문](https://www.khan.co.kr/article/202610281812001/)). 트럼프 임기 안 2028년 전환을 노리는 정부로서는 행정부 동의만으로 끝나지 않는 일이 늘어난다. 이러한 조항이 최종 법제화된다면 주한미군 감축 우려가 줄지만 전작권 시간표에는 부담이 된다. 12월 표결 경과상 아직 확정된 권한이나 의무로 볼 수 없다. 동맹의 안정과 자주권 목표가 서로 다른 방향으로 움직이는 셈이다.
+
+## 12월 후속: 국방수권법 표결 실패, 핵잠 협정은 여전히 과제
+
+미 하원은 12월 16일 2027 회계연도 국방수권법안(H.R.11244)의 신속 처리 표결을 찬성 205·반대 216으로 부결했다([미 하원 표결 기록](https://clerk.house.gov/votes/2026366)). 상원도 12월 20일 S.4784 심의에 들어가기 위한 토론종결 표결에서 찬성 56·반대 42로 필요한 60표를 얻지 못했다([미 상원 표결 기록](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)). 이 두 표결은 법안 제정 실패를 확정한 것은 아니나 합의된 새 국방수권법이 아직 제정되지 않았음을 보여 준다. 119대 의회 임기가 끝나는 1월 3일까지의 후속 처리를 확인해야 하며, 조선·주한미군·전작권 관련 초안 조항은 확정법으로 볼 수 없다. 반도체 세액공제 연장도 별도의 입법 결과를 확인하지 못했다.
+
+한국 국방부는 12월 23일 범정부 핵추진잠수함 협의체 제3차 회의에서 국내 특별법 심사 상황을 공유하고 미국과의 협의를 가속하는 방안을 논의했다고 밝혔다. 12월 29일에는 관계부처 설명에서 핵잠 관련 미국과 별도 협정 체결 필요성이 다시 확인됐다([국방부](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795219), [연합뉴스](https://www.yna.co.kr/view/AKR20261229098451504?section=politics%2Fall)). 이는 새로운 협의 추진이지 2차 한미 실무회담 개최나 협정 체결을 의미하지 않는다. 앞서 12월 15일 한미 국방장관 공동발표문도 내년 초 안보협의회의에서 전작권 목표연도를 발표하는 논의를 추진한다고 밝혔다([국방부](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794155)).
 
 ## 시장은 무엇을 봤나
 
@@ -121,8 +129,15 @@ KEI의 분석처럼 이 MOU는 조약이 아니라 "관세 위협으로 집행"�
 - 2026-11-08: 상원 미판정 2석 집계와 인증 일정, 하원 집계, 백악관 비서실장 교체 반영
 - 2026-11-10: 미시시피·알래스카 개표 진행과 하원 집계 반영
 
+- 2026-12-31: 미 국방수권법 하원(12월 16일)·상원(20일) 표결 실패와 국방부 핵잠 협의체 23일 회의·29일 협정 필요 설명 반영. 최종 제정·2차 회담·세액공제 결과는 추적 유지.
+
 ## 출처
 
+- [H.R.11244 표결 결과 — 미 하원 Clerk (2026-12-16)](https://clerk.house.gov/votes/2026366)
+- [S.4784 심의 토론종결 표결 결과 — 미 상원 (2026-12-20)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)
+- [핵추진잠수함 범정부협의체 제3차 회의 — 국방부 (2026-12-23)](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795219)
+- [정부, 핵잠 연료 도입에 한미 별도협정 필요 — 연합뉴스 (2026-12-29)](https://www.yna.co.kr/view/AKR20261229098451504?section=politics%2Fall)
+- [한미 국방장관회담 공동발표문 — 국방부 (2026-12-17)](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794155)
 - [Colom leads Hyde-Smith by more than 2,500 votes — WLBT](https://www.wlbt.com/2026/11/09/colom-leads-hyde-smith-by-more-than-2500-votes-mississippi-awaits-final-senate-result/)
 - [Peltola inches further ahead — Anchorage Daily News](https://www.adn.com/politics/2026/11/09/mary-peltola-inches-further-ahead-of-sen-sullivan-in-alaskas-senate-race/)
 - [Mississippi Senate ballot fight — Democracy Docket](https://www.democracydocket.com/news-alerts/live-mississippi-senate-ballot-fight-heats-up/)
