@@ -1,9 +1,9 @@
 ---
-title: 딥마인드는 '스스로 진화하는 AI'를 인정했고, 영란은행은 비공개 암호 돌파구에 경고를 울렸다…속도는 주 단위로 빨라졌는데 방어선의 시계는 2031년에 멈춰 있다
+title: AI 연구소의 암호 위험 경고, 미국은 12월 전환 우선순위를 공개했다
 slug: 2026-11-30-ai-self-improvement-cryptography-voluntary-governance-gap
 topic: ai
 published_at: 2026-11-30T02:00:24+09:00
-summary: 2026년 11월 마지막 주말, 구글 딥마인드 수장은 재귀적 자기개선(RSI)이 제미나이 4 도약을 이끌었다고 인정했고, 가디언은 프런티어 연구소가 비공개 암호학 돌파구를 쥐고 있다는 학계·영란은행 경고를 보도했으며, 'AI의 대모' 페이페이 리마저 국방 AI의 불가피성을 시인했다. 이 글은 세 사건을 개별 뉴스가 아니라 '프런티어 연구소 자율 통제 모델'의 구조적 파산 신호로 본다. AI 능력은 주 단위로 가속하는데 정부·은행의 양자내성암호(PQC) 시계는 2031~2035년에 묶여 있어, 한국도 암호 민첩성과 공적 사전 검증 채널을 서둘러야 한다.
+summary: 11월 말 비공개 암호학 연구를 둘러싼 우려가 12월 미국 정부와 OpenAI·Anthropic의 공동 경보로 구체화됐다. 12월 30일 미국 정부는 일부 공개키 암호의 양자내성암호 전환을 앞당기라고 권고했다. 실제 암호 공격 성공이나 관련 연구 방법의 공개는 확인되지 않았다. 연구소의 능력 향상 속도와 제도적 검증·전환 속도의 격차가 한국에도 남은 과제다.
 tags:
   - 글로벌AI브리핑
   - 재귀적자기개선
@@ -13,24 +13,26 @@ tags:
   - 영란은행
   - 페이페이리
   - AI거버넌스
-updated_at: 2026-12-02T09:07:00+09:00
+updated_at: 2026-12-31T09:34:42+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-02T09:07:00+09:00
-    note: 월터 아이작슨 팟캐스트 페이페이 리 편(12월 1일) 공개 확인. 실제 녹음일이 AMD 합류 8개월 전(3월 10일)임을 반영
+    at: 2026-12-31T09:34:42+09:00
+    note: 미국 AI 연구소 12월 5일 공동 성명, 미국 정부 12월 30일 PQC 우선 전환 구체화 확인
   checkpoints:
     - date: 2026-12-31
-      note: OpenAI·Anthropic 이론 암호해독 연구 공개 여부 및 국정원 암호 키 관리 가이드라인 발표 확인
+      note: OpenAI·Anthropic 비공개 암호학 연구의 추가 공개 및 국정원 암호 키 관리 가이드라인 발표 확인
     - date: 2027-06-30
       note: 국정원 암호 안전성 기준·양자내성암호 전환 가이드북 최종 확정 및 한국 금융권 전환 일정 점검
 generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# 딥마인드는 '스스로 진화하는 AI'를 인정했고, 영란은행은 비공개 암호 돌파구에 경고를 울렸다…속도는 주 단위로 빨라졌는데 방어선의 시계는 2031년에 멈춰 있다
+# AI 연구소의 암호 위험 경고, 미국은 12월 전환 우선순위를 공개했다
 
-## 판단: 11월 마지막 주말의 세 뉴스는 'AI 성능 도약'이 아니라 '연구소 자율 통제 모델의 파산'을 동시에 증명했다
+## 판단: 비공개 위험을 공적 전환 일정에 연결해야 한다
+
+11월 말 학계·영란은행의 경고는 12월 들어 AI 연구소의 직접 확인과 정부의 구체적인 대응 권고로 이어졌다. 미국 정부는 12월 2일 일부 암호의 위험을 인정했고 30일 후속 성명에서 기존 공개키 암호 가운데 전환을 서둘러야 할 범주를 제시했다. 연구소는 연구 방법을 공개하지 않았다. 이제 논점은 모든 암호가 깨졌다는 추측이 아니라, 위험을 어떻게 검증하고 운영 환경의 암호를 신속하게 교체할지에 있다([NIST 공동 성명](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography), [Anthropic·OpenAI 공동 성명](https://www.anthropic.com/news/joint-statement-cryptography)).
 
 2026년 11월 28~29일(현지시각) 주말 사이 글로벌 AI 지형을 관통하는 세 갈래의 1차 보도와 인터뷰가 한꺼번에 쏟아졌다. 첫째, 구글 딥마인드 수장 코라이 카부크추오글루(Koray Kavukcuoglu)는 11월 29일 공개된 파이낸셜타임스(FT) 인터뷰에서 최근 수개월 사이 제미나이 4 계열 모델 네 종(Argon·Carbon·Hydrogen·Neon)을 연달아 내놓은 배경으로 AI가 스스로 다음 세대 모델 개발과 개선을 돕는 **재귀적 자기개선(RSI·Recursive Self-Improvement)**의 진전을 꼽았다([Financial Times](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1), [MLQ.ai](https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/), [OfficeChai](https://officechai.com/ai/googles-koray-kavukcuoglu-attributes-companys-recent-ai-progress-to-rsi/)). 둘째, 영국 일간 가디언은 11월 28일(UTC 18:37) 이론컴퓨터과학자 스콧 애런슨(Scott Aaronson)과 대학 보안 학자, 그리고 앤드류 베일리(Andrew Bailey) 영란은행 총재의 경고를 묶어 프런티어 AI 연구소들이 은행·정부의 암호 체계를 흔들 수 있는 비공개 암호학 '폭탄(bombshell)'을 쥐고 있을 수 있다는 공포가 확산하고 있다고 보도했다([The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)). 셋째, 2018년 구글의 국방부 프로젝트 메이븐(Project Maven) 논란 당시 "AI 무기화는 내 원칙에 깊이 반한다"고 선언했던 'AI의 대모' 페이페이 리(Fei-Fei Li·스탠퍼드 HAI 공동설립자 겸 AMD 수석과학자)가 11월 29일 포천(Fortune)이 선공개한 월터 아이작슨 팟캐스트 인터뷰에서 "우리가 만든 도구가 국방과 군사에 들어가지 않을 것이라고 상상하는 것은 현실적이지 않다"고 선회했다([Fortune](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/)).
 
@@ -71,6 +73,8 @@ model: gemini-4-neon-high
 
 그럼에도 이 소동이 가볍지 않은 이유가 바로 **구조적 정보 비대칭**이다. 애런슨은 그 구체적 내용을 "공식 기록(on the record)으로 말할 수 없다"고 적었고, OpenAI와 Anthropic은 가디언의 논평 요청에 구체적 발표를 내놓지 않았다([Scott Aaronson 블로그](https://scottaaronson.blog/?p=10387), [The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)). 이 공백 속에서 영국 중앙은행이 직접 움직였다. 앤드류 베일리 영란은행 총재는 11월 넷째 주 금융안정보고서(FSR) 기자회견에서 OpenAI·Anthropic의 암호학 돌파구 우려를 언급하며 "AI 기업들이 새 모델의 대중에 대한 공개에 신중해야 한다"고 주문했다([The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)). 11월 26일 발간된 영란은행 11월 금융안정보고서 본문은 프런티어 AI 에이전트와 오픈웨이트 모델의 발전이 사이버·운영 리스크를 끌어올리고 있다며, 시스템적으로 중요한 금융기관들은 영국 국가사이버보안센터(NCSC)의 국가 일정(2028년 말 전환 계획 수립, 2031년 말 최우선 업그레이드 완료, 2035년 말 전체 전환 완료)보다 **더 빠르게 양자내성암호(PQC)로 옮겨 가라**고 촉구했다([영란은행 금융안정보고서](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), [The Quantum Insider](https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/)). 유니버시티칼리지런던(UCL) 스티븐 머독(Steven Murdoch) 교수가 지적했듯 정부·기업이 잡아 둔 2032년 안팎의 전환 목표는 원래도 지키기 버거웠는데, 이제는 양자컴퓨터('Q-Day')가 아니라 **AI가 몇 주 또는 몇 달 만에 던질 수학적 변수**까지 동시에 대비해야 하는 처지가 됐다([The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)).
 
+**12월 31일 확인:** Anthropic과 OpenAI는 12월 5일 공동 성명에서 각각 미공개 모델을 시험하며 기존 암호의 수학적 약점을 찾았고 미국 정부에 신고했다고 밝혔다. 두 회사는 NIST 양자내성암호 표준과는 관련이 없고 일반 대중에게 임박한 위험도 없다는 입장이다. 연구 방법과 정확한 발견 시점은 공개하지 않기로 했으며, 자체 시스템의 양자내성암호 전환 목표를 2027년 상반기로 앞당겼다고 설명했다([두 회사 공동 성명](https://www.anthropic.com/news/joint-statement-cryptography)). 미 국가안보국(NSA) 등은 12월 2일 포괄적 전환 경고를 냈고, 30일 국가정보국장실·국가사이버국장실·NSA·사이버보안인프라보안국(CISA)·NIST가 후속 공동 성명으로 일부 공개키 암호의 우선 전환을 구체화했다. 오래된 DSA·일부 디피헬먼 그룹·페어링 기반 암호에는 즉시 대응을, 그 밖의 대상 타원곡선 암호에는 빠른 전환을 권고했다. 이 권고는 공격 재현 연구를 공개한 것이 아니며 모든 암호가 실전에서 해독됐다는 증거도 아니다([NSA 12월 2일 성명](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), [NIST 12월 30일 성명](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)).
+
 ```mermaid
 flowchart TD
   A["프런티어 AI 연구소의 세 가지 가속"] --> B["속도의 비대칭"]
@@ -79,10 +83,10 @@ flowchart TD
 
   B --> B1["RSI 기반 모델 출시 및 AI 수학 증명: 주~개월 단위"]
   B1 --> B2["국가 PQC 전환 및 핵심 SW 교체: 5~9년 단위 (2031~2035)"]
-  B2 --> E["기존 자율 통제 모델의 구조적 파산"]
+  B2 --> E["공적 검증과 전환 일정의 필요성"]
 
   C --> C1["비공개 연구소 내부 돌파구 및 비밀유지 장벽"]
-  C1 --> C2["중앙은행·학계의 검증 창구 부재 및 침묵의 루머 증폭"]
+  C1 --> C2["정부·연구소 공동 경보 이후에도 발견 방법은 비공개"]
   C2 --> E
 
   D --> D1["구글 무기 금지 서약 삭제(2025) 및 페이페이 리 국방 불가피론(2026.11)"]
@@ -113,7 +117,7 @@ flowchart TD
 ## 확인하지 못한 것
 
 - 파이낸셜타임스(FT)의 11월 29일자 코라이 카부크추오글루 인터뷰 원문([Financial Times](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1))은 유료 장벽으로 전체 문맥을 직접 열람하지 못했으며, FT 기사를 직접 인용·요약한 MLQ.ai와 OfficeChai의 11월 29일 보도 및 구글 공식 블로그를 교차 대조해 확인된 인용과 수치만 사용했다.
-- 스콧 애런슨이 언급한 "곧 공개될 이론 암호해독의 중대한 돌파구"의 구체적 논문 제목, 대상 알고리즘, 실제 공개 시점은 애런슨 본인이 비보도(off the record) 제약으로 밝히지 않았고 OpenAI·Anthropic도 11월 29일 기준 공식 확인을 내놓지 않아 확인하지 못했다.
+- 12월 5일 두 회사가 약점 발견 사실을 공식 확인했지만, 정확한 연구 방법과 시점은 비공개다. 30일 미국 정부의 전환 권고는 대상 암호 범주를 제시했을 뿐이다. 실제 공격 여부 및 국정원의 별도 암호 키 관리 가이드라인 본문이 공개됐는지는 12월 31일 오전 확인하지 못했다.
 - Anthropic과 OpenAI가 최근 공개한 `VP ≠ VNP` 증명 및 행렬곱 지수 관련 린(Lean) 증명 코드는 자동 형식 검증은 통과했으나 인간 수학계의 정식 동료 심사(peer review)가 완료되지 않았으며, 본 기사에서 코드 원문을 직접 검증하지는 못했다.
 - 한국 국가정보원·금융위원회·금융보안원이 이번 11월 영란은행 금융안정보고서와 AI 암호학 돌파구 경고에 대응해 국내 핵심 금융기관의 2031년 PQC 전환 기한을 추가로 앞당길 계획이 있는지, 혹은 미국·영국 AI 안전연구소와 비공개 사전 경보 채널을 운영 중인지에 대해서는 공식 입장을 확인하지 못했다.
 - 본문 중 11월 마지막 주말의 세 사안을 '프런티어 연구소 자율 통제 모델의 구조적 파산'으로 연결한 분석, 딥마인드의 RSI 가속과 인간 감독 선언 사이의 구조적 긴장 평가, 페이페이 리의 발언을 민간 자율 윤리 시대의 종료로 해석한 대목, 그리고 한국의 PQC·사전 검증·국방 AI 감사 과제 제언은 확인된 1차 사실에 근거한 이 글의 해석과 판단이다.
@@ -123,8 +127,13 @@ flowchart TD
 
 - 2026-12-02: 월터 아이작슨 팟캐스트 페이페이 리 편(8화, 12월 1일) 정식 공개 및 실제 녹음일(2026년 3월 10일·AMD 합류 8개월 전) 확인 반영, 12월 1일 확인 일정 제거
 
+- 2026-12-31: 미국 AI 연구소 12월 5일 공동 성명 및 미국 정부 30일 양자내성암호 전환 권고 확인. 연구 방법 공개와 국정원 키 관리 가이드라인 추적은 유지.
+
 ## 출처
 
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography — Anthropic·OpenAI (2026-12-05)](https://www.anthropic.com/news/joint-statement-cryptography)
+- [Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities — NSA (2026-12-02)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)
+- [USG Follow-Up Joint Statement on Post Quantum Cryptography — NIST (2026-12-30)](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)
 - [Fei-Fei Li Taught AI to See. Now She Wants It to Understand the World (The Builders, Ep. 8) — Apple Podcasts (2026-12-01)](https://podcasts.apple.com/us/podcast/fei-fei-li-taught-ai-to-see-now-she-wants-it-to-understand/id6820674378?i=1000805011504)
 - [Fei-Fei Li says keeping AI out of warfare is not realistic — Crypto Briefing (2026-11-29)](https://cryptobriefing.com/fei-fei-li-ai-warfare-inevitable/)
 - [Google DeepMind chief says recent leap in AI capabilities is fuelled by self-improvement — Financial Times (2026-11-29)](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1)
