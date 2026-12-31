@@ -15,11 +15,15 @@ tags:
   - KT
   - PublicAPI
   - AILiability
+updated_at: 2026-12-31T20:26:51+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T20:26:51+09:00
+    note: Early usage, reported fixes and January follow-up
   checkpoints:
-    - date: 2026-12-30
-      note: Verify conclusion of Modu AI public tester program (80 evaluators, 150 awards) and disclosure of defect fixes
+    - date: 2027-01-31
+      note: Check tester program selection results, aggregate defect report and actual rollout of planned year-end features
     - date: 2027-01-31
       note: Verify release of KRW 170B GPU performance-allocation criteria and Kakao LG Smart TV integration launch
     - date: 2027-03-31
@@ -96,17 +100,34 @@ For Modu AI to mature from a headline-friendly giveaway into durable sovereign A
 - **Harmonize user protections and agent liability**: Establish a unified floor for data retention, user log access, and mandatory error insurance across all taxpayer-funded public agents rather than leaving citizens to navigate three incompatible corporate disclaimers.
 - **Repeal the evaluator non-disclosure clause and set a multi-year fiscal cap**: Publish aggregated defect and bias reports from the December 15–30 tester program, and report binding 2027–2030 inference-cost ceilings and paid-tier boundaries to the National Assembly as NABO recommended.
 
+## December 31 follow-up: Public usage data and the boundary of delegated work
+
+On December 18, MSIT reported that during the first three days after launch the three services averaged 2.033 million total daily users and 631,000 active daily users; cumulative app downloads reached 1.201 million and the tester program had received around 2,500 use-case submissions ([MSIT release](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794540)). The active count was roughly 31% of the reported total, not a measure of task completion, unique monthly users or accuracy. The official [tester program](https://ai4all.go.kr/page/press/experience) specified automatic closure after December 30 and selection results in January. The deadline has passed, but the aggregate defect report and final selections have not been independently verified.
+
+MSIT's December 21 and 29 materials reported specific improvements: fixing character-display errors in Toktokbaksa, repairing Eumcube's iOS identity-verification link, addressing interrupted A.ll calls, and improving reasoning, contacts and transit directions ([December 21 fixes](https://www.korea.kr/multi/visualNewsView.do?newsId=148978377), [December 29 improvements](https://www.korea.kr/multi/visualNewsView.do?newsId=148978903)). These are the ministry's reported fixes, not an independent benchmark. A separate December 29 notice listed increased call capacity, immediate execution of scheduled tasks and conversational train booking as planned before year-end, not as verified deployments ([MSIT feature plans](https://www.korea.kr/multi/visualNewsView.do?newsId=148978897)).
+
+On December 30, the government announced interim guidance for AI agents calling public institutions. Identity-dependent inquiries are to be redirected to the person or another appropriate channel, while urgent reports involving life or physical safety are accepted and routed. Staff may end abusive, repetitive or excessively long calls, and developers are advised to identify the agent and respect a staff member's decision to end a conversation ([government guidance](https://m.korea.kr/news/policyNewsView.do?newsId=148979038)). This begins to define operational boundaries; it is not a comprehensive statutory compensation scheme. The public-value test should include completed tasks, errors, recovery and human workload as well as traffic.
+
 ## What We Could Not Verify
 
-- **Post-launch active users (DAU), query volume, and outage impact**: As of December 17, 2026, neither MSIT nor the three consortia had disclosed actual user counts, daily queries, or the number of citizens affected by the December 15 morning outages.
+- **Sustained usage, total query volume and outage impact**: The December 18 release provides initial daily usage, but full-month or deduplicated usage, daily query totals, the impact of the launch-day outage and independent defect-resolution measures remain unverified. The tester program's final results and year-end feature deployment status also remain open.
 - **Per-query inference cost and private consortium co-investment**: Beyond the KRW 250 billion 2027 public appropriation, private cash, personnel, and compute spending by SKT, Kakao, and KT—and actual unit inference costs—remain undisclosed.
 - **Exact split and scoring weights for the KRW 170 billion GPU pool**: MSIT stated that baseline versus performance-weighted ratios and scoring rubrics are still under discussion.
 - **Underlying test suites and raw scores behind the "90% of foreign paid AI" claim**: Consortium officials acknowledged differing internal methods at the December 14 briefing without releasing raw figures.
 - **Timeline for opening public APIs to outside startups and final terms of SKT's agent-error insurance**: Neither was finalized as of December 17.
 - **Scope of editorial interpretation**: The KRW 1 trillion four-year floor projection (KRW 250 billion × 4 years), the critique of unlimited free B2C subsidies, concerns over incumbent oligopoly and startup crowding-out, and the criticism of the tester non-disclosure clause represent this article's interpretation grounded in verified primary sources.
 
+## Update history
+
+- 2026-12-31: Added the December 18 initial usage data, the December 21 and 29 reported fixes and plans, and the December 30 public-sector telephone guidance. Tester results and actual feature deployment remain to be checked in January.
+
 ## Sources
 
+- [Initial usage and tester program — MSIT (2026-12-18)](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794540)
+- [Reported service fixes — MSIT (2026-12-21)](https://www.korea.kr/multi/visualNewsView.do?newsId=148978377)
+- [Reported reasoning and service improvements — MSIT (2026-12-29)](https://www.korea.kr/multi/visualNewsView.do?newsId=148978903)
+- [Planned year-end features — MSIT (2026-12-29)](https://www.korea.kr/multi/visualNewsView.do?newsId=148978897)
+- [Interim guidance on AI-agent telephone consultations — government (2026-12-30)](https://m.korea.kr/news/policyNewsView.do?newsId=148979038)
 - [Nationwide Free Domestic AI Service 'Modu AI' Officially Launches — Korea.kr / MSIT (2026-12-14)](https://www.korea.kr/news/policyNewsView.do?newsId=148977912)
 - [Three Consortia (SKT, Kakao, KT) Selected for 'Modu AI' Project — Korea.kr / MSIT (2026-08-28)](https://www.korea.kr/news/policyNewsView.do?newsId=148970838)
 - [Modu AI Public Tester Program Guidelines (80 Evaluators, 150 Praise Awards, Non-Sharing Clause) — Modu AI Official Portal / MSIT & NIPA (2026-12-15)](https://ai4all.go.kr/page/press/experience)
