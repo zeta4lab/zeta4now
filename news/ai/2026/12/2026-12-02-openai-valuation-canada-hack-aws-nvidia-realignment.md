@@ -15,11 +15,15 @@ tags:
   - SpaceX
   - 세레브라스
   - Nemotron4
+updated_at: 2026-12-31T09:34:42+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T09:34:42+09:00
+    note: Nemotron 3.5 Decision 12월 15일 공개·Gimlet Cloud 분리 추론 16일 가동 확인, Cerebras Cloud 자체 출시 미확인
   checkpoints:
     - date: 2026-12-31
-      note: 엔비디아 8B 판단 모델 Nemotron 3.5 Decision 및 Cerebras Cloud 내 GB300-CS3 분리 추론 연내 출시 여부 확인
+      note: Cerebras Cloud 자체의 GB300-CS3 분리 추론 연내 출시 여부 확인(Gimlet Cloud 가동과 구분)
     - date: 2027-03-31
       note: OpenAI-AWS Daybreak 사이버 방어 크레딧(최대 2,500만 달러) 만료 및 엔비디아 Nemotron 4 Super 출시 확인
     - date: 2027-06-30
@@ -84,8 +88,10 @@ model: gemini-4-neon-high
 그런데 바로 그 시각, 의회 담장 밖 GTC 워싱턴 D.C.에서 엔비디아가 쏟아낸 발표 세 건은 엔비디아의 전략이 이미 '지상 데이터센터용 단일 GPU 판매'를 넘어섰음을 보여 준다.
 
 - **SpaceX와의 궤도 데이터센터('NVIDIA Space Computing' · 'Kyber Galaxy')**: 엔비디아는 SpaceX와 공동 설계한 우주용 AI 서버 **Kyber Galaxy**를 공개했다. 72개 Rubin GPU와 36개 Vera CPU를 NVLink로 묶은 **Vera Rubin NVL72**의 연산 밀도를 내방사선·단일사건오류(SEU) 복구·무케이블 설계를 적용해 **지상 시스템 대비 3분의 1 크기**로 압축했고, 100% 태양광과 우주 진공 복사냉각을 쓰는 SpaceX 저궤도 **Starmind** 위성에 통합해 지구 관측 데이터 처리와 에이전트 추론 연산을 궤도로 확장하겠다는 구상이다([NVIDIA SpaceX 발표](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)). 일론 머스크 SpaceX CEO는 성명에서 "연산을 두기에 가장 경제적으로 설득력 있는 곳은 우주가 될 것"이라며 스타십 완전 재사용을 전제로 내세웠다([NVIDIA SpaceX 발표](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)).
-- **경쟁사 세레브라스(Cerebras)와의 분리 추론(disaggregated inference) 동맹**: 더 실질적이고 즉각적인 충격파는 웨이퍼스케일 AI 칩 경쟁사 세레브라스와의 다년 전략 제휴다. 초기 솔루션은 긴 프롬프트 처리(**프리필·prefill**)를 **엔비디아 GB300 NVL72** 랙에, 초고속 토큰 생성(**디코드·decode**)을 **세레브라스 CS-3 웨이퍼스케일 엔진**에 분담시키고, 오픈소스 추론 오케스트레이션 소프트웨어 **NVIDIA Dynamo**와 RoCE 기반 KV 캐시 전송(Cerebras KVPortal)으로 두 시스템을 하나의 클러스터처럼 묶는다([NVIDIA 세레브라스 발표](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)). 올해 안에 Cerebras Cloud로 제공되고 고객 데이터센터 배치도 이미 시작됐으며, 2027년에는 Vera Rubin NVL72와 Cerebras CS-4·CS-5로 확장하고 NVLink Fusion·MGX 개방 아키텍처 연동까지 검토한다([NVIDIA 세레브라스 발표](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)).
-- **오픈웨이트 에이전트 모델(Nemotron 4)과 위험 평가 표준(Model Risk Bench)**: 엔비디아는 장시간 코딩·지식 작업 에이전트를 겨냥해 토큰 생성 처리량을 최대 **5배** 높인 오픈웨이트 모델군 **Nemotron 4 Super**(2027년 초 출시)와 이달 출시될 8B 경량 판단 모델 **Nemotron 3.5 Decision**, 로보틱스 월드 액션 모델 **GR00T 2**, 생물학 모델 **CodonFM 5B**를 공개하며 **Nemotron Coalition** 파트너로 한국 **NAVER**를 비롯해 미스트랄·퍼플렉시티와 신규 보안 파트너 ReversingLabs·Veracode를 명시했다([NVIDIA 오픈모델 발표](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx)). 동시에 마이크로소프트 및 리눅스 재단 산하 오픈 시큐어 AI 얼라이언스(Open Secure AI Alliance)와 함께 오픈웨이트 모델의 사이버·데이터·편향 위험을 평가하고 사후학습으로 완화하는 **Model Risk Bench**를 출범시켜, 독립 벤치마크 기관 Artificial Analysis의 Safety Index와 연동했다([NVIDIA 오픈모델 발표](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx), [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/)).
+- **경쟁사 세레브라스(Cerebras)와의 분리 추론(disaggregated inference) 동맹**: 더 실질적이고 즉각적인 충격파는 웨이퍼스케일 AI 칩 경쟁사 세레브라스와의 다년 전략 제휴다. 초기 솔루션은 긴 프롬프트 처리(**프리필·prefill**)를 **엔비디아 GB300 NVL72** 랙에, 초고속 토큰 생성(**디코드·decode**)을 **세레브라스 CS-3 웨이퍼스케일 엔진**에 분담시키고, 오픈소스 추론 오케스트레이션 소프트웨어 **NVIDIA Dynamo**와 RoCE 기반 KV 캐시 전송(Cerebras KVPortal)으로 두 시스템을 하나의 클러스터처럼 묶는다([NVIDIA 세레브라스 발표](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)). 12월 1일 발표 당시 올해 안에 Cerebras Cloud로 제공할 예정이었고 고객 데이터센터 배치도 이미 시작됐으며, 2027년에는 Vera Rubin NVL72와 Cerebras CS-4·CS-5로 확장하고 NVLink Fusion·MGX 개방 아키텍처 연동까지 검토한다([NVIDIA 세레브라스 발표](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)).
+- **오픈웨이트 에이전트 모델(Nemotron 4)과 위험 평가 표준(Model Risk Bench)**: 엔비디아는 장시간 코딩·지식 작업 에이전트를 겨냥해 토큰 생성 처리량을 최대 **5배** 높인 오픈웨이트 모델군 **Nemotron 4 Super**(2027년 초 출시)와 12월 15일 실제 공개된 8B 경량 판단 모델 **Nemotron 3.5 Decision**, 로보틱스 월드 액션 모델 **GR00T 2**, 생물학 모델 **CodonFM 5B**를 공개하며 **Nemotron Coalition** 파트너로 한국 **NAVER**를 비롯해 미스트랄·퍼플렉시티와 신규 보안 파트너 ReversingLabs·Veracode를 명시했다([NVIDIA 오픈모델 발표](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx)). 동시에 마이크로소프트 및 리눅스 재단 산하 오픈 시큐어 AI 얼라이언스(Open Secure AI Alliance)와 함께 오픈웨이트 모델의 사이버·데이터·편향 위험을 평가하고 사후학습으로 완화하는 **Model Risk Bench**를 출범시켜, 독립 벤치마크 기관 Artificial Analysis의 Safety Index와 연동했다([NVIDIA 오픈모델 발표](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx), [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/)).
+
+**12월 31일 확인:** 엔비디아가 배포한 모델 카드에는 Nemotron 3.5 Decision 8B의 Hugging Face 및 자체 API 카탈로그 공개일이 12월 15일로 명시돼 있다. 정해진 선택지 중 분류·도구 선택·상위 모델이나 사람에게 넘길지 등의 판단을 맡기는 특화 모델이다. 실제 8.49B 파라미터라고 공개됐으며, 큰 모델을 대체한다거나 자체 판단만으로 안전을 보장한다는 의미는 아니다([NVIDIA 모델 카드](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16), [NVIDIA API Catalog](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard)). 세레브라스는 12월 16일 GB300 NVL72와 CS-3를 결합한 **Gimlet Cloud**의 운영환경 배치를 발표했다. 이는 분리 추론 구현 확인이지만 12월 1일 예고한 **Cerebras Cloud 자체 서비스** 출시를 입증하지는 않으므로 별도로 확인한다([Cerebras 발표](https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production)).
 
 이 글은 엔비디아의 세 발표를 단순한 신제품 나열이 아니라 **통제권 재배치 전략**으로 해석한다. SpaceX 궤도 데이터센터는 지상 전력망·냉각수·인허가 병목을 우회하는 장기 서사이고, 세레브라스 제휴는 추론 에이전트 시대에 단일 GPU만으로 초저지연 디코드 수요를 다 감당하기 어렵다는 기술적 현실을 인정하되 경쟁 칩을 **NVIDIA Dynamo 소프트웨어 생태계 안으로 포섭**해 주도권을 지키는 수다. 여기에 오픈웨이트 모델과 Model Risk Bench 표준까지 쥐면, 의회가 칩 수출통제를 죄고 프런티어 연구소가 감속을 외쳐도 엔비디아는 소프트웨어·평가·이기종 인프라의 관문을 계속 장악하게 된다. 이는 해석이다.
 
@@ -121,8 +127,17 @@ flowchart TD
 - 엔비디아와 SpaceX가 발표한 'Kyber Galaxy' 궤도 데이터센터의 정확한 첫 발사 일정, 총 위성 배치 수량, 궤도 추론 단가는 12월 1일 공식 보도자료에 명시되지 않아 확인하지 못했다.
 - 본문 중 12월 1일의 네 사건을 '자발적 감속에서 유료 AI 방어세·이기종 인프라 재배치로의 전환'으로 규정한 분석, OpenAI의 AWS 제휴 확대를 적자 압박에 따른 상용 선회로 읽은 해석, 엔비디아-세레브라스 동맹을 Dynamo 중심 포섭 전략으로 본 평가, 그리고 한국의 공공망·보안 예산·반도체 대응 과제 제언은 확인된 1차 사실 위에 세운 이 글의 해석과 판단이다.
 
+- 12월 31일 오전 확인 결과, Cerebras Cloud가 동일한 엔비디아·세레브라스 조합을 직접 판매 또는 제공 개시했다는 공식 발표는 확인하지 못했다. Gimlet Cloud의 운영 개시와는 별개다.
+
+## 갱신 기록
+
+- 2026-12-31: Nemotron 3.5 Decision 12월 15일 공개와 Gimlet Cloud 16일 운영 환경 배치 확인, Cerebras Cloud 자체 출시 추적 유지.
+
 ## 출처
 
+- [NVIDIA Nemotron 3.5 Decision 8B 모델 카드 — NVIDIA (2026-12-15)](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
+- [Nemotron 3.5 Decision 8B — NVIDIA API Catalog](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard)
+- [Gimlet Labs Deploys Ultrafast Inference Cluster Powered by NVIDIA and Cerebras into Production — Cerebras (2026-12-16)](https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production)
 - [People must remain in control of the future — OpenAI (2026-11-30)](https://openai.com/index/people-must-remain-in-control-of-the-future/)
 - [OpenAI and AWS expand partnership at re:Invent — OpenAI (2026-12-01)](https://openai.com/index/openai-aws-reinvent-2026/)
 - [AWS Continuum adds end-to-end security for AI agents — Amazon / AWS (2026-12-01)](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents)
