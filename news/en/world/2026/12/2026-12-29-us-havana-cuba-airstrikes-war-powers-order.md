@@ -4,7 +4,7 @@ slug: 2026-12-29-us-havana-cuba-airstrikes-war-powers-order
 topic: world
 lang: en
 published_at: 2026-12-29T12:40:00+09:00
-updated_at: 2026-12-31T09:33:58+09:00
+updated_at: 2026-12-31T09:41:32+09:00
 summary: The administration sent Congress a written War Powers notification, according to December 30 reporting citing the letter. The UN Security Council took no action on December 29. Notification is not legislative authorization or proof of international-law justification.
 tags:
   - United-States
@@ -17,7 +17,7 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-31T09:33:58+09:00
+    at: 2026-12-31T09:41:32+09:00
     note: December 30 reporting confirms delivery of written War Powers notification; legality remains disputed
   checkpoints:
     - date: 2027-01-04
@@ -34,9 +34,9 @@ model: gemini-4-neon-xhigh
 
 ## Verdict: The legal threshold for force is at stake
 
-The United States conducted military action against Cuba, prompting Havana to announce the severance of diplomatic relations and request an emergency Security Council session. The Council held its 10314th meeting on December 29; members discussed and criticized the action, but no Council measure was adopted. No resolution vote or actual U.S. veto has been verified ([UN meeting record](https://transcripts.un.org/en/sc/10314), [AP](https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895)).
-
 On December 30, Lawfare published reporting on the presidential letter sent to Congress on December 29, and AP separately reported that Congress had been formally notified ([Lawfare](https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes), [AP](https://apnews.com/article/b782ff947a267a61e2a59167f03ff15a)). The letter invokes presidential constitutional authority. The notification is distinct from congressional authorization and does not establish that the action was lawful.
+
+The United States conducted military action against Cuba, prompting Havana to announce the severance of diplomatic relations and request an emergency Security Council session. The Council held its 10314th meeting on December 29; members discussed and criticized the action, but no Council measure was adopted. No resolution vote or actual U.S. veto has been verified ([UN meeting record](https://transcripts.un.org/en/sc/10314), [AP](https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895)).
 
 The central question is whether the use of force can be justified without publicly demonstrated evidence of an imminent attack. The administration maintains that it faced a direct threat; its account does not establish that legal conclusion, and its justification remains contested. The article's assessment is that normalizing preventive force without adequate evidence weakens the international standard and congressional oversight.
 
@@ -97,6 +97,8 @@ Beyond immediate consular safety, Seoul faces three policy imperatives.
 - December 30, 2026: Updated the UN meeting result and congressional reporting distinctions, corrected the diagram and removed the outdated comparison graphic from the article.
 
 - 2026-12-31: Reflected reported written notification to Congress, distinguishing it from authorization and statutory compliance; updated the diagram and table.
+
+- 2026-12-31: Placed the reported congressional notification first, preserving the distinction between notice and authorization.
 
 ## Sources
 
