@@ -12,11 +12,15 @@ tags:
   - Golden Dome
   - Reconnaissance satellites
   - Arms control
+updated_at: 2026-12-31T09:35:25+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T09:35:25+09:00
+    note: Dec. 9 Air Force secretary remarks distinguish 2027 funded-dependent orbital test target from verified completion.
   checkpoints:
-    - date: 2026-12-31
-      note: Whether the first Golden Dome space-based interceptor test takes place by year end
+    - date: 2027-01-31
+      note: Check appropriations and official schedule for Golden Dome space-based testing (editorial check date, not test date)
 generated_by: claude
 model: claude-opus-5-5
 ---
@@ -46,7 +50,11 @@ On September 14 U.S. Air Force Secretary Troy Meink disclosed that the Space For
 
 On December 1 President Donald Trump said "we're testing a lot of things in space, also" and that the United States leads because of the Space Force ([Euronews](https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says)). A Pentagon official said the event shows that space is "broadly recognized and treated as a warfighting domain", adding that this is why the Space Force was created ([TWZ](https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test)).
 
-Nothing shows the two countries' weapons are alike. China's is a kinetic weapon according to anonymous sources; the type of America's is undisclosed. What is alike is the logic. China says it opposes weaponizing space while neither confirming nor denying the test, and the United States calls its weapons defensive while not saying what they are. The United States is also developing space-based interceptors for Golden Dome. According to an August report, it planned a first test before the end of this year and orbital flight demonstrations in 2027 ([Army Recognition](https://www.armyrecognition.com/news/army-news/2026/pentagon-golden-dome-space-interceptor-tests-2026)). A proposal to ban the other side's test would catch its own plan first. This article sees that as the background to Washington not using the word "violation".
+Nothing shows the two countries' weapons are alike. China's is a kinetic weapon according to anonymous sources; the type of America's is undisclosed. What is alike is the logic. China says it opposes weaponizing space while neither confirming nor denying the test, and the United States calls its weapons defensive while not saying what they are. The United States is also developing space-based interceptors for Golden Dome. An August report described a then-planned first test before year-end and orbital flight demonstrations in 2027 ([Army Recognition](https://www.armyrecognition.com/news/army-news/2026/pentagon-golden-dome-space-interceptor-tests-2026)). A proposal to ban the other side's test would catch its own plan first. This article sees that as the background to Washington not using the word "violation".
+
+## December 9 update: the 2027 orbital test target is conditional on funding
+
+On December 9, U.S. Air Force Secretary Troy Meink said at a public event that the United States was targeting an orbital test in 2027, contingent on funding. Ground testing is distinct from orbital testing; this review did not establish that an orbital test occurred in 2026. Nor did his remarks establish a fixed 2027 test date ([Reuters](https://www.investing.com/news/world-news/us-plans-space-weapon-test-in-2027-air-force-chief-says-5077063), [Air & Space Forces](https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/)). The earlier forecast and its actual implementation must be distinguished. Both appropriations and the development of international norms remain matters to follow.
 
 ## Korea: five eyes are not protected by a pledge
 
@@ -67,8 +75,14 @@ This article sees three tasks for Korea.
 - China's foreign ministry says it supports negotiating a legal instrument on arms control in space. If real talks begin, the "blank in the rules" judgment weakens.
 - We found no official Korean government position and no threat assessment for the 425 satellites.
 
+## Update Log
+
+- 2026-12-31: Added the Air Force secretary’s December 9 conditional 2027 orbital testing target; no confirmation of an orbital test in 2026.
+
 ## Sources
 
+- [Air Force secretary remarks on the conditional 2027 test target — Reuters (2026-12-09)](https://www.investing.com/news/world-news/us-plans-space-weapon-test-in-2027-air-force-chief-says-5077063)
+- [Coverage of the same remarks — Air & Space Forces (2026-12-09)](https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/)
 - [China Tested New Space Weapon In October, Sources Tell Reuters — Reuters/HuffPost](https://www.huffpost.com/entry/china-new-space-weapon-test_n_6b0eff47e4b0d91a180472b7/amp)
 - [Pentagon confirms China tested a space weapon — CBS News](https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/)
 - [Pentagon "Aware" Of Chinese Space-Based Weapon Test — TWZ (2026-12-01)](https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test)

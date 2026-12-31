@@ -11,11 +11,15 @@ tags:
   - 골든돔
   - 정찰위성
   - 군비통제
+updated_at: 2026-12-31T09:35:25+09:00
 tracking:
   status: ongoing
+  last_update:
+    at: 2026-12-31T09:35:25+09:00
+    note: 미 공군장관 12월 9일 공개 발언에 따라 실제 궤도 시험은 2027년 예산 조건부 목표로 구분. 연내 실시 결과 미확인
   checkpoints:
-    - date: 2026-12-31
-      note: 골든돔 우주 기반 요격체 첫 시험의 연내 실시 확인
+    - date: 2027-01-31
+      note: 골든돔 우주 기반 시험 관련 예산 및 공식 일정 확인(편집상 점검일, 시험일 아님)
 generated_by: claude
 model: claude-opus-5-5
 ---
@@ -45,7 +49,11 @@ model: claude-opus-5-5
 
 12월 1일 도널드 트럼프 대통령은 "우리도 우주에서 많은 것을 시험하고 있다"고 했고, 우주군 덕분에 앞서 있다고 했다([유로뉴스](https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says)). 국방부 관계자는 이번 일이 우주가 "전투 영역으로 널리 인식되고 다뤄진다"는 점을 보여 준다고 했고, 이것이 우주군을 만든 이유라고 덧붙였다([TWZ](https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test)).
 
-두 나라의 무기가 같다고 볼 근거는 없다. 중국 것은 익명 소식통이 말한 운동에너지 무기이고, 미국 것은 종류가 공개되지 않았다. 닮은 것은 논리다. 중국은 우주 무기화에 반대한다면서 시험을 확인도 부인도 하지 않았고, 미국은 방어라고 부르며 종류를 말하지 않는다. 미국은 골든돔의 우주 기반 요격체도 개발하고 있다. 8월 보도로는 올해 안에 첫 시험을 하고 2027년 궤도 비행 시연을 할 계획이었다([아미레커그니션](https://www.armyrecognition.com/news/army-news/2026/pentagon-golden-dome-space-interceptor-tests-2026)). 상대의 시험을 금지하자고 하면 자기 계획부터 걸린다. 이 글은 이것이 워싱턴이 '위반'이라는 말을 쓰지 않은 배경이라고 본다.
+두 나라의 무기가 같다고 볼 근거는 없다. 중국 것은 익명 소식통이 말한 운동에너지 무기이고, 미국 것은 종류가 공개되지 않았다. 닮은 것은 논리다. 중국은 우주 무기화에 반대한다면서 시험을 확인도 부인도 하지 않았고, 미국은 방어라고 부르며 종류를 말하지 않는다. 미국은 골든돔의 우주 기반 요격체도 개발하고 있다. 8월 보도 당시에는 올해 안 첫 시험과 2027년 궤도 비행 시연을 계획한 것으로 소개됐다([아미레커그니션](https://www.armyrecognition.com/news/army-news/2026/pentagon-golden-dome-space-interceptor-tests-2026)). 상대의 시험을 금지하자고 하면 자기 계획부터 걸린다. 이 글은 이것이 워싱턴이 '위반'이라는 말을 쓰지 않은 배경이라고 본다.
+
+## 12월 9일 후속: 궤도 시험은 예산 조건부 2027년 목표
+
+미 공군장관 트로이 마인크는 12월 9일 공개 행사에서 미국의 궤도 시험을 예산 확보를 전제로 2027년에 목표로 하고 있다고 밝혔다. 지상 시험과 궤도 시험은 다른 단계이고, 2026년 안에 궤도 시험을 실시했다는 근거는 이번 점검에서 확인되지 않았다. 2027년도 시험 날짜를 확정한 발표도 아니다([로이터](https://www.investing.com/news/world-news/us-plans-space-weapon-test-in-2027-air-force-chief-says-5077063), [Air & Space Forces](https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/)). 이 발언을 근거로 연내 시험 예고와 실제 실행 가능성을 구분한다. 예산과 규범 논의가 각각 어떤 속도로 진행되는지가 남은 확인 사항이다.
 
 ## 한국: 다섯 기의 눈은 서약으로 지켜지지 않는다
 
@@ -66,8 +74,14 @@ model: claude-opus-5-5
 - 중국 외교부는 우주 군비통제의 법적 문서 협상을 지지한다고 밝혔다. 실제 협상이 열리면 '규칙의 빈칸' 판단은 약해진다.
 - 한국 정부의 공식 입장과 425 위성에 대한 위협 평가는 찾지 못했다.
 
+## 갱신 기록
+
+- 2026-12-31: 미 공군장관의 12월 9일 발언에 따라 2027년 궤도 시험 조건부 목표 반영, 실제 2026년 궤도 시험 여부는 미확인.
+
 ## 출처
 
+- [미 공군장관의 2027년 조건부 궤도 시험 목표 발언 — 로이터 (2026-12-09)](https://www.investing.com/news/world-news/us-plans-space-weapon-test-in-2027-air-force-chief-says-5077063)
+- [같은 발언 현장 보도 — Air & Space Forces (2026-12-09)](https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/)
 - [China Tested New Space Weapon In October, Sources Tell Reuters — Reuters/HuffPost](https://www.huffpost.com/entry/china-new-space-weapon-test_n_6b0eff47e4b0d91a180472b7/amp)
 - [Pentagon confirms China tested a space weapon — CBS News](https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/)
 - [Pentagon "Aware" Of Chinese Space-Based Weapon Test — TWZ (2026-12-01)](https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test)
