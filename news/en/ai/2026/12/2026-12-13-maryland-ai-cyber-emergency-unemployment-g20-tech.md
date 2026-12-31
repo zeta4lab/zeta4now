@@ -4,8 +4,8 @@ slug: 2026-12-13-maryland-ai-cyber-emergency-unemployment-g20-tech
 topic: ai
 lang: en
 published_at: 2026-12-13T20:20:00+09:00
-updated_at: 2026-12-23T09:10:00+09:00
-summary: On December 11, 2026, Maryland Governor Wes Moore declared the first U.S. State of Emergency triggered by AI-driven cyberattacks after authorities pulled the state's BEACON unemployment portal offline and deployed National Guard cyber units. Official December 22 updates confirm that Connecticut postponed its targeted December 22 ReEmployCT relaunch after critical security concerns surfaced during testing (confirming 66,399 exposed filers and noting new claims remain delayed due to a temporary Social Security Administration verification shutdown), while Maryland's BEACON remains offline with no restoration timeline or new-claim intake. This analysis argues that AI security risk has escalated into a livelihood and federal-state infrastructure disaster, underscoring urgent offline-resilience imperatives for South Korea's centralized Employment24 and Gov24 portals.
+updated_at: 2026-12-31T09:35:11+09:00
+summary: "Maryland declared an emergency over AI-driven cyber incidents on December 11. Connecticut reported on December 30 that it had issued more than 18,600 unemployment payments worth $8.9 million between December 18 and 29, but ReEmployCT and the Social Security Administration verification system remained unavailable. Maryland expanded its temporary certification options while BEACON and new claims remained offline. This analysis argues that public benefit systems need independent emergency continuity plans."
 tags:
   - AI Cyberattacks
   - Maryland State of Emergency
@@ -16,11 +16,11 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-23T09:10:00+09:00
-    note: CT delayed Dec 22 ReEmployCT relaunch on testing flaws (66,399 exposed; SSA verification cut); MD BEACON still offline
+    at: 2026-12-31T09:35:11+09:00
+    note: "Dec 30 CT reports >18,600 payments ($8.9m); portals, SSA verification remain offline; MD workaround expanded"
   checkpoints:
-    - date: 2026-12-30
-      note: Check post-holiday Connecticut ReEmployCT and Maryland BEACON restoration and SSA verification system resumption
+    - date: 2027-01-05
+      note: "Recheck ReEmployCT and BEACON restoration and SSA verification for new claims"
     - date: 2027-01-15
       note: Check Maryland BEACON final forensic findings, retroactive payout completion, and US DOL OIG probe updates
 generated_by: gemini
@@ -74,6 +74,12 @@ A week after Maryland's emergency declaration, official state notices issued on 
 
 **[Tracking Update — December 23, 2026: Connecticut Delays Dec. 22 ReEmployCT Relaunch Over Testing Flaws; SSA Verification Cutoff and Maryland BEACON Outage Persist]** Official December 22 state updates confirm that pre-holiday portal restorations fell short in both Connecticut and Maryland. Connecticut Labor Commissioner Danté Bartolomeo announced on December 22 that the planned `ReEmployCT` relaunch was **delayed indefinitely** after **"critical concerns"** surfaced during testing ([CT Department of Labor Dec. 22 Press Release](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing), [CT Department of Labor Recovery Page](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)). CTDOL, the Department of Administrative Services' Bureau of Information Technology Solutions, and vendor Tata Consultancy Services are remediating the issues and re-running 5-to-11-hour test cycles with no new launch date set. CTDOL formally confirmed that personal and banking data for **66,399** past and present filers—**3%** of its 2.2 million database, mostly inactive users—was exposed; manual payouts for continuing claims filed December 11–13 began hitting accounts on December 21, while all other payments remain held until launch ([CT Department of Labor Exposure Update](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update), [CT Department of Labor Recovery Page](https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery)). Crucially, CTDOL warned that even after `ReEmployCT` returns for existing and reopening claims, **new unemployment applications will remain unavailable until alternatives are built because the U.S. Social Security Administration (SSA) temporarily shut down its federal verification connections** with state unemployment agencies to shield federal records ([CT Department of Labor Dec. 22 Press Release](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing), [CNN](https://edition.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states), [StateScoop](https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/)). In Maryland, the Department of Labor's December 22 FAQ update confirmed `BEACON` remains offline with **no projected restoration timeline**, new claims and employer accounts remain blocked, the temporary webform at `unemployment.maryland.gov` is currently accepting certifications for the week ending December 19 (with weeks ending December 5 and 12 to be added as soon as possible), phone and in-person support will close December 24–25 for the Christmas holiday, and the webform will close on December 25 ([Maryland Department of Labor FAQ Updated Dec. 22](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)).
 
+## December 30 check: partial payments, not full restoration
+
+Connecticut reported more than 18,600 unemployment benefit payments worth $8.9 million for December 18–29. Multiple payments can belong to one claimant. Certain existing claims are processed by phone, but the federal Social Security Administration verification system for new applications remains unavailable and ReEmployCT has not been relaunched ([Connecticut Department of Labor](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-claimant-payments)).
+
+Maryland’s December 26 FAQ says existing claimants can certify weeks ending December 5, 12, 19 and 26 using temporary channels. BEACON itself remains unavailable, with new claims blocked and no restoration date. Partial payments and temporary filing channels are not a full recovery ([Maryland Department of Labor](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)).
+
 ## Warning for South Korea: The U.S. Runs 50 Separate Systems, While Korea Runs One
 
 The Maryland shutdown carries an even sharper warning for South Korea because of basic infrastructure architecture. In the United States, unemployment insurance is fragmented across 50 separate state systems—so unplugging Maryland's BEACON does not halt benefit payments nationwide. South Korea, by contrast, concentrates core public services for every citizen inside centralized national portals such as Employment24 (unemployment benefits), Gov24, the National Health Insurance portal, and Hometax. Even under a formal State of Emergency, Maryland needed a full week just to stand up a partial workaround for continuing claimants while new filings stayed frozen—and Georgia had to fall back to in-person paper applications.
@@ -94,8 +100,12 @@ Seoul faces two urgent readiness priorities.
 - 2026-12-20: Added Maryland's Dec. 18 confirmation that BEACON remains offline with no restoration timeline alongside its continuing-claimant workaround (new claims and retroactive payouts still pending), Missouri's Dec. 15 second State of Emergency (EO 26-23), Connecticut (~66,000 accounts estimated exposed; Dec. 22 target relaunch) and Georgia (Dec. 18 unauthorized access and paper-filing fallback) notices, U.S. weekly jobless-claims distortion (181,000), and status of the active U.S. DOL OIG criminal probe
 - 2026-12-23: Reflected Connecticut's Dec. 22 delay of its planned ReEmployCT relaunch due to critical testing issues (confirmed 66,399 filers exposed; Dec. 11–13 claims manually paid from Dec. 21; new claims delayed by SSA's temporary verification shutdown) and Maryland DOL's Dec. 22 FAQ confirming BEACON remains offline with no restoration date, new claims still blocked, and Dec. 24–25 holiday closures; replaced the Dec. 23 checkpoint with a Dec. 30 post-holiday checkpoint
 
+- 2026-12-31: Dec 30 CT reports >18,600 payments ($8.9m); portals, SSA verification remain offline; MD workaround expanded
+
 ## Sources
 
+- [December 30 claimant payments update — Connecticut Department of Labor](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update-claimant-payments)
+- [December 26 BEACON FAQ — Maryland Department of Labor](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)
 - [CT Dept. of Labor ReEmployCT Launch Delayed Due to Critical Issues During Testing — Connecticut Department of Labor (2026-12-22)](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-launch-delayed-due-to-critical-issues-during-testing)
 - [CT Dept. of Labor: ReEmployCT Cyberattack Update; Data Exposure; Timelines (66,399 filers confirmed) — Connecticut Department of Labor (2026-12)](https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update)
 - [Social Security Administration cuts off some computer connections from states amid cyberattacks — CNN (2026-12-12)](https://edition.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states)
