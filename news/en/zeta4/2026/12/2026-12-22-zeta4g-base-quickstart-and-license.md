@@ -1,11 +1,11 @@
 ---
-title: "Getting Started with Zeta4G Base v1.6.0: Safe Test-Home Quickstart, Licensing, and GraphRAG Indexing"
+title: "Getting started with Zeta4G Base v1.11.0 in a separate test home"
 slug: 2026-12-22-zeta4g-base-quickstart-and-license
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:10:00+09:00
-updated_at: 2026-12-26T13:30:00+09:00
-summary: "A practical developer walkthrough of installing Zeta4G Base v1.6.0 via Homebrew on Apple Silicon or Linux, testing safely in an unused test home without touching operating services, running GraphRAG indexing and MCP stdio bridges, upgrading safely, and reviewing Registered Use License 1.3—with links to the official wiki guides."
+updated_at: 2027-01-01T15:11:29+09:00
+summary: "Install Zeta4G Base v1.11.0 on Apple Silicon or Linux and try Cypher and GraphRAG in a separate home. Existing installations need a backup and a restart plan, including an ontology update for agent memory."
 tags:
   - Zeta4G
   - Homebrew
@@ -14,8 +14,8 @@ tags:
   - GraphRAG
   - MCP
   - openCypher
-generated_by: gemini
-model: gemini-4-neon-high
+generated_by: codex
+model: gpt-6
 series:
   slug: zeta4g-base-launch
   part: 3
@@ -23,11 +23,11 @@ series:
   in_feed: false
 ---
 
-# Getting Started with Zeta4G Base v1.6.0: Safe Test-Home Quickstart, Licensing, and GraphRAG Indexing
+# Getting started with Zeta4G Base v1.11.0 in a separate test home
 
 ## Installation, Enrollment, and Lifecycle at a Glance
 
-Zeta4G Base `v1.6.0` is distributed exclusively via the official Homebrew Tap (`zeta4lab/homebrew-tap`) for **Apple Silicon Macs (ARM64), Linux ARM64, and Linux x86_64** (Intel Macs are unsupported). A developer can go from a fresh terminal to a registered single-node graph, full-text, and vector database in a few verified commands, while complete production TLS/mTLS checklists and troubleshooting matrices live in the [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki).
+Zeta4G Base `v1.11.0` is distributed exclusively via the official Homebrew Tap (`zeta4lab/homebrew-tap`) for **Apple Silicon Macs (ARM64), Linux ARM64, and Linux x86_64** (Intel Macs are unsupported). A developer can go from a fresh terminal to a registered single-node graph, full-text, and vector database in a few verified commands, while complete production TLS/mTLS checklists and troubleshooting matrices live in the [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki).
 
 ![Warm studio editorial illustration of a minimalist workstation indexing translucent document cards into a glowing local database and emerald knowledge graph](./2026-12-22-zeta4g-base-quickstart-and-license/terminal-workspace.webp)
 
@@ -85,7 +85,7 @@ z4g shell "CREATE (n:Person {name: 'Ada'}) RETURN n.name"
 z4g shell "MATCH (n:Person) RETURN n.name LIMIT 10"
 ```
 
-You can also manage a local background test process with `z4g server start --profile local-test --no-auth` and `z4g server status`, or format output with `z4g shell --format json` and `--database`. Official Python (`neo4j`) and Node.js (`neo4j-driver`) Bolt drivers connect directly to `neo4j://127.0.0.1:9045`, and Rust applications can use the standalone [zeta4g-driver 0.2.0](https://crates.io/crates/zeta4g-driver/0.2.0) (specify port `9045` explicitly; live test evidence is for Linux ARM64 Base `1.5.0`, not a full Base `1.6.0` interoperability claim).
+You can also manage a local background test process with `z4g server start --profile local-test --no-auth` and `z4g server status`, or format output with `z4g shell --format json` and `--database`. Official Python (`neo4j`) and Node.js (`neo4j-driver`) Bolt drivers connect directly to `neo4j://127.0.0.1:9045`, and Rust applications can use the standalone [zeta4g-driver 0.2.0](https://crates.io/crates/zeta4g-driver/0.2.0) (specify port `9045` explicitly; live test evidence is for Linux ARM64 Base `1.5.0`, not a full Base `1.11.0` interoperability claim).
 
 For persistent `production` deployments using Homebrew services, initialize the separate Homebrew service home (`$(brew --prefix)/var/zeta4g`) only if it is new with TLS/mTLS certificates and CRLs, an Ed25519 JWT signing key, four 32-byte data-protection keys, an encrypted volume marker, and a one-time bootstrap credential (`/auth/bootstrap/complete`), then run `brew services start zeta4g` (`brew services` manages `zeta4gd` only, not `zeta4g-mcp` or `zeta4g-auth`). Keep the three CLI authentication commands distinct:
 
@@ -130,13 +130,16 @@ To connect general MCP clients (such as Codex, Claude Code, or Google Antigravit
 
 Running `zeta4g-mcp` without `--memory-policy`, `--personal-memory`, or `--memory-accounts` exposes general graph and RAG tools (`cypher_query`, `hybrid_search`, `corpus_*`). For memory-only policies and remote HTTPS `/oauth/mcp` + `zeta4g-auth` provisioning, follow the [Remote Personal OAuth and Memory MCP Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Remote-Personal-OAuth-and-Memory-MCP); for Codex and Claude Code Pantry setups, see Part 4 and the [Zeta4G Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki).
 
-## Step 4: Safe Upgrades and Backups
+## Upgrading an existing installation
 
-Installing via Homebrew does not configure scheduled backups automatically. Before every `brew upgrade`, follow a strict backup-first sequence:
+Before switching from the test home to an existing service, compare `ZETA4G_HOME` with the directory used by the service manager. Do not repeat initialization in a populated home. Homebrew does not schedule backups for you.
 
-1. Create an encrypted binary backup (`.z4gb` via `z4g admin backup`) and keep off-host copies of `license-v2/`, protection keys, and configuration (if running `zeta4g-auth`, stop it cleanly and copy its SQLite database, any `-wal` file, and sibling `.record-key` together).
-2. Stop the server (`brew services stop zeta4g`) and run `brew update && brew upgrade zeta4lab/tap/zeta4g`. Upgrade `zeta4g-auth` and `zeta4g-mcp` together if used, and allow `POST /personal-workspaces` on the issuer behind any filtering proxy when using `v1.6.0` account folders.
-3. Verify `z4g setup --status`, restart the services, and confirm health and queries.
+1. Block external requests and drain writes. While Base is running, make an encrypted backup and a logical snapshot. Protect the registration, keys, settings and a consistent copy of the authorization database. A logical snapshot can include secret values stored in personal memory.
+2. Stop the managed services and run `brew update && brew upgrade zeta4lab/tap/zeta4g`. Check v2 registration with `z4g setup --status`. Verify that all five executables report 1.11.0. Start Base first.
+3. For existing 2.x agent memory installations, follow the [memory guide](https://github.com/zeta4lab/homebrew-tap/wiki/Remote-Personal-OAuth-and-Memory-MCP). Register the new `zeta4g-mcp --memory-schema` output in the same database and run `zeta4g-mcp --memory-init`. A graph-only installation can skip this step.
+4. Start MCP and then the authorization service. Check existing reads and writes, and verify that revoked connections still fail before reopening traffic. Work uploads require a separate grant.
+
+To return to 1.10.0, pause external access and stop MCP and the authorization service. Roll back the authorization service first. Remove `records` if present. Return Base to 1.10.0, register ontology 2.1.0 and initialize it before starting the previous MCP. Preserve revocations and any new writes after reopening. For archives containing work steps, use Zeta4G 1.11.0 or later with support for ontology 2.2.0.
 
 For hardware replacement or a lost `install.pk8`, transfer registration on the new machine with `z4g setup --transfer` (30-day cooldown applies). Complete backup, JSON snapshot migration (`z4g admin export`/`import`), and durable audit verification (`z4g admin audit verify`) procedures are documented in the [Backup, Restore, Upgrade, and Troubleshooting Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Backup-Restore-Upgrade-and-Troubleshooting).
 
@@ -158,16 +161,18 @@ Polar Software, Inc. manages billing and cancellation through [My License](https
 
 ## Notes on Data
 
-- Commands, paths, and license rules were cross-checked against `zeta4lab/homebrew-tap` `v1.6.0` (`Formula/zeta4g.rb`, `README.md`, public wiki) and `license.zeta4.net/base/en/` as of December 26, 2026.
+- See the [official installation guide](https://license.zeta4.net/base/en/) and the [Homebrew wiki](https://github.com/zeta4lab/homebrew-tap/wiki) for setup and usage terms.
 - Server `v1.0.1` and newer releases use `Registered Use License 1.3`, while `v1.0.0` retains `Registered Use License 1.2`.
 - Production TLS certificate issuance, CRL distribution, key generation, and firewalling must follow your organization's own security policies.
 
 ## Update Log
 
 - 2026-12-26: Cross-checked all commands against Base `v1.6.0` and the official wiki; added dedicated test-home safety warnings, the `local-test`-to-`production` constraint, `z4g auth` vs `z4g memory` vs `z4g setup` distinctions, verified `zeta4g-index` and `z4g search` options, upgrade/backup summaries, and Base and Pantry wiki links.
+- 2027-01-01 · Updated installation, memory service upgrades and rollback for Base v1.11.0.
 
 ## Sources
 
+- [Zeta4G Base v1.11.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.11.0)
 - [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki)
 - [Installation and Licensing — Base Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Installation-and-Licensing)
 - [Local Quickstart and Graph Queries — Base Wiki](https://github.com/zeta4lab/homebrew-tap/wiki/Local-Quickstart-and-Graph-Queries)
