@@ -4,7 +4,7 @@ slug: 2026-12-22-zeta4g-base-architecture-and-roadmap
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:05:00+09:00
-updated_at: 2027-01-01T15:11:29+09:00
+updated_at: 2027-01-01T17:32:53+09:00
 summary: "When can a search see a document edited in the same transaction? We trace read visibility and timeouts, measure the five v1.11.0 downloads and examine the changes in memory ontology 2.2.0."
 tags:
   - Zeta4G
@@ -123,7 +123,7 @@ Within the publicly released Base `1.11.0` stack, the [Remote Personal OAuth and
 
 ## Per-database ontologies and work steps
 
-A notable feature highlighted in the Base `1.11.0` documentation is **per-database ontology scoping**. Whereas earlier ontologies resided solely in the shared system scope, Base `1.11.0` lets operators pass `--database <name>` (or the HTTP `x-zeta4g-database` header) to create and evolve database-scoped ontologies that override any same-named shared ontology inside that database. For instance, creating a `catalog` ontology in both `sales` and `support` lets `sales` define `Product`, run `VALIDATE ONTOLOGY FOR :Product`, and preview changes with `evolve --dry-run` without affecting `support` (`z4g` and `zeta4gd` should be upgraded together when using `--database` scoping).
+Base supports both shared and **database-scoped ontologies**. This distinction was already documented in the [v1.6.0 feature series](https://github.com/zeta4lab/zeta4now/pull/257) and is separate from memory ontology 2.2.0 introduced with the work-record changes in v1.11.0. Operators can pass `--database <name>` (or the HTTP `x-zeta4g-database` header) to create and evolve database-scoped ontologies that override any same-named shared ontology inside that database. For instance, creating a `catalog` ontology in both `sales` and `support` lets `sales` define `Product`, run `VALIDATE ONTOLOGY FOR :Product`, and preview changes with `evolve --dry-run` without affecting `support` (`z4g` and `zeta4gd` should be upgraded together when using `--database` scoping).
 
 Alongside custom ontologies, Base ships a built-in `agent-memory` ontology supporting eight structured memory types—`decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, and `episode`—which underpins the `Zeta4G Pantry` (`0.6.2`) workflow examined in Part 4.
 
