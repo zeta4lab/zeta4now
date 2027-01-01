@@ -3,7 +3,7 @@ title: "Zeta4G Base v1.11.0에서 그래프·전문·벡터 검색이 같은 시
 slug: 2026-12-22-zeta4g-base-architecture-and-roadmap
 topic: zeta4
 published_at: 2026-12-22T09:05:00+09:00
-updated_at: 2027-01-01T15:11:29+09:00
+updated_at: 2027-01-01T17:32:53+09:00
 summary: "한 트랜잭션에서 방금 고친 문서는 언제 검색에 나타날까. Base v1.11.0의 조회와 시간 초과 처리, 다섯 패키지의 실제 압축 크기, 온톨로지 2.2.0의 변화를 살펴본다."
 tags:
   - Zeta4G
@@ -122,7 +122,7 @@ Base v1.11.0에서는 읽기만 끝낸 트랜잭션의 시각 정보를 회수�
 
 ## 데이터베이스별 온톨로지와 작업 단계
 
-Base `1.11.0` 위키에서 돋보이는 기능 중 하나는 **DB별 온톨로지 범위 분리**다. 기존 온톨로지가 공용(시스템) 범위에 저장됐다면, Base `1.11.0`에서는 `z4g ontology --database <name>`(HTTP 요청 시 `x-zeta4g-database` 헤더)로 특정 데이터베이스에만 적용되는 온톨로지를 독립 관리할 수 있으며, 같은 이름의 공용 온톨로지가 있을 때 해당 DB 안에서는 DB별 온톨로지가 우선한다. 예를 들어 `sales`와 `support` 데이터베이스 각각에 `catalog` 온톨로지를 만들어 `sales`에만 `Product` 클래스를 정의하고 Cypher로 `VALIDATE ONTOLOGY FOR :Product` 검증이나 `evolve --dry-run` 사전 점검을 실행해도 두 DB의 모델은 서로 간섭하지 않는다(이 기능을 쓸 때는 `z4g`와 `zeta4gd`를 함께 업그레이드해야 한다).
+Base는 공용 온톨로지와 **DB별 온톨로지**를 모두 지원한다. 이 범위 구분은 이미 [v1.6.0 특집 자료](https://github.com/zeta4lab/zeta4now/pull/257)에 문서화됐으며, v1.11.0에서 작업 기록 기능과 함께 추가된 메모리 온톨로지 2.2.0과는 별개다. `z4g ontology --database <name>`(HTTP 요청 시 `x-zeta4g-database` 헤더)로 특정 데이터베이스에만 적용되는 온톨로지를 독립 관리할 수 있으며, 같은 이름의 공용 온톨로지가 있을 때 해당 DB 안에서는 DB별 온톨로지가 우선한다. 예를 들어 `sales`와 `support` 데이터베이스 각각에 `catalog` 온톨로지를 만들어 `sales`에만 `Product` 클래스를 정의하고 Cypher로 `VALIDATE ONTOLOGY FOR :Product` 검증이나 `evolve --dry-run` 사전 점검을 실행해도 두 DB의 모델은 서로 간섭하지 않는다(이 기능을 쓸 때는 `z4g`와 `zeta4gd`를 함께 업그레이드해야 한다).
 
 여기에 더해 AI 에이전트를 위한 내장 `agent-memory` 온톨로지가 제공돼 `decision`, `discovery`, `bugfix`, `constraint`, `preference`, `procedure`, `task`, `episode` 8가지 유형의 기억을 전용 메모리 데이터베이스에 구조화해 저장하고 회상할 수 있다. 이 구조가 4부에서 다룰 `Zeta4G Pantry` (`0.6.2`) 플러그인의 기반이 된다.
 
