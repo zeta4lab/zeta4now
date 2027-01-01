@@ -1,11 +1,11 @@
 ---
-title: "A Rust Graph Database in One Brew Command: Zeta4G Base on Homebrew Through v1.6.0"
+title: "Zeta4G Base v1.11.0 on Homebrew improves repeated reads and adds agent work records"
 slug: 2026-12-22-zeta4g-base-homebrew-launch
 topic: zeta4
 lang: en
 published_at: 2026-12-22T09:00:00+09:00
-updated_at: 2026-12-26T13:30:00+09:00
-summary: "Zeta4Lab distributes its single-node Rust graph database, Zeta4G Base, via its official Homebrew Tap—progressing from the initial v1.3.0 launch to v1.6.0 as of December 26, 2026. This updated cover story traces the five-binary package, the v1.3.0 to v1.6.0 release history, historical v1.3.0 TCK evidence, the 365-day card-free trial, Base-only release scope, Pantry 0.3.0-beta.12 for Codex and Claude Code, and the official wikis."
+updated_at: 2027-01-01T15:11:29+09:00
+summary: "Zeta4G Base v1.11.0 reduces memory growth during repeated reads and keeps readiness checks consistent during audit writes. A separate CLI permission lets personal accounts submit agent work records."
 tags:
   - Zeta4G
   - Homebrew
@@ -14,8 +14,8 @@ tags:
   - GraphRAG
   - MCP
   - openCypher
-generated_by: gemini
-model: gemini-4-neon-high
+generated_by: codex
+model: gpt-6
 series:
   slug: zeta4g-base-launch
   part: 1
@@ -23,28 +23,30 @@ series:
   in_feed: true
 ---
 
-# A Rust Graph Database in One Brew Command: Zeta4G Base on Homebrew Through v1.6.0
+# Zeta4G Base v1.11.0 on Homebrew improves repeated reads and adds agent work records
 
-## Zeta4G Base on Homebrew at a Glance (v1.3.0 to v1.6.0)
+## What happens on repeated reads
 
-Zeta4Lab distributes the single-node `Base` edition of `Zeta4G`, its Rust-based graph database, through the official Homebrew Tap ([`zeta4lab/homebrew-tap`](https://github.com/zeta4lab/homebrew-tap)). When this special issue first published on December 22, 2026, the current public release was the multi-platform [v1.3.0 release](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.3.0) (published December 21, 2026). Following security patches and cross-device personal memory updates, the latest public release as of December 26, 2026 is [v1.6.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.6.0). Developers on Apple Silicon macOS, Linux ARM64, and Linux x86_64 can run `brew install zeta4lab/tap/zeta4g` to install five native binaries at once: the database server (`zeta4gd`), unified CLI (`z4g`), MCP bridge (`zeta4g-mcp`), RAG/GraphRAG indexer (`zeta4g-index`), and optional standalone OAuth authorization server (`zeta4g-auth`).
+A service that opens the same graph for every document view has two memory costs to watch. One is the cost of a single query. The other is the memory still in use an hour later. [Zeta4G Base v1.11.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.11.0) releases timestamps that completed reads no longer need and verifies node audit records one at a time.
 
-Zeta4 Now is also operated by Zeta4Lab; this updated cover story draws strictly from public GitHub releases, signed release manifests, the Homebrew Formula, public license terms, and the official documentation wikis. Only the single-node `Base` edition is publicly distributed via Homebrew; the `HA` and `GX` cluster editions are not publicly released. For complete installation, operational runbooks, and troubleshooting references, see the [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki) and the [Zeta4G Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki).
+A readiness probe could previously read an audit chain just before an append and then compare it with the head just after the append. Even a healthy server could fail that test. The probe now reads both values from the same snapshot.
+
+Zeta4Lab operates both Zeta4 Now and Zeta4G. This feature draws on public releases, signed manifests, installation guides and documentation.
 
 ![Isometric architectural editorial illustration depicting a glowing emerald crystalline graph core connecting five modular tools to Apple Silicon and Linux workstations](./2026-12-22-zeta4g-base-homebrew-launch/hero-launch.webp)
 
 *Photo: Zeta4 Now (AI-generated image) · Source: https://now.zeta4.net · License: Zeta4 Now Original*
 
-| Category | Zeta4G Base Public Specification (Latest `v1.6.0` as of Dec 26, 2026) |
+| Item | Base v1.11.0 |
 |---|---|
 | Distribution | Official Homebrew Tap only (`brew install zeta4lab/tap/zeta4g`) |
 | Supported platforms | Apple Silicon macOS (ARM64), Linux ARM64, Linux x86_64 (Intel Macs unsupported) |
 | Bundled binaries (5) | `zeta4gd` (Base server), `z4g` (unified CLI), `zeta4g-mcp` (MCP bridge), `zeta4g-index` (RAG/GraphRAG indexer), `zeta4g-auth` (optional remote OAuth server, bundled since `v1.2.0`, not auto-started) |
 | Core capabilities | Property graph + OpenCypher (HTTP `9044` & Bolt `9045`) + gRPC (`9046`) + shared & per-database ontologies + single-MVCC-snapshot BM25 full-text & HNSW vector search |
-| Standards verification | Initial multi-platform `v1.3.0` (Dec 21, 2026) release notes bind Linux ARM64 Base and CLI packages to all 3,897 strict openCypher TCK scenarios and protocol checks, with `1.2.1 -> 1.3.0` upgrade checks on all 3 platforms (`v1.6.0` notes do not publish a separate TCK count) |
+| Linux ARM64 verification | 3,897 strict openCypher TCK scenarios, 245 HTTP, Bolt and CLI functional checks, 14 extended checks |
 | Trial & license | `Registered Use License 1.3`, 365-day card-free trial via Polar, optional US$5 or ₩7,000 per device/month, recovery mode (read/backup/export) after expiry |
 | Public edition scope | Single-node `Base` only on Homebrew (`HA` and `GX` cluster editions are not publicly released) |
-| Agent & driver ecosystem | `Zeta4G Pantry` (`0.3.0-beta.12`) for Codex CLI and Claude Code in [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plugins); Rust Bolt driver [`zeta4g-driver`](https://github.com/zeta4lab/zeta4g-driver) `0.2.0` (live-tested on Linux ARM64 Base `1.5.0`) |
+| Integrations | [Pantry 0.6.2](https://github.com/zeta4lab/zeta4g-plugins/releases/tag/v0.6.2) supports Codex, Claude Code and Antigravity CLI. The Rust Bolt driver is installed separately. |
 | Official wikis | [Base Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki) · [Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki) |
 
 ## Watch the Official Zeta4G Intro Short
@@ -53,9 +55,9 @@ The official Zeta4Lab YouTube channel ([`@zeta4lab`](https://www.youtube.com/@ze
 
 [Still re-explaining yesterday's decisions? | Zeta4G #Shorts — Official Zeta4Lab YouTube](https://www.youtube.com/shorts/DUCXGlKG7cA)
 
-## Five Native Rust Binaries and the Evolution from v1.3.0 to v1.6.0
+## The five programs installed by Homebrew
 
-Running retrieval-augmented generation (RAG), GraphRAG, or persistent memory for AI coding agents on a developer workstation or self-managed server often requires gluing together a graph database, a keyword search engine, a vector index, a document ingestion pipeline, and an MCP gateway across separate runtimes. As defined in [`Formula/zeta4g.rb`](https://github.com/zeta4lab/homebrew-tap/blob/main/Formula/zeta4g.rb), Zeta4G Base packages those capabilities into five native Rust binaries with no JVM or external runtime dependency. Across all five compressed `.tar.gz` archives combined, the `v1.6.0` footprint is 31.51 MiB on macOS ARM64, 33.52 MiB on Linux ARM64, and 36.09 MiB on Linux x86_64 (compared with 31.03 MiB, 33.01 MiB, and 35.53 MiB in the initial `v1.3.0` release).
+Running `brew install zeta4lab/tap/zeta4g` installs the server, CLI, indexer, MCP bridge and authorization server. Local queries can run without starting the optional OAuth service.
 
 ```mermaid
 flowchart LR
@@ -80,42 +82,36 @@ Between the initial multi-platform `v1.3.0` launch on December 21 and `v1.6.0` o
 - **[v1.5.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.5.0) (Dec 25, 2026)**: Added account-level personal repository registration (paired with Pantry `0.3.0-beta.11+`), letting an owner link a GitHub repository to an existing personal project once so Codex and Claude Code recognize verified clones and linked worktrees on other devices.
 - **[v1.6.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.6.0) (Dec 26, 2026)**: Added account-wide personal folders and GitHub owner rules across devices (paired with Pantry `0.3.0-beta.12`), checked locally before contacting GitHub while still requiring individual repository links and existing personal projects with write access. The Base `1.6.0` public wiki also documents database-scoped ontologies (`--database`) and Base large-RAG ingestion limits.
 
-## Historical TCK Evidence, Drivers, and Signed Supply-Chain Artifacts
+[v1.7.1](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.7.1) added algorithms over a selected subgraph. [v1.8.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.8.0) added checks for file and commit references on personal memories. [v1.9.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.9.0) linked projects to approved repositories. [v1.9.1](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.9.1) fixed rollback when a deadline expires before commit and search visibility within a transaction.
 
-Evaluating query compatibility and supply-chain provenance requires separating historical release records from newer patch notes. The strict [openCypher](https://opencypher.org/) Technology Compatibility Kit (TCK) record of 3,897 passing scenarios and protocol checks is explicitly documented in the **`v1.3.0` release notes for the Linux ARM64 packages**; subsequent releases (`v1.3.1` through `v1.6.0`) document targeted fixes and account-scoped features without publishing a separate re-run TCK figure.
+[v1.10.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.10.0) added a permission to handle secrets through a personal CLI connection. [v1.11.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.11.0) lets the owner authorize work uploads for specific agents separately. Operators should check that list because a record can include the original prompt.
 
-On the client side, `zeta4gd` exposes HTTP/HTTPS (`9044`), Bolt `4.4` and `5.0`–`5.4` (`9045`), and gRPC (`9046`), allowing direct connections from standard Python (`neo4j`) and Node.js (`neo4j-driver`) Bolt drivers. Zeta4Lab also published the standalone Apache-2.0 Rust Bolt driver [`zeta4lab/zeta4g-driver`](https://github.com/zeta4lab/zeta4g-driver) `v0.2.0` on [crates.io](https://crates.io/crates/zeta4g-driver/0.2.0) on December 26, 2026; its live integration evidence (302 default tests plus 21 live tests) was verified against official Linux ARM64 **Base `1.5.0`**, and is explicitly not claimed as a full Base `1.6.0` interoperability test. Separately, the earlier [`zeta4lab/zeta4g-tools`](https://github.com/zeta4lab/zeta4g-tools) repository is now archived as a retired `0.30.0` historical snapshot under Apache-2.0; current supported `z4g` CLI binaries are distributed through `zeta4lab/homebrew-tap`.
+## What the release checks cover
 
-Every release continues to ship verifiable supply-chain evidence. The `v1.6.0` release includes SHA-256 checksums (`checksums-1.6.0.sha256`), a signed release manifest (`release-manifest.json` and `release-manifest.signature`), the pinned public verification key (`production-release-signing-v2.pub`), a CycloneDX SBOM (`zeta4g-1.6.0-sbom.cdx.json`), a license BOM (`zeta4g-1.6.0-license-bom.json`), and third-party notices (`zeta4g-1.6.0-NOTICE`). The Homebrew Formula itself is generated deterministically from the signed release manifest rather than hand-edited.
+The [v1.11.0 release notes](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.11.0) report clean installs and upgrades from 1.10.0 on all three platforms. Linux ARM64 passed 3,897 strict openCypher TCK scenarios on the same source. The release server and CLI passed 245 functional checks and 14 extended cases. These checks do not establish a peak for a first query or a long-term memory ceiling.
 
-## 365-Day Card-Free Trial and Zero-Lock-In Recovery Mode
+To check a download, compare its name, byte count and SHA-256 with the platform entry in `release-manifest.json`. Verify the manifest signature with a trusted public key. The separate Rust driver `zeta4g-driver` 0.2.0 reports live compatibility tests against Base 1.5.0 on Linux ARM64.
+
+## The 365-day trial and recovery mode
 
 Zeta4G Base distributes under `Registered Use License 1.3`. As documented on the [Zeta4G Base English guide](https://license.zeta4.net/base/en/) and [Registered Use License 1.3](https://github.com/zeta4lab/homebrew-tap/blob/main/licenses/Registered-Use-1.3.txt), completing email verification through `z4g setup` starts a **365-day trial per device with no credit card required**, ending without any charge if no payment method is added.
 
 Users who opt to continue afterward can subscribe through Polar at **US$5 or ₩7,000 per device per month** in the currency selected at enrollment. If trial and paid access both expire, the server enters **recovery mode**, allowing existing data to be read, backed up, and exported without lock-in. Registration does not collect database contents, queries, documents, or ongoing usage telemetry, and signed leases verify offline. Registered users may run Base locally or on self-controlled remote and cloud servers for personal or internal organizational use; offering Zeta4G to third parties as SaaS, hosting, or a managed service requires separate written permission.
 
-## Base-Only Public Scope, the Pantry Ecosystem, and Official Wikis
+## Where to start
 
-As of December 26, 2026, only the single-node **`Base` edition** is publicly released via Homebrew. The `HA` and `GX` cluster editions are not publicly released, and the official Homebrew Tap Wiki explicitly scopes its documentation to Base alone.
-
-For AI coding agent workflows, it is important to distinguish **general MCP clients** from **Pantry's supported hosts**. `zeta4g-mcp` is a standard MCP bridge (local stdio or remote HTTPS `/oauth/mcp`) that can serve general MCP clients such as Codex, Claude Code, or Google Antigravity. By contrast, **`Zeta4G Pantry`** (`0.3.0-beta.12`) in [`zeta4lab/zeta4g-plugins`](https://github.com/zeta4lab/zeta4g-plugins)—which adds per-checkout checkpoints, lifecycle hooks, prompt optimization, and verified handoffs—officially supports **Codex CLI** ([`v0.3.0-beta.12`](https://github.com/zeta4lab/zeta4g-plugins/releases/tag/v0.3.0-beta.12)) and **Claude Code** ([`zeta4g-pantry--v0.3.0-beta.12`](https://github.com/zeta4lab/zeta4g-plugins/releases/tag/zeta4g-pantry--v0.3.0-beta.12)) only, and is not a ChatGPT or Antigravity (`agy`) plugin.
-
-The remaining three parts of this special issue cover the Base `v1.6.0` architecture, footprint, driver compatibility, and Base-only release scope (Part 2), a safe test-home quickstart, licensing, and GraphRAG indexing walkthrough (Part 3), and a technical look at Pantry `0.3.0-beta.12`'s cross-device account approval, autosave, and prompt optimization workflows (Part 4). For complete command references and troubleshooting runbooks, consult the [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki) and the [Zeta4G Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki).
-
-## Notes on Data
-
-- All technical details in this update are drawn strictly from public releases (`zeta4lab/homebrew-tap` `v1.3.0`–`v1.6.0`, `zeta4lab/zeta4g-plugins` `0.3.0-beta.12`, `zeta4lab/zeta4g-driver` `v0.2.0`), `Formula/zeta4g.rb`, official READMEs, the public Base and Pantry wikis, and `license.zeta4.net` as verified on December 26, 2026.
-- The 3,897 strict openCypher TCK pass record is attributed strictly to the Linux ARM64 packages in the `v1.3.0` (December 21, 2026) release notes; `v1.6.0` release notes do not publish a separate TCK re-run count.
-- Live integration evidence for `zeta4g-driver` `0.2.0` is bound to official Linux ARM64 Base `1.5.0`, not a full Base `1.6.0` interoperability claim or other platforms.
-- The `HA` and `GX` cluster editions are not publicly released, and no public release dates, specifications, or pricing have been announced for them.
+For a new installation, see the platform download table in Part 2 and the separate test home in Part 3. If you already run agent memory, follow the upgrade order in Part 3 and check the permissions described in Part 4.
 
 ## Update Log
 
 - 2026-12-22: Added the official English and Korean Zeta4G YouTube Shorts intro videos from `@zeta4lab`.
 - 2026-12-26: Updated for Zeta4G Base `v1.6.0` (summarizing `v1.3.1`–`v1.6.0` and `v1.6.0` archive sizes), Pantry `0.3.0-beta.12` (Codex and Claude Code), `zeta4g-driver` `0.2.0` (Base `1.5.0` evidence scope), `zeta4g-tools` archival status, and official Base and Pantry wiki links while distinguishing historical `v1.3.0` TCK evidence from `v1.6.0`.
+- 2027-01-01 · Updated repeated reads, work records and package verification for Base v1.11.0.
 
 ## Sources
 
+- [Zeta4G Base v1.11.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.11.0)
+- [Zeta4G Pantry v0.6.2](https://github.com/zeta4lab/zeta4g-plugins/releases/tag/v0.6.2)
 - [Zeta4G Homebrew Tap Wiki](https://github.com/zeta4lab/homebrew-tap/wiki)
 - [Zeta4G Pantry Plugins Wiki](https://github.com/zeta4lab/zeta4g-plugins/wiki)
 - [Zeta4G Base v1.6.0 Release Notes and Signed Manifest](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.6.0)
