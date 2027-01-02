@@ -1,9 +1,9 @@
 ---
-title: 르코르뉘 내각, 7차례 49.3·14건 불신임 넘겨 2027년 국가·사회보장예산안 최종 채택…10월 생활비 폭동·부분 통금에서 시작된 두 달의 예산 정국 의회 문턱 넘어
+title: 프랑스 2027년 예산·사회보장법, 헌법위 일부 위헌 심사 넘어 연내 공포…두 달 정국 마침표
 slug: 2026-10-19-france-riots-partial-curfews-lecornu-macron
 topic: world
 published_at: 2026-10-19T23:45:00+09:00
-updated_at: 2026-12-19T09:08:00+09:00
+updated_at: 2027-01-02T12:15:00+09:00
 tags:
   - 프랑스
   - 르코르뉘
@@ -12,24 +12,21 @@ tags:
   - 통행금지
   - 노란조끼
   - 고교생시위
-summary: 10월 17일 프랑스 전역의 생활비 항의 시위(내무부 집계 55만 명)와 약탈·방화, 부분 통행금지로 촉발된 두 달간의 정국이 12월 18일 2027년 사회보장재정법안(PLFSS)과 국가예산안(PLF)의 의회 최종 채택으로 마무리됐다. 르코르뉘 내각은 12월 8일부터 7차례 헌법 49.3조를 발동하고 좌파 야권의 불신임안 14건(18일 최종독회 4건 119·149·120·142표 부결)을 국민연합(RN)의 불참 속에 모두 넘기며, 2024년 하원 해산 이후 처음으로 특별법이나 오르도낭스 없이 연내 예산 의회 처리를 마쳤다. 이제 헌법위원회 심사와 마크롱 대통령의 연내 공포만 남았다.
+summary: 10월 17일 프랑스 전역의 생활비 항의 시위와 폭동, 부분 통행금지로 촉발된 두 달간의 정국이 2027년 국가예산법(Loi n° 2026-1330)과 사회보장재정법(Loi n° 2026-1331)의 연내 공포로 최종 마무리됐다. 헌법위원회(Conseil constitutionnel)는 12월 30일 두 법안의 예산 성실성 시비를 기각하고 본안 위헌 각 1건(주거수당·근로장려금 인상 백지위임, 병원 노쇼 과태료 'taxe lapin')과 절차상 위헌 조항만 삭제하는 일부 위헌·해석유보 결정을 내렸고, 마크롱 대통령은 당일 두 법안을 공포해 12월 31일 관보(JO n° 305)에 게재했다.
 generated_by: claude
 model: claude-fable-5-1
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-12-19T09:08:00+09:00
-    note: 12월 18일 하원 최종독회 불신임안 4건 부결(119·149·120·142표), 2027년 사회보장·국가예산안 의회 최종 채택(7회 49.3·14건 불신임) 반영
-  checkpoints:
-    - date: 2027-01-02
-      note: 2027년 국가·사회보장예산안 헌법위원회(Conseil constitutionnel) 위헌 심사 결정 및 마크롱 대통령 연내 공포 결과 확인
+    at: 2027-01-02T12:15:00+09:00
+    note: 12월 30일 헌법위 2026-919 DC·918 DC 일부 위헌 결정 및 마크롱 당일 공포(Loi 2026-1330·1331, 31일 관보 게재) 반영, 추적 종료
 ---
 
-# 르코르뉘 내각, 7차례 49.3·14건 불신임 넘겨 2027년 국가·사회보장예산안 최종 채택…10월 생활비 폭동·부분 통금에서 시작된 두 달의 예산 정국 의회 문턱 넘어
+# 프랑스 2027년 예산·사회보장법, 헌법위 일부 위헌 심사 넘어 연내 공포…두 달 정국 마침표
 
 ## 한눈에 보기
 
-10월 17일 프랑스 전역의 생활비 항의 시위와 폭동, 부분 통행금지에서 출발해 두 달 넘게 이어진 예산 정국이 12월 18일(현지시각) 저녁 의회 문턱을 넘었다. 프랑스 하원은 세바스티앵 르코르뉘 총리가 최종독회에서 발동한 마지막 헌법 제49조 3항(49.3)에 맞서 좌파 야권이 제출한 최후의 불신임안 4건(119·149·120·142표, 과반 288표 미달)을 국민연합(RN)의 불참 속에 모두 부결했고, 이에 따라 2027년 사회보장재정법안(PLFSS)과 국가예산안(PLF)이 의회에서 최종 채택됐다. 르코르뉘 내각은 7차례 49.3 발동과 14건의 불신임안을 모두 넘기며 2024년 하원 해산 이후 처음으로 특별법이나 오르도낭스(정부 명령) 없이 연내 예산 처리를 마쳤고, 이제 헌법위원회(Conseil constitutionnel) 심사와 에마뉘엘 마크롱 대통령의 공포만 남았다([LCP(종합)](https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d), [상원 입법서류 PLF](https://www.senat.fr/dossier-legislatif/pjlf2027.html), [상원 입법서류 PLFSS](https://www.senat.fr/dossier-legislatif/plfss2027.html)).
+10월 17일 프랑스 전역의 생활비 항의 시위와 폭동, 부분 통행금지에서 출발해 두 달 넘게 이어진 예산 정국이 2026년 12월 30일 헌법위원회(Conseil constitutionnel) 심사와 에마뉘엘 마크롱 대통령의 당일 공포, 12월 31일 관보(Journal officiel n° 305) 게재로 최종 마무리됐다. 세바스티앵 르코르뉘 내각은 12월 8일부터 7차례 헌법 제49조 3항(49.3)을 발동하고 좌파 야권의 불신임안 14건을 국민연합(RN)의 불참 속에 모두 넘겨 12월 18일 2027년 사회보장재정법안(PLFSS)과 국가예산안(PLF)의 의회 최종 채택을 마쳤고, 12월 30일 헌법위원회는 두 법안의 예산 성실성 위배 주장을 모두 기각하고 일부 조항만 위헌 삭제(Décision n° 2026-919 DC·n° 2026-918 DC)했다. 이에 따라 **2027년 국가예산법(Loi n° 2026-1330)**과 **2027년 사회보장재정법(Loi n° 2026-1331)**은 2024년 하원 해산 이후 처음으로 특별법이나 오르도낭스(정부 명령) 없이 연내 정식 법률로 발효됐다([헌법위원회 2026-919 DC](https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm), [헌법위원회 2026-918 DC](https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm), [상원 입법서류 PLF](https://www.senat.fr/dossier-legislatif/pjlf2027.html), [상원 입법서류 PLFSS](https://www.senat.fr/dossier-legislatif/plfss2027.html)).
 
 사태의 시작은 10월 19일 낮이었다. 세바스티앵 르코르뉘 프랑스 총리는 총리실(마티뇽)에서 부처 합동 위기대책회의를 연 뒤 "오늘 저녁을 위해 지사들에게 일정한 수의 통행금지를 발동하라고 요청했다. 부분적인 통행금지다"(J'ai demandé aux préfets de déclencher un certain nombre de couvre-feux pour ce soir, couvre-feux partiels)라고 밝혔다. 한국시각으로는 19일 저녁 7시 40분 무렵이었다. 그는 "파리 전체를 통행금지 아래 두는 것은 말이 안 된다"(Il n'est pas question de mettre tout Paris sous couvre-feu, ça n'aurait pas de sens)며 수도 전면 통금은 거부했고, 비상사태는 "필요하면" 선포할 수 있지만 지금은 통행금지가 "더 적합해 보인다"고 했다([Boursorama(로이터)](https://www.boursorama.com/bourse/actualites/en-direct-macron-refuse-la-demission-de-nunez-lecornu-demande-des-couvre-feux-2e2faec92c5c0c0b446dc1c561a89241), [France 24](https://www.france24.com/en/europe/20261019-live-france-macron-slams-unbridled-violence-protests-weekend-unrest)).
 
@@ -229,6 +226,14 @@ LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 
 
 르코르뉘 총리는 본회의 연단에서 2027년 재정적자를 GDP 대비 **5%**로 낮추고 막판 재정 건전화 규모를 **580억 유로**로 높인 최종안을 강조하며, 프랑스 10년물 국채 금리가 5% 아래로 내려온 점을 들어 "공공재정과 국익에 부합한다"고 자평했다. 타협이 무산된 배경으로는 "내년 대선과 총선의 그림자"를 지목했다. 반면 LFI 아드리앵 클루에 의원은 정부에 "르펜주의의 전달 벨트"라고 비판했고, 르코르뉘 총리는 "수치스러운 연설"이라고 맞받았다([LCP(종합)](https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d), [LCP(PLFSS)](https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions)). 의회 절차가 끝나면서 두 법안은 마크롱 대통령의 연내 공포와 2027년 1월 1일 발효를 앞두고 **헌법위원회(Conseil constitutionnel)** 심사로 넘어갔다. 르코르뉘 총리는 여권 내부에서도 반발이 컸던 4만 8,060유로 초과 합의퇴직·해고 위로금 소급 과세 조항에 대해 이례적으로 자신이 직접 헌법위원회에 제소하겠다고 밝혔고, 상원 우파·중도 다수파와 좌파 의원단도 별도 위헌 제소를 준비 중이다([LCP(종합)](https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d), [Public Sénat(헌법위 제소)](https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel)). 이로써 10월 17일 생활비 폭동에서 시작된 예산 정국은 하원 표결 한 번 거치지 못한 채 극우 국민연합의 불신임 불참에 기댄 7연속 49.3 통과로 의회 단계를 마무리했다. 이는 해석이다.
 
+## 12월 30~31일: 헌법위원회 일부 위헌·해석유보 결정과 마크롱 대통령의 연내 공포
+
+프랑스 헌법위원회(Conseil constitutionnel)는 12월 30일 2027년 국가예산안(PLF)과 사회보장재정법안(PLFSS)에 대해 모두 예산 성실성(sincérité) 위배 주장을 기각하고 일부 조항만 삭제하는 **일부 위헌·해석유보(Non conformité partielle - réserve)** 결정을 내렸다([헌법위 919 DC 보도자료](https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-919-dc-du-30-decembre-2026-communique-de-presse), [헌법위 918 DC 보도자료](https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse)). **국가예산안 결정(Décision n° 2026-919 DC)**에는 하원·상원 의원단 6건과 르코르뉘 총리 본인의 제소 1건(제2조 일부) 등 총 7건이 접수됐다([헌법위 919 DC 결정문](https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm)). 헌법위는 본안 위헌 1건으로 제147조 제2항(주거수당 APL과 근로장려금 prime d'activité의 2027년 인상 여부를 기준 없이 행정명령에 위임해 입법권 일탈)을 삭제하고, 절차상 위헌 7건으로 예산외 조항(cavaliers budgétaires) 5건(제80조 III 1° b, 제95·100·166·167조)과 깔때기 원칙(règle de l'entonnoir) 위반 2건(제169·180조)을 위헌 결정했다. 반면 르코르뉘 총리가 직접 제소한 제2조(퇴직·합의해지 보상금 및 일부 일당수당 비과세 축소)는 2026년 12월 31일 시행으로 소급입법이 아니라며 합헌으로 유지했고, TV 서비스 경감 VAT 폐지(제59조)·장거리 교통인프라세 인상(제78조)·휴면자산 40% 특별징수(제79조)·지자체 재정기여(제174·177조)도 합헌 판정했다(제165조 태양광 매입의무계약 조기 해지는 투자자본 적정 보수 보장의 해석유보 1건 부가).
+
+**사회보장재정법안 결정(Décision n° 2026-918 DC)**에는 상·하원 의원단 제소 4건이 접수됐다([헌법위 918 DC 결정문](https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm)). 헌법위는 본안 위헌 1건으로 제34조(병원 예약 노쇼 과태료, 이른바 'taxe lapin')를 제재 성격·귀속 주체·징수 기한·사전 고지 의무를 법률에 정하지 않아 헌법 34조 입법권과 명확성 원칙을 어겼다며 삭제했고, 사회보장외 조항(cavaliers sociaux) 2건(제14조 I 10~13항 약국 연합체 정보제공 의무, 제54조 비의학적 생식세포 동결보존 요건)도 위헌 처리했다. 반면 민간보충의료보험(OCAM) 특별세 연장(제17조)과 공공병원 공무원 보충의료보험 사용자 분담 2028년 연기(제40조) 등은 합헌으로 인정했고, 외래 일일 정액 본인부담금(제53조, 건강보호 헌법가치 침해 금지)과 비EU 외국인 가족수당 1년 합법체류 대기기간(제64조, 비취업 체류자도 합법 체류 외국인의 자녀인 경우 수급 가능)에는 해석유보 2건을 달았다.
+
+에마뉘엘 마크롱 대통령은 헌법위 결정 당일인 **12월 30일** 두 법안을 **2027년 국가예산법(Loi n° 2026-1330)**과 **2027년 사회보장재정법(Loi n° 2026-1331)**으로 공포했고, 두 법률은 **12월 31일 프랑스 관보(Journal officiel n° 305)**에 정식 게재됐다([상원 입법서류 PLF](https://www.senat.fr/dossier-legislatif/pjlf2027.html), [상원 입법서류 PLFSS](https://www.senat.fr/dossier-legislatif/plfss2027.html), [Vie-publique PLF 2027](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-lf-2027), [Vie-publique PLFSS 2027](https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027)). 10월 17일 생활비 폭동에서 출발해 하원 표결 없는 7연속 49.3과 14건 불신임, 총리의 이례적 자체 위헌 제소까지 거친 두 달 반의 프랑스 예산 정국은 해를 넘기지 않고 법률 발효로 마침표를 찍었다.
+
 ## 의미
 
 이번 대응의 특징은 정부가 비상사태 대신 지사 단위의 부분 통행금지와 집회 금지권이라는 '아래로부터의' 수단을 골랐다는 점이다. 르코르뉘 총리가 상황이 "매우 제각각"이라고 말한 데서 보이듯, 리모주·마르세유·릴처럼 피해가 집중된 도시와 그렇지 않은 곳을 한 틀로 묶기 어렵고, 전국 비상사태는 대선을 앞둔 정부가 치러야 할 정치적 비용이 크다. 다만 통행금지의 실효성은 24일 노란조끼 2차 시위에서 바로 시험된다. 뉘녜스 장관 스스로 "극도로 기동성이 높은 집단"에 경찰 전략이 맞지 않았다고 인정한 만큼, 고정된 구역을 지키는 통행금지가 이동하며 약탈하는 집단에 얼마나 효과를 내느냐가 관건이다.
@@ -285,8 +290,16 @@ LCP에 따르면 굴복하지않는프랑스(LFI)를 비롯한 좌파 진영은 
 - 2026-12-15: 12월 9일 2027년 국가예산안(PLF) 양원 합동위원회(CMP) 결렬과 12월 14일 하원 좌파 불신임안 4건 부결(공식 공개표결 10421~10424호: 130·172·125·166표), PLFSS 2부·PLF 1부 채택 및 지출편 49.3 2건 추가 발동, 12월 16·18일 최종 채택 일정 반영. 12월 15일 확인 일정 제거, 12월 17일 일정 문구 조정 및 12월 19일 최종 채택 확인 일정 추가
 - 2026-12-17: 12월 16일 하원 재독회 좌파 불신임안 4건 부결(공식 공개표결 10460~10463호: 145·169·134·167표), 상원 우파·중도 다수파 집단 퇴장 및 선결동의(공식 공개표결 274·275호: 각 찬성 185표) 즉시 부결, 같은 날 저녁 하원 최종독회 마지막 49.3 2건(누적 6·7호) 발동 및 오르도낭스 미사용 기조 아래 17일 70일 기한 경과·18일 최종 표결 수순 반영. 12월 17일 확인 일정 제거(12월 19일 최종 채택 확인 일정 유지)
 - 2026-12-19: 12월 18일 하원 최종독회 좌파 불신임안 4건 부결(공식 공개표결 10503~10506호: 119·149·120·142표), 2027년 사회보장재정법안(PLFSS, 텍스트 412호)·국가예산안(PLF, 텍스트 413호) 의회 최종 채택(누적 7회 49.3·14건 불신임, 특별법·오르도낭스 미사용), 르코르뉘 총리·의원단 헌법위원회 제소 예고 반영 및 제목·요약·첫 문단 재정비. 12월 19일 확인 일정을 2027년 1월 2일(헌법위 결정·연내 공포 확인)로 변경
+- 2027-01-02: 12월 30일 헌법위원회 Décision n° 2026-919 DC(PLF: 제147조 제2항 본안 위헌·절차 위헌 7건·제2조 합헌) 및 Décision n° 2026-918 DC(PLFSS: 제34조 'taxe lapin' 본안 위헌·사회보장외 조항 2건 위헌·해석유보 2건) 결정과 마크롱 대통령 당일 공포(Loi n° 2026-1330·Loi n° 2026-1331, 12월 31일 관보 JO n° 305 게재) 반영. 제목·요약·첫 문단 재정비, 1월 2일 체크포인트 제거 및 추적 종료(closed)
 
 ## 출처
+
+- [Décision n° 2026-919 DC (2027년 국가예산안 헌법위 결정문) — 프랑스 헌법위원회 (2026-12-30)](https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm)
+- [Décision n° 2026-919 DC 공식 보도자료 — 프랑스 헌법위원회 (2026-12-30)](https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-919-dc-du-30-decembre-2026-communique-de-presse)
+- [Décision n° 2026-918 DC (2027년 사회보장재정법안 헌법위 결정문) — 프랑스 헌법위원회 (2026-12-30)](https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm)
+- [Décision n° 2026-918 DC 공식 보도자료 — 프랑스 헌법위원회 (2026-12-30)](https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse)
+- [Budget 2027 : loi de finances pour 2027 (Loi n° 2026-1330, JO n° 305) — Vie-publique (2026-12-31)](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-lf-2027)
+- [Loi de financement de la sécurité sociale pour 2027 (Loi n° 2026-1331, JO n° 305) — Vie-publique (2026-12-31)](https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027)
 
 - [Scrutin public n°10503 (PLFSS 최종독회 LFI·녹색·공산 불신임안, 119표) — 프랑스 하원 (2026-12-18)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10503)
 - [Scrutin public n°10504 (PLFSS 최종독회 사회당 불신임안, 149표) — 프랑스 하원 (2026-12-18)](https://www.assemblee-nationale.fr/dyn/17/scrutins/10504)

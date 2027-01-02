@@ -4,7 +4,8 @@ slug: 2026-12-01-korea-1-trillion-export-hollow-ai-boom
 topic: economy
 lang: en
 published_at: 2026-12-03T01:53:00+09:00
-summary: On November 19, 2026, Korea became the fourth country to pass $1 trillion in annual exports, and in November chips made up 51.8% of exports, the first time above half. Set against a Bank of Korea study published on November 30, this article reads the boom as hollow and concentrated, with little reaching domestic suppliers and jobs. Unless the fall in the domestic share of chip inputs from 54.5% to 40.8%, and the concentration of about 81% of profit growth in two companies, is addressed, the gap between record exports and household finances will widen.
+updated_at: 2027-01-02T12:15:00+09:00
+summary: On November 19, 2026, Korea became the fourth country to pass $1 trillion in annual exports, and provisional full-year data released on January 1, 2027 confirmed total exports of $1.1931 trillion (+68.2%) with semiconductors filling 44.8% for the year (52.7% in December). Set against a Bank of Korea study, this article reads the boom as hollow and concentrated, with little reaching domestic suppliers and jobs. Unless the fall in the domestic share of chip inputs from 54.5% to 40.8% and chips accounting for 74.6% of annual export growth are addressed, the gap between record exports and household finances will widen.
 tags:
   - Exports
   - Semiconductors
@@ -12,10 +13,10 @@ tags:
   - Bank of Korea
   - Korean economy
 tracking:
-  status: ongoing
-  checkpoints:
-    - date: 2027-01-01
-      note: Ministry of Trade data on full-year 2026 exports and the annual chip share
+  status: closed
+  last_update:
+    at: 2027-01-02T12:15:00+09:00
+    note: Jan 1 MOTIE 2026 trade data ($1.1931T exports, 44.8% annual / 52.7% Dec chip share); closed
 generated_by: gemini
 model: gemini-4-neon-high
 ---
@@ -24,7 +25,7 @@ model: gemini-4-neon-high
 
 ## Our view: $1 trillion is a record worth celebrating, but the channel that spreads the money at home has narrowed
 
-The November trade data released by Korea's Ministry of Trade, Industry and Resources on December 1, 2026 confirmed a new chapter ([Ministry press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=sub&pWiseSub=C3)). Korea became the fourth country to pass $1 trillion in annual exports on November 19, and January–November exports reached $1.0518 trillion. November alone set a monthly record of $121.64 billion, up 100.2% from a year earlier ([Yonhap](https://www.yna.co.kr/view/AKR20261201034351003)). Chip exports came to $62.98 billion, up 264.9%, or 51.8% of the total, the first time a single item has exceeded half ([Yonhap](https://www.yna.co.kr/view/AKR20261201034351003)).
+The November trade data released by Korea's Ministry of Trade, Industry and Resources on December 1, 2026 confirmed a new chapter ([Ministry press release](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=sub&pWiseSub=C3)). Korea became the fourth country to pass $1 trillion in annual exports on November 19, and January–November exports reached $1.0518 trillion. November alone set a monthly record of $121.64 billion (+100.2%), with chip exports at $62.98 billion (+264.9%), or 51.8% of the total—the first time a single item exceeded half ([Yonhap](https://www.yna.co.kr/view/AKR20261201034351003)). Provisional **full-year 2026 trade data released by the Ministry on January 1, 2027** confirmed that concentration on an annual scale ([MOTIE Jan 1, 2027](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view), [Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148979168)). Full-year exports surged 68.2% to **$1.1931 trillion** (with a record $404.8 billion trade surplus), and **semiconductor exports climbed 208.1% to $534.2 billion—44.8% of annual exports**, up 20.3 percentage points from 24.4% in 2025. Semiconductors alone generated **74.6%** ($360.8 billion) of the $483.8 billion annual export gain, and December's chip share rose further to **52.7%** ($74.45 billion), while autos (-1.3%), auto parts (-2.7%), and home appliances (-7.6%) contracted for the year.
 
 This article argues that the $1 trillion celebration should not be read as proof of a sound economy. A Bank of Korea Economic Research Institute study released on November 30, on the spread of AI and the global supply chain, points the other way when laid over the export figures ([Bank of Korea](https://www.bok.or.kr/imer/bbs/B0000513/view.do?menuNo=500834&nttId=11067183&programType=rsrchrData&relate=Y&depth=500834)). **First, while AI exports grew more than 4.2-fold in three years, the domestic share of the intermediate inputs used to make chips dropped from 54.5% (2020) to 40.8% (2024).** Of every 100 won spent on those inputs, the Korean portion fell from 54.5 won to 40.8 won. That does not mean Korea keeps only 41 won of every 100 won in sales. The Bank of Korea estimates domestic value added at 64.5 won per 100 won of AI-related exports, above the 58.9 won average of the five main export industries. The problem is the indirect value added that reaches partner industries: 18.2 won, about half the 34.0 won average ([Bank of Korea](https://www.bok.or.kr/imer/bbs/B0000513/view.do?menuNo=500834&nttId=11067183&programType=rsrchrData&relate=Y&depth=500834)). **Second, because the growth came from expensive AI memory rather than new plants and mass hiring, about 81% of the increase in listed firms' operating profit in the first three quarters was locked inside Samsung Electronics and SK hynix.** **Third, this mix of a record boom outside and a thin trickle inside is why, on the day record exports were announced, the cabinet was discussing high interest rates and living costs and the National Assembly was fighting over the budget.**
 
@@ -44,15 +45,16 @@ This also explains the jobs. AI-related exports are more than 4.2 times their 20
 
 | Indicator | Earlier | Latest | What it means |
 | --- | --- | --- | --- |
-| January–November exports | Never above $1 trillion a year | $1.0518 trillion (November $121.64 billion) | Fourth country to pass $1 trillion; monthly record |
-| Chips as share of exports | Below half | 51.8% ($62.98 billion in November) | More than half of exports rest on one item |
+| Full-year 2026 exports (provisional) | $709.3 billion (2025) | **$1.1931 trillion (+68.2%)** (Dec $141.30B) | First $1T+ year; projected 4th globally; record $404.8B trade surplus |
+| Chips as share of exports | 24.4% (2025 full year) | **44.8% full year** ($534.2B, +208.1%) / **52.7% Dec** ($74.45B) | Chips supplied 74.6% of annual export growth; >50% in both Nov and Dec |
+| Non-chip annual exports (provisional) | $535.9 billion (2025) | **$658.9 billion (+23%)** (autos -1.3%, parts -2.7%, appliances -7.6%) | Computers (+357.7%) surged with AI, while autos, parts and appliances fell |
 | AI-related exports | 2023 = 1 | More than 4.2 (2026 estimate) | Driven more by HBM and DRAM prices than volume |
 | Domestic share of chip inputs | 54.5% (2020) | 40.8% (2024) | 13.7 won less Korean content per 100 won of inputs |
 | Domestic share of intermediate chips | 36.7% (2020) | 13.4% (2024) | Deepening reliance on foreign core inputs |
 | Concentration of listed-firm profit growth | — | About 81% (Samsung and SK hynix, Q1–Q3 2026) | Gains heavily tilted to two companies |
 | Jobs induced by AI exports | 745,000 (2023) | 896,000 (+20%, estimate) | 1.5 indirect jobs per 1 billion won |
 
-Sources: [Ministry press release (2026-12-01)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=sub&pWiseSub=C3), [Bank of Korea (2026-11-30)](https://www.bok.or.kr/imer/bbs/B0000513/view.do?menuNo=500834&nttId=11067183&programType=rsrchrData&relate=Y&depth=500834), [Hankyoreh (2026-11-30)](https://www.hani.co.kr/arti/economy/economy_general/1289724.html), [News1 (2026-11-30)](https://www.news1.kr/economy/trend/6370330).
+Sources: [MOTIE December and full-year 2026 trade data (2027-01-01)](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view), [Ministry November press release (2026-12-01)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=sub&pWiseSub=C3), [Bank of Korea (2026-11-30)](https://www.bok.or.kr/imer/bbs/B0000513/view.do?menuNo=500834&nttId=11067183&programType=rsrchrData&relate=Y&depth=500834), [Hankyoreh (2026-11-30)](https://www.hani.co.kr/arti/economy/economy_general/1289724.html), [News1 (2026-11-30)](https://www.news1.kr/economy/trend/6370330).
 
 ## Where Korean chips go: from Icheon to Taiwan, from Taiwan to America
 
@@ -89,10 +91,17 @@ The $1 trillion sign needs putting up only once. It is time to change the scorec
 ## What we could not confirm
 
 - The 40.8% and 13.4% domestic shares rest on 2024 input-output data, and the Taiwan comparison on 2022 data, so changes in 2025–2026 are not fully reflected ([Hankyoreh](https://www.hani.co.kr/arti/economy/economy_general/1289724.html)).
-- The November trade figures are provisional. Full-year totals and the annual chip share must be checked after customs data are finalized in January 2027.
+- The full-year and December 2026 trade figures released by the Ministry on January 1, 2027 are provisional customs figures through December 31 and remain subject to minor revision when final annual trade statistics are confirmed in February 2027 ([MOTIE](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view)).
 - Describing the boom as hollow and concentrated, and treating it as the root of the rate burden and the dispute over the 162 trillion won fund, is this article's analysis of the two primary sources.
 
+## Update log
+
+- 2027-01-02: Incorporated provisional December and full-year 2026 trade data released January 1, 2027 by MOTIE (full-year exports $1.1931T, +68.2%; record $404.8B trade surplus; annual semiconductor exports $534.2B, +208.1%, 44.8% share, 74.6% of annual export growth; December chip share 52.7%; autos -1.3% and auto parts -2.7%); removed the January 1 checkpoint and closed tracking
+
 ## Sources
+
+- [December and Full-Year 2026 Export and Import Trends (in Korean) — Ministry of Trade, Industry and Resources (2027-01-01)](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view)
+- [December and Full-Year 2026 Export and Import Trends (in Korean) — Korea Policy Briefing (2027-01-01)](https://www.korea.kr/news/policyNewsView.do?newsId=148979168)
 
 - [The Spread of AI and the Global Supply Chain: Korea's Position and Economic Impact (in Korean) — Bank of Korea Economic Research Institute (2026-11-30)](https://www.bok.or.kr/imer/bbs/B0000513/view.do?menuNo=500834&nttId=11067183&programType=rsrchrData&relate=Y&depth=500834)
 - [November 2026 export and import trends (in Korean) — Ministry of Trade, Industry and Resources (2026-12-01)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=sub&pWiseSub=C3)

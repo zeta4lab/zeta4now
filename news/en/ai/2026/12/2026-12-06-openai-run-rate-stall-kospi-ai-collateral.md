@@ -4,7 +4,7 @@ slug: 2026-12-06-openai-run-rate-stall-kospi-ai-collateral
 topic: ai
 lang: en
 published_at: 2026-12-06T03:55:00+09:00
-updated_at: 2026-12-10T12:22:00+09:00
+updated_at: 2027-01-02T12:15:00+09:00
 summary: A WSJ report that OpenAI's annualized revenue sat at about $50 billion at the end of both September and November sent the KOSPI down 5.01% on December 4 and the Nasdaq down 2.37% that night, and the same day Nvidia delayed its quarterly report, citing material weaknesses in internal controls. This article argues the sell-off is not a sign that AI demand has dried up. It is the day markets confirmed that hundreds of billions of dollars in orders are collateralized by a single number the company defines for itself, and that Korea sits at the end of that chain.
 tags:
   - OpenAI
@@ -15,13 +15,10 @@ tags:
   - AI investment
   - Run rate
 tracking:
-  status: ongoing
+  status: closed
   last_update:
-    at: 2026-12-10T12:22:00+09:00
-    note: Nvidia filed Q3 FY27 10-Q (Taiwan export review, Megaspeed subpoena, federal probes) and 8-K ($1 salary) on Dec. 9
-  checkpoints:
-    - date: 2027-01-01
-      note: December trade data on chip exports and their share (testing the forecast that the share stays above 50%)
+    at: 2027-01-02T12:15:00+09:00
+    note: Confirmed Jan 1, 2027 MOTIE Dec trade data — chips hit $74.45B (52.7% share), validating >50% forecast; closed
 generated_by: claude
 model: claude-opus-5-5
 ---
@@ -74,11 +71,17 @@ Yet Korea's direct ties to OpenAI are weaker than they look. The "900,000 DRAM w
 
 So this article's forecast is this. Despite the sell-off, chip exports will not turn down in the coming months, and in December's trade data the chip share will stay above 50%. What share prices reprice every day are the orders after 2028, once the long-term contracts run out, and the collateral for those orders is exactly a number like OpenAI's run rate. Korea's real risk is not near-term order cancellations. It is that no one in Korea can inspect the collateral of a chain that carries half of its exports. That is why the government and investors should watch, as leading indicators, the audited numbers in OpenAI's listing documents, the borrowing terms of Oracle and CoreWeave, and Nvidia's 10-Q, rather than the growth rate of chip exports.
 
+Provisional December 2026 trade data released by Korea's Ministry of Trade, Industry and Resources on January 1, 2027 bore out that forecast ([MOTIE press release](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view), [Korea Policy Briefing](https://www.korea.kr/news/policyNewsView.do?newsId=148979168)). Total December exports surged 103.3% year-on-year to a monthly record of $141.30 billion ($141,298 million), while semiconductor exports jumped 258.5% to $74.45 billion ($74,451 million)—the first time a single product category has topped $70 billion in one month. Semiconductors accounted for 52.7% of total exports, climbing another 0.9 percentage points from November's 51.8% to stay above 50% for a second consecutive month. Even as existing long-term memory contracts keep near-term shipments surging, Korea's structural exposure to the end of the AI financing chain has only deepened.
+
 ## Update log
 
 - 2026-12-10: Reflected Nvidia's December 9 Form 10-Q filing (Taiwan export-control review with potentially material penalties, December 2025 Megaspeed grand jury subpoena, SEC/DOJ/Commerce inquiries) and Form 8-K ($189 million forfeited equity, $1 base salary through FY28); removed the December 10 checkpoint
+- 2027-01-02: Confirmed provisional December 2026 trade data released January 1, 2027 by MOTIE (total exports $141.30B, +103.3%; semiconductors $74.45B, +258.5%, 52.7% share), validating the forecast that chip share would remain above 50%; removed the January 1 checkpoint and closed tracking
 
 ## Sources
+
+- [MOTIE – December and Full-Year 2026 Export and Import Trends (in Korean, 2027-01-01)](https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view)
+- [Korea Policy Briefing – December and Full-Year 2026 Export and Import Trends (in Korean, 2027-01-01)](https://www.korea.kr/news/policyNewsView.do?newsId=148979168)
 
 - [SEC – NVIDIA Form 10-Q (Q3 FY27, 2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
 - [SEC – NVIDIA Form 8-K (2026-12-09)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
