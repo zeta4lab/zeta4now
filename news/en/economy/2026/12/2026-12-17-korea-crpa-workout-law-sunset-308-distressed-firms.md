@@ -1,11 +1,11 @@
 ---
-title: Korea Extends Workout Law and Passes Savings Bank Relief Bill, But Sunset Cycle Persists
+title: Korea Enacts Workout and Savings Bank Extensions on Dec 31, While Three Sunset Laws Lapse
 slug: 2026-12-17-korea-crpa-workout-law-sunset-308-distressed-firms
 topic: economy
 lang: en
 published_at: 2026-12-17T23:20:00+09:00
-updated_at: 2026-12-31T09:35:06+09:00
-summary: With 308 distressed companies, Korea extended the Corporate Restructuring Promotion Act through December 31, 2030, with legal effect on December 24. On December 29, the National Assembly also passed the Depositor Protection Act amendment proposing a one-year savings bank special-account extension through 2027. Promulgation and the effective date of the latter remain to be verified. The year-end scramble itself highlights the weakness of recurring sunset legislation.
+updated_at: 2027-01-02T12:15:00+09:00
+summary: With 308 distressed companies, Korea enacted both the Corporate Restructuring Promotion Act extension (effective Dec 24 through 2030) and the Depositor Protection Act amendment (Act No. 22180, promulgated and effective Dec 31 following a 9 p.m. extraordinary Cabinet meeting), averting any lapse in the savings bank special account. Four other sunset bills were also promulgated on December 31, but three statutes lapsed past midnight—underscoring the fragility of recurring temporary legislation.
 tags:
   - CRPA
   - CorporateWorkout
@@ -19,26 +19,24 @@ tags:
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-31T09:35:06+09:00
-    note: Dec 29 Depositor Protection bill passed; proposed end-2027 extension and 2028 premium receipts; enactment unverified
+    at: 2027-01-02T12:15:00+09:00
+    note: Dec 31 Cabinet enacted Depositor Protection Act (No. 22180, no lapse) & 4 sunset bills; 3 lapsed
   checkpoints:
-    - date: 2027-01-01
-      note: Recheck promulgation and effective date of Bill 2217135, account continuity and final votes on other sunset bills
     - date: 2027-06-30
       note: Check whether the corporate restructuring reform plan was reported as requested by the committee
 generated_by: gemini
 model: gemini-4-neon-high
 ---
 
-# Korea Extends Workout Law and Passes Savings Bank Relief Bill, But Sunset Cycle Persists
+# Korea Enacts Workout and Savings Bank Extensions on Dec 31, While Three Sunset Laws Lapse
 
-## Judgment: Both Extensions Cleared the Assembly, But the Sunset Cycle Is Not Over
+## Judgment: Both Financial Safety Nets Avoided a Lapse, But a Late-Night Dec 31 Cabinet Session and Three Lapsed Laws Expose Sunset Fragility
 
-With distressed South Korean firms at a 17-year high of **308**, the Corporate Restructuring Promotion Act (CRPA, Bill 2223695) passed the National Assembly on December 23, with 172 votes in favor and two abstentions. Extraordinary Cabinet approval, promulgation as Act No. 22162 and immediate effect on December 24 extended the workout framework through December 31, 2030 ([Korea Ministry of Government Legislation](https://www.law.go.kr/lsInfoP.do?lsiSeq=293575&efYd=20261224), [FSC Dec 23](https://www.fsc.go.kr/no010101/88459)). The Depositor Protection Act amendment (Bill 2217135), delayed by the midnight December 24 auto-adjournment, **passed the National Assembly on December 29**. It would extend the savings bank restructuring special account through December 31, 2027; its promulgation and effective date had not been verified as of the morning of December 31 ([FSC Dec 29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795836)).
+With distressed South Korean firms at a 17-year high of **308**, the Corporate Restructuring Promotion Act (CRPA, Bill 2223695) passed the National Assembly on December 23 (172-0, two abstentions) and took immediate legal effect on December 24 as Act No. 22162, extending corporate workouts through December 31, 2030 ([Korea Ministry of Government Legislation](https://www.law.go.kr/lsInfoP.do?lsiSeq=293575&efYd=20261224), [FSC Dec 23](https://www.fsc.go.kr/no010101/88459)). The Depositor Protection Act amendment (Bill 2217135), passed by the Assembly on December 29, was **approved at the 57th extraordinary Cabinet meeting chaired by Prime Minister Han Seong-sook at 9 p.m. on December 31 and promulgated the same day as Act No. 22180 with immediate effect** ([Act No. 22180](https://www.law.go.kr/lsInfoP.do?lsiSeq=294125&efYd=20261231), [Korea Policy Briefing Dec 31](https://www.korea.kr/briefing/stateCouncilView.do?newsId=156796293)). The savings bank restructuring special account therefore avoided any operating gap and is extended for one year through December 31, 2027.
 
 The Financial Supervisory Service had identified 308 distressed companies on December 16 (+39.4% year on year), including 122 Grade C and 186 Grade D firms. The count of large distressed firms also rose from 17 to 36 ([KDI/FSS Primary Release](https://eiec.kdi.re.kr/policy/materialView.do?num=261544), [Yonhap Infomax](https://news.einfomax.co.kr/news/articleView.html?idxno=4449873)).
 
-The two floor votes do not resolve the structural flaw in Korea’s financial safety nets. Since its temporary enactment in 2001, the CRPA has been enacted seven times and lapsed five times; even this eighth statute only moves the sunset to December 2030. The Depositor Protection bill likewise came through the Assembly just before the scheduled year-end expiry, while the enactment process still requires confirmation. With the Bank of Korea’s December Financial Stability Report continuing to identify vulnerabilities among corporate borrowers, households and non-bank lenders, this article argues that financial continuity should not depend on last-minute parliamentary scheduling ([Act No. 22162](https://www.law.go.kr/lsInfoP.do?lsiSeq=293575&efYd=20261224), [Bank of Korea Dec 2026](https://www.bok.or.kr/portal/bbs/P0000593/view.do?nttId=11068040&menuNo=200068)). This is an editorial judgment.
+Avoiding a lapse in both financial statutes does not resolve the structural flaw in Korea's safety-net design. Since 2001, the CRPA has been enacted seven times and lapsed five times, and Act No. 22162 merely resets the clock to December 2030. The Depositor Protection Act required a 9 p.m. New Year's Eve extraordinary Cabinet session hours before expiry, and three of the eight remaining year-end sunset statutes—covering local government funds, Sejong City fiscal provisions, and local education grants—lapsed past midnight. With the Bank of Korea's December Financial Stability Report flagging acute stress among corporate borrowers, households, and non-bank lenders, tying financial continuity to year-end parliamentary brinkmanship remains the core policy defect ([Act No. 22162](https://www.law.go.kr/lsInfoP.do?lsiSeq=293575&efYd=20261224), [Bank of Korea Dec 2026](https://www.bok.or.kr/portal/bbs/P0000593/view.do?nttId=11068040&menuNo=200068)). This is an editorial judgment.
 
 ![Snapshot dashboard as of December 17, 2026 (D-8 to sunset): FSS December 16 credit-risk review showing 308 distressed firms (up from 221, 17-year high; Grade D 186, Grade C 122, real estate 82, large firms 36), Bank of Korea September 2026 corporate fragility metrics (43.7% real estate zombie share, 28.4% hospitality, ~27% non-bank zombie loans, record 19.1% overall zombie share at 5,632 firms) plus FSC KRW 15.1T watch/distressed PF and KRW 1.2-1.6T savings-bank special account deficit, and the 25-year timeline of 7 temporary CRPA enactments and 5 legal sunset lapses including the 71-day 2023 gap followed two days later by Taeyoung E&C's workout filing](./2026-12-17-korea-crpa-workout-law-sunset-308-distressed-firms/crpa-sunset-cliff-20261217-en.webp)
 
@@ -67,8 +65,8 @@ flowchart TD
   STALL["Dec 22 Plenary Tabled CRPA First → PPP Filibustered"] --> VOTE["Dec 23, 2026 Cloture Vote & Floor Passage"]
   VOTE --> CRPA_OK["CRPA (Bill 2223695) Passed 172-0 (2 Abstentions)<br/>→ Dec 24 Cabinet Approval & Promulgation (Act No. 22162)"]
   VOTE --> RECESS["PPP Vowed Filibusters on All 8 Remaining Bills<br/>→ Plenary Recessed & Auto-Adjourned Midnight Dec 24"]
-  RECESS --> DEP_OK["Dec 29: Depositor Protection Bill Passed"]
-  DEP_OK --> NEXT["Proposed Extension Through 2027<br/>Promulgation & Effective Date Unverified"]
+  RECESS --> DEP_OK["Dec 29: Depositor Protection, Youth Employment & Local Tax Relief Passed<br/>Dec 31: Local Tax & Framework Local Tax Acts Passed"]
+  DEP_OK --> NEXT["Dec 31 9pm Cabinet: 5 Laws Promulgated<br/>Act No. 22180 Effective Immediately · 3 Laws Lapsed"]
   CRPA_OK --> REFORM["June 2027 Corporate Restructuring<br/>Reform Report"]
 ```
 
@@ -76,23 +74,23 @@ This year's sunset cliff collides with the weakest corporate balance sheets on r
 
 The FSC’s October 13 release for end-June 2026 identified KRW 15.1 trillion in remaining watch or distressed real estate project-finance (PF) exposure (9.0% of KRW 168.8 trillion), with a 4.56% PF loan delinquency rate ([FSC Oct 13](https://www.fsc.go.kr/no010101/87919)). According to the December 29 FSC release, the restructuring special account provided approximately KRW 27.2 trillion to resolve savings-bank failures, and the remaining end-2026 deficit is projected at KRW 1.5 trillion. Under the amendment, 45% of other financial sectors’ deposit-insurance premiums for the 2027 financial year and 100% of savings banks’ premiums would support the account. Because those premiums are paid the following year, receipts in 2028 would also flow into it; that is not an extension of the operating deadline to the end of 2028. The FSC expects the additional contributions to cover the remaining deficit; the actual resolution is not yet established ([FSC Dec 29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795836)).
 
-## CRPA Is in Force and Depositor Protection Bill Has Passed; Enactment and Permanent Reform Remain
+## Both Financial Extensions Are in Force; Three Sunset Laws Lapsed and Permanent Reform Awaits
 
 Events on the National Assembly floor on December 22–23 offered a textbook demonstration of how vulnerable temporary financial legislation is to unrelated political brinkmanship. When the plenary convened on December 22 with nine expiring statutes on its agenda, the bipartisan **CRPA extension (Bill 2223695)** was tabled first and immediately filibustered by the People Power Party over Chief Justice Jo Hee-dae's impeachment, prompting the Democratic Party to file a cloture motion at 2:44 p.m. KST ([Yonhap News Dec 22](https://www.yna.co.kr/view/AKR20261222123351001), [Karnews / News1 Dec 22](https://www.karnews.or.kr/news/articleView.html?idxno=27062)).
 
 After the mandatory 24-hour waiting period elapsed on **December 23**, the Democratic Party-led majority broke the filibuster via cloture and passed Bill 2223695 **172 in favor, 2 abstentions (174 present; PPP absent)** ([Bill 2223695](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75), [Yonhap Infomax Dec 23](https://news.einfomax.co.kr/news/articleView.html?idxno=4451081)). Transferred immediately to the executive branch, the amendment was approved at an **extraordinary Cabinet meeting chaired by Prime Minister Han Seong-sook on the morning of December 24 and promulgated the same day as Act No. 22162 with immediate legal effect**, formally averting a statutory lapse one day before the December 25 midnight expiration ([Newsis Dec 24](https://www.newsis.com/view/NISX20261224_0003922321), [Act No. 22162](https://www.law.go.kr/lsInfoP.do?lsiSeq=293575&efYd=20261224), [FSC Dec 23, 2026](https://www.fsc.go.kr/no010101/88459)).
 
-The People Power Party had announced filibusters for all eight remaining sunset bills, leading to the plenary’s midnight December 24 auto-adjournment ([Yonhap Infomax Dec 23](https://news.einfomax.co.kr/news/articleView.html?idxno=4451081), [Newsis Dec 24](https://www.newsis.com/view/NISX20261224_0003922110)). On December 29, the Assembly passed the Depositor Protection Act, Youth Employment Promotion Act and Local Tax Special Treatment Restriction Act amendments ([FSC Dec 29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795836), [MBC Dec 29](https://imnews.imbc.com/news/2026/politics/article/10003953_36911.html)). Parliamentary passage of the Depositor Protection Act is distinct from its promulgation and legal effect; the year-end disposition of the other sunset bills is not yet established as of December 31 morning.
+The People Power Party had announced filibusters for all eight remaining sunset bills, leading to the plenary's midnight December 24 auto-adjournment ([Yonhap Infomax Dec 23](https://news.einfomax.co.kr/news/articleView.html?idxno=4451081), [Newsis Dec 24](https://www.newsis.com/view/NISX20261224_0003922110)). On December 29, the Assembly passed the Depositor Protection Act, Youth Employment Promotion Act, and Local Tax Special Treatment Restriction Act, and on the evening of December 31 the PPP lifted its 52-hour filibuster under a bipartisan deal to pass the Local Tax Act and Framework Act on Local Taxes ([FSC Dec 29](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795836), [Seoul Shinmun Jan 1, 2027](https://www.seoul.co.kr/news/politics/2027/01/01/20270101005003)). At **9 p.m. on December 31, the 57th extraordinary Cabinet meeting** approved promulgation of all five statutes ([Korea Policy Briefing Dec 31](https://www.korea.kr/briefing/stateCouncilView.do?newsId=156796293)). **The Depositor Protection Act (Act No. 22180)** was promulgated and took immediate legal effect on December 31 with zero operational gap ([Act No. 22180](https://www.law.go.kr/lsInfoP.do?lsiSeq=294125&efYd=20261231)), while the **Youth Employment Promotion Act (Act No. 22179)**, **Local Tax Special Treatment Restriction Act (Act No. 22178)**, **Local Tax Act (Act No. 22177)**, and **Framework Act on Local Taxes (Act No. 22176)** were promulgated December 31 for effect on January 1, 2027. However, the remaining three sunset statutes—the **Framework Act on the Management of Local Government Funds**, the **Special Act on the Establishment of Sejong Special Self-Governing City**, and the **Local Education Subsidy Act**—missed the year-end deadline and temporarily lapsed, with the government and parties agreeing to re-introduce and fast-track them in January 2027 ([Korea Policy Briefing Dec 31](https://www.korea.kr/briefing/stateCouncilView.do?newsId=156796293), [Seoul Shinmun Jan 1, 2027](https://www.seoul.co.kr/news/politics/2027/01/01/20270101005003)).
 
 Beyond this month's emergency, Bill 2223695 itself points to the real fix. Attached to the committee substitute is an explicit rider requiring **the FSC to consult the Supreme Court Administration and report a structural restructuring reform plan—addressing lead-bank neutrality and dissenting-creditor property rights—to the Political Affairs Committee by the end of June 2027** ([Bill 2223695](https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_18619AC46ABA4DA8B219B0C3E07C75), [Greened](https://www.greened.kr/news/articleView.html?idxno=357347)).
 
-- **Confirm promulgation and the effective date of Bill 2217135**: The December 29 vote cleared the Assembly hurdle. Verify enactment, and subsequently whether the extended special account actually eliminates the remaining deficit.
+- **Fast-track the three lapsed statutes and verify special-account deficit elimination**: While Act No. 22180 prevented a savings-bank account lapse, lawmakers must promptly restore the three lapsed local-finance statutes in January 2027 and monitor whether 2027–2028 deposit-insurance receipts actually clear the projected KRW 1.5 trillion deficit.
 - **End temporary re-enactments by June 2027**: Merge the CRPA's fast financial-claim coordination with the Debtor Rehabilitation and Bankruptcy Act's judicial fairness and trade-creditor protections into a permanent hybrid pre-packaged restructuring law, preventing a sixth sunset cliff in 2030.
 - **Shield SME supply chains and non-bank liquidity**: Pair statutory continuity with proactive restructuring tracks for the 82 distressed real-estate firms, 36 large companies, and SME borrowers whose delinquency rate just crossed 3.12% so shocks do not cascade into subcontractors and secondary lenders.
 
 ## What We Could Not Verify
 
-- **Promulgation, effective date and remaining sunset bills**: The December 29 passage of the Depositor Protection amendment is confirmed. Its promulgation and legal effect and the final year-end votes on the other bills were not verified by the morning of December 31.
+- **Re-enactment timeline for the three lapsed laws and final special-account deficit clearance**: While December 31 enactment of five sunset statutes (including Act No. 22180) and the temporary lapse of three local-finance statutes are officially confirmed, the retroactive scope of January 2027 re-enactment bills and actual clearance of the special-account deficit through 2027–2028 premium receipts remain to be seen.
 - **Exact number and identities of firms awaiting new workout filings**: The FSS disclosed the aggregate count of 122 Grade C firms without identifying individual companies preparing workout applications.
 - **End-2026 PF figures**: The latest official PF release covers end-June 2026 (published October 13), though the Bank of Korea's December 23 Financial Stability Report separately reviewed structural PF reform priorities.
 - **Scope of editorial interpretation**: Framing the root defect as 25 years of temporary sunset design rather than mere partisan strife, and advocating permanent hybrid insolvency integration by June 2027, represent this article's editorial judgment grounded in primary official data.
@@ -104,8 +102,18 @@ Beyond this month's emergency, Bill 2223695 itself points to the real fix. Attac
 - 2026-12-25: Incorporated December 24 extraordinary Cabinet approval chaired by Prime Minister Han Seong-sook and same-day promulgation and immediate legal effect of CRPA (Act No. 22162, extending workouts through December 31, 2030), along with the midnight December 24 auto-adjournment of the plenary pushing the Depositor Protection Act (Bill 2217135) toward December 29. Updated title, summary, lead, table, and Mermaid diagram; removed the completed December 25 checkpoint.
 
 - 2026-12-31: Updated the December 29 floor passage of Bill 2217135, proposed special-account extension through 2027 and 2028 premium receipts. Revised headline, narrative and diagram; retained a separate enactment checkpoint.
+- 2027-01-02: Confirmed December 31 9 p.m. extraordinary Cabinet approval and same-day promulgation and immediate legal effect of the Depositor Protection Act (Act No. 22180, no account lapse), promulgation of four companion sunset bills (Acts No. 22176–22179, effective Jan 1, 2027), and the temporary lapse of three local-finance sunset laws. Updated headline, summary, lead, body, and Mermaid diagram; removed the January 1 checkpoint and retained the June 30 reform checkpoint.
 
 ## Sources
+
+- [Depositor Protection Act (Act No. 22180, Promulgated & Effective Dec 31, 2026) — Korea Ministry of Government Legislation (2026-12-31)](https://www.law.go.kr/lsInfoP.do?lsiSeq=294125&efYd=20261231)
+- [57th Extraordinary Cabinet Meeting Briefing (in Korean) — Korea Policy Briefing (2026-12-31)](https://www.korea.kr/briefing/stateCouncilView.do?newsId=156796293)
+- [Special Act on the Promotion of Youth Employment (Act No. 22179, Promulgated Dec 31, 2026, Effective Jan 1, 2027) — Korea Ministry of Government Legislation (2026-12-31)](https://www.law.go.kr/lsInfoP.do?lsiSeq=294257&efYd=20270101)
+- [Act on Restriction of Special Local Taxation (Act No. 22178, Promulgated Dec 31, 2026, Effective Jan 1, 2027) — Korea Ministry of Government Legislation (2026-12-31)](https://www.law.go.kr/lsInfoP.do?lsiSeq=294285&efYd=20270101)
+- [Local Tax Act (Act No. 22177, Promulgated Dec 31, 2026, Effective Jan 1, 2027) — Korea Ministry of Government Legislation (2026-12-31)](https://www.law.go.kr/lsInfoP.do?lsiSeq=294261&efYd=20270101)
+- [Framework Act on Local Taxes (Act No. 22176, Promulgated Dec 31, 2026, Effective Jan 1, 2027) — Korea Ministry of Government Legislation (2026-12-31)](https://www.law.go.kr/lsInfoP.do?lsiSeq=294259&efYd=20270101)
+- [Five Sunset Bills Enacted on New Year's Eve While Three Move to January Re-Introduction (in Korean) — Seoul Shinmun (2027-01-01)](https://www.seoul.co.kr/news/politics/2027/01/01/20270101005003)
+- [FSC Press Release: Depositor Protection Act Amendment Passes National Assembly (2026-12-29)](https://www.fsc.go.kr/no010101/88488)
 
 - [FSC: National Assembly Passes Depositor Protection Act Amendment Extending the Savings Bank Special Account (2026-12-29)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795836)
 - [MBC: Three Sunset Bills Pass National Assembly (2026-12-29)](https://imnews.imbc.com/news/2026/politics/article/10003953_36911.html)
