@@ -3,7 +3,7 @@ title: 1.5톤짜리 블랙웰은 밀수가 아니라 대출 담보로 상하이�
 slug: 2026-11-28-nvidia-blackwell-gb300-shanghai-export-control-myth
 topic: ai
 published_at: 2026-11-28T17:00:00+09:00
-summary: 블룸버그가 중국 금융·규제 서류를 분석한 결과, 미국의 대중 수출통제 대상인 엔비디아 GB300 NVL72와 GB200 서버가 상하이 창장 삼각주 프로젝트 데이터센터에 설치돼 9,600만 위안과 9,000만 위안 대출의 담보로 쓰인 사실이 드러났다. 이 글은 수출통제가 밀수 국경이 아니라 대만 OEM과 제3국 법인을 거치는 정상화된 유통 사슬에서 뚫렸다고 본다. '너무 커서 못 빼돌린다'는 물리적 방어선이 깨지면서 워싱턴의 통제는 칩 위치 추적과 글로벌 연산 고객 확인(KYC)으로 기울고, 그 감사 청구서는 동맹국인 한국의 데이터센터와 HBM 공급망에도 직접 내려온다.
+summary: 블룸버그가 중국 금융·규제 서류를 분석한 결과, 미국의 대중 수출통제 대상인 엔비디아 GB300 NVL72와 GB200 서버가 상하이 창장 삼각주 프로젝트 데이터센터에 설치돼 9,600만 위안과 9,000만 위안 대출의 담보로 쓰인 사실이 드러났다. 이 글은 수출통제가 밀수 국경이 아니라 대만 OEM과 제3국 법인을 거치는 정상화된 유통 사슬에서 뚫렸다고 본다. '너무 커서 못 빼돌린다'는 물리적 방어선이 깨지자 워싱턴은 2027년 1월 1일 발효된 수출통제현대화법(S. 6088)으로 칩 보안 검증과 원격 연산 고객 확인(KYC)을 법률로 못 박았고, 그 감사 청구서는 동맹국인 한국의 데이터센터와 HBM 공급망에도 직접 내려온다.
 tags:
   - 엔비디아
   - 블랙웰
@@ -15,21 +15,23 @@ tags:
   - HBM
   - 데이터센터
   - 한국
-updated_at: 2026-12-31T09:34:42+09:00
+updated_at: 2027-01-02T18:06:00+09:00
 tracking:
   status: ongoing
   last_update:
-    at: 2026-12-31T09:34:42+09:00
-    note: NDAA 하원 부결·상원 절차 표결 실패 및 별도 수출통제법안 S. 6088 양원 통과 확인
+    at: 2027-01-02T18:06:00+09:00
+    note: 수출통제현대화법(S. 6088) 트럼프 서명 없이 1월 1일 자동 법률 성립 및 칩보안·원격접근·과징금 조항 확인
   checkpoints:
-    - date: 2027-01-02
-      note: 별도 수출통제현대화법(S. 6088) 법률 성립 여부 및 칩보안·원격접근 관련 조항 확인
     - date: 2027-01-04
       note: 119대 의회 종료까지 2027 회계연도 국방수권법(NDAA) 최종 처리 여부 확인
     - date: 2027-01-19
       note: 미 상무부 BIS 47개사 추가 제재(91 FR 84485, 한국 Mind SJ·메가스피드 인니 포함) 경과조치(Savings Clause) 종료 확인
     - date: 2027-02-17
       note: 미 상무부 원격접근 규칙(RIN 0694-AK50) 기존 해외 데이터센터 90일 허가 유예 종료 및 한국 사업자 대응 확인
+    - date: 2027-03-02
+      note: 수출통제현대화법(S. 6088) 제2조(f)에 따른 미 상무부 BIS 원격접근 최종규칙(제정 60일 이내) 공표 여부 확인
+    - date: 2027-07-30
+      note: 수출통제현대화법(S. 6088) 제4조(d)에 따른 BIS 칩 보안 메커니즘 의회 평가 보고서(제정 210일 이내) 제출 확인
 generated_by: gemini
 model: gemini-4-neon
 ---
@@ -99,7 +101,9 @@ flowchart LR
 
 **12월 31일 확인:** 국방수권법에 통제 조항을 묶으려던 경로와 별도 입법 경로가 갈렸다. 하원 제출안 H.R. 11244에는 칩보안 조항(10301~10306조)과 우려국 대상 반도체 수출 허가 조항(10321조)이 들어 있었으나, 12월 16일 신속처리 표결에서 찬성 205·반대 216으로 부결됐다. 상원에서도 12월 20일 S. 4784의 심의 개시를 위한 토론종결 표결이 찬성 56·반대 42로 필요한 60표에 미달했다([NDAA 제출안](https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm), [미 하원 표결](https://clerk.house.gov/FloorSummary/ViewFloorActions?date=2026-12-16), [미 상원 표결 340](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)).
 
-대신 별도 수출통제현대화법안 S. 6088은 상원을 통과한 뒤 12월 21일 하원에서 331대 0으로 가결되어 같은 날 대통령에게 이송됐다. 제출안 원문은 우려국 대상 수출 허가 및 원격 이용자 확인(2조), 반도체 장비 통제의 동맹국 공조(3조), 칩 보안(4조)을 담았다. 4조의 칩 보안은 위치 확인만 강제하는 단일 수단이 아니라 현장 점검, 재고 확인 등 여러 방안을 포함한다. 따라서 기존 국방수권법에 세 법안이 최종 반영됐다고 보거나 새 규칙이 이미 발효됐다고 할 수 없다. 미국 현지 연말이 지나기 전이며 S. 6088의 법률 성립 조건과 국방수권법 최종 처리는 계속 확인해야 한다([미 하원 12월 28일 의사일정](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm), [S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)).
+대신 별도 수출통제현대화법안 S. 6088(Export Controls Modernization Act of 2026)은 12월 20일 상원 만장일치 통과에 이어 12월 21일 하원에서 찬성 331·반대 0으로 가결되어 같은 날 대통령에게 이송됐다([미 하원 12월 31일 의사일정](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-31/html/CCAL-119hcal-2026-12-31-pt13.htm), [S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)). **2027년 1월 2일 확인:** 도널드 트럼프 대통령은 12월 27일 트루스소셜에서 이 법안이 "불필요하며 중국과의 관계에 심각한 피해를 준다"며 서명하지 않겠다고 밝히면서도 거부권을 행사하지 않고 "진행되도록 허용하겠다"고 공언했다([CBS News](https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/), [Global News(AP)](https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/)). 의회가 연말 회기를 유지한 상태에서 백악관의 거부권 행사 없이 미국 헌법 제1조 제7항의 10일(일요일 제외) 검토 기한이 만료되면서, **S. 6088은 2027년 1월 1일(현지시각) 대통령 서명 없이 자동 법률로 성립·발효됐다**([Global News(AP)](https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/), [Troutman Pepper Locke](https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/), [백악관 대통령 조치 목록](https://www.whitehouse.gov/presidential-actions/)).
+
+의회 통과본 원문(`BILLS-119s6088enr.htm`)을 직접 대조한 결과, 발효된 S. 6088은 행정부 규칙에 기대던 칩 수출·원격접근·위치검증 통제를 법률로 못 박았다. **제2조(수출통제개혁법 §1758A 신설)**는 중국·홍콩·마카오 등 우려국 소재·본사·최종모회사 법인에 대한 대상 집적회로(`3A090`·`4A090` 등)와 제한 집적회로의 수출·재수출·역내이전 허가를 의무화하고 일반허가를 금지했으며, 제한 칩은 우려국 및 중국군사기업(`1260H`)에 허가를 전면 거부하고(`(d)`), 승인 최소 15일 전 의회 통보·인증(중국·마카오 누적 출하량의 미국 내 출하량 50% 상한, 엄격한 KYC 및 우려국 원격 최종사용자 명단 제출 포함, `(b)`)을 요구한다. 특히 **제2조(f)**는 제정 후 **60일 이내(2027년 3월 초)**에 인터넷·클라우드 등 네트워크를 통한 원격접근까지 허가 대상으로 규율하는 BIS 최종규칙 공표를 의무화했다([S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)). **제3조**는 DUV 액침 노광·TSV 증착/식각·하이브리드/열압착 본딩 등 핵심 반도체 제조장비의 90일 내 검토와 동맹국 다자 통제 공조를, **제4조(칩 보안)**는 현장 감사·재고 점검·미국 본사 주기적 인증·신뢰 랜드마크 서버 기반 **위치 핑(ping) 검증** 등 복수 수단 가운데 제정 후 **210일 이내(2027년 7월 말)** 의회 평가 보고서 제출과 **1년 이내** 해외 데이터센터 AI 칩 적용 의무화(지역·당사자별 차등 적용 허용)를 규정했다. 다만 제4조(c) 해석 규정에는 **킬스위치(kill switch)·지오펜싱 등 칩 성능·기능을 저해하는 장치나 물리적 하드웨어 변경 의무화를 지시하는 것으로 해석하지 않는다**고 명시했다([S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)). 아울러 **제5조**는 제정 즉시 수출통제개혁법 민사 과징금 상한을 **4배(건당 30만→120만 달러, 거래액 2배→4배)**로 올리고 공소시효를 **10년**으로 늘렸으며, **제6조**는 미국 폐쇄형 AI 모델에 대한 대규모 적대적 증류(모델 추출) 차단을 위한 90일 내 평가 및 제재 권한을 담았다([S. 6088 의회 통과본](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm), [Troutman Pepper Locke](https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/)). 국방수권법(NDAA) 본체는 표결 난항에 멈춰 섰지만, 칩 수출통제·원격접근·칩보안의 법제화는 별도 법률로 이미 완료된 셈이다.
 
 ## 한국에 남는 청구서: 동맹국 예외는 끝나고, 데이터센터와 HBM 양쪽이 감사대에 오른다
 
@@ -112,7 +116,7 @@ flowchart LR
 한국 정부와 기업이 지금 점검해야 할 과제는 분명하다.
 
 - **국내 하이퍼스케일 데이터센터의 공통 최종소유주(UBO) 실사 표준을 내년 2월 17일 전에 마련해야 한다.** 일본 도쿄 법인이 상하이 장비 보유사의 모회사로 등장했듯, 서류상 국적만으로는 중국계 자본이나 우회 임차를 거를 수 없다. 과기정통부·산업통상부와 국내 클라우드 사업자가 공동으로 최종 모회사 확인, 접속 IP·워크로드 감사 로그, 제3자 재임대 차단 약관을 표준화해 미국 상무부와 엔비디아의 실사 요구에 선제적으로 대응해야 한다.
-- **26만 장 GPU 도입 계약서에 위치 검증·텔레메트리·준수 책임 조항을 명시적으로 따져야 한다.** S. 6088 등 칩보안 관련 법률이 성립하고 후속 규칙이 확정될 경우, 국가AI컴퓨팅센터와 공공·국방·금융 AI 인프라에 들어오는 GPU가 외부 위치 핑이나 원격 라이선스 인증에 종속될 때의 보안·가용성 경계(폐쇄망 운용 예외 등)를 미국 측과 사전에 협의해야 한다.
+- **26만 장 GPU 도입 계약서에 위치 검증·텔레메트리·준수 책임 조항을 명시적으로 따져야 한다.** 수출통제현대화법(S. 6088)이 2027년 1월 1일 법률로 발효돼 210일 내 칩 보안 평가 보고서와 1년 내 의무 규칙 제정이 확정된 만큼(제4조(c)가 킬스위치·물리 변경 강제를 배제하고 제4조(e)가 지역·당사자별 차등 적용을 허용), 국가AI컴퓨팅센터와 공공·국방·금융 AI 인프라에 들어오는 GPU가 외부 위치 핑이나 원격 라이선스 인증에 종속되지 않도록 폐쇄망 현장 감사·재고 점검 대체 등 동맹국 예외 조건을 미국 측과 조기에 협의해야 한다.
 - **삼성전자·SK하이닉스 등 HBM·패키징 공급망은 '직거래 없음'을 넘어 OEM 재수출 추적 리스크에 대비해야 한다.** 엔비디아·TSMC·대만 서버 OEM으로 이어지는 공급 사슬에서 일련번호·로트 추적과 최종 용도 확인(end-use verification) 요구가 강화될 가능성에 맞춰, 법무·통상 준수 체계를 부품 단위까지 정비할 필요가 있다.
 
 ## 확인하지 못한 것
@@ -127,7 +131,7 @@ flowchart LR
 - (갱신) 12월 4일 하원 외교위·중국특위가 황 CEO 비공개 인터뷰 편집본 녹취록 전문을 공개했고 3일 상원 공개 청문회에서는 상하이 데이터센터 블랙웰 72개 유입 보도와 칩 위치 감시 기술('플릿 인텔리전스')이 직접 문답됐다. 다만 팀 테터 법무책임자 인터뷰는 2일 하원 외교위 5대 요약만 공개돼 전체 녹취록은 확인하지 못했으며, 엔비디아 '플릿 인텔리전스'의 기술 명세·폐쇄망 예외 조건과 상하이 GB300 자체의 구체적 경유지 조사 결과는 아직 공개되지 않았다.
 - (갱신) 12월 23일 기준 BIS의 91 FR 76148(메가스피드 계열 7개사) 경과조치에 대한 별도 연장 고시는 연방관보에 게재되지 않았으며, 12월 22일 게재된 후속 규칙(91 FR 84485)으로 한국 법인 Mind SJ Corporation과 메가스피드 인도네시아 등 47개사가 추가 지정된 사실은 연방관보 원문으로 직접 확인했다. 다만 Mind SJ Corporation이 취급한 구체적 칩 모델·물량과 국내 수사·통관 당국의 후속 조사 여부는 공개되지 않아 확인하지 못했다.
 
-- (갱신) 12월 31일 오전 한국 시각 기준 국방수권법 최종 성립 및 해당 조항의 최종 반영 여부는 미확인이다. S. 6088 별도 법안은 양원을 통과했으나 법률 성립 및 구체 시행을 확인하지 못했다.
+- (갱신) 2027년 1월 2일 확인 결과, 수출통제현대화법(S. 6088)은 트럼프 대통령의 서명 거부·거부권 미행사 방침에 따라 10일 기한 만료로 1월 1일(현지시각, 일부 로펌·매체 계산 기준 1월 1~2일) 자동 법률로 성립했으며 의회 통과본 원문(`BILLS-119s6088enr.htm`)에서 원격접근(60일 내 최종규칙)·칩보안(210일 내 보고·1년 내 의무화, 킬스위치 배제)·과징금 4배·10년 공소시효 조항을 직접 확인했다. 다만 공식 공법 번호(`Public Law 119-xxx`)는 1월 2일 한국시각 기준 GovInfo에 아직 등재되지 않았으며, 119대 의회 종료(1월 3일 정오 EST)까지 국방수권법(NDAA) 본체의 최종 처리 여부와 BIS 후속 규칙의 구체 조문은 추가 확인이 필요하다.
 
 ## 갱신 기록
 
@@ -136,9 +140,15 @@ flowchart LR
 - 2026-12-23: 미 상무부 BIS 메가스피드 계열 7개사 거래제한 명단 지정(91 FR 76148) 경과조치 12월 23일 연장 없이 종료 확인 및 12월 22일 게재(18일 시행) BIS 47개사 추가·3개사 수정 규칙(91 FR 84485 — 메가스피드 인도네시아·한국 Mind SJ Corporation·일본 3곳·대만 12곳 포함, 경과조치 2027년 1월 19일 종료) 반영. 12월 23일 체크포인트 제거 및 2027년 1월 19일 체크포인트 추가
 
 - 2026-12-31: 12월 16·20일 NDAA 하원·상원 절차 표결 실패 및 21일 별도 수출통제현대화법안 양원 통과·대통령 이송 원문 확인. 최종 성립 추적 유지.
+- 2027-01-02: 수출통제현대화법(S. 6088)의 트럼프 대통령 서명 없이 1월 1일(현지시각) 자동 법률 성립·발효 확인 및 의회 통과본 원문(제2조 원격접근 60일 최종규칙·제4조 칩보안 210일 보고/1년 의무화 및 킬스위치 배제·제5조 과징금 4배/공소시효 10년·제6조 적대적 모델 증류 차단) 반영. 1월 2일 체크포인트 제거 및 3월 2일·7월 30일 후속 체크포인트 추가
 
 ## 출처
 
+- [S. 6088 대통령 이송 이력(12월 31일 기준) — 미 하원 의사일정 (2026-12-31)](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-31/html/CCAL-119hcal-2026-12-31-pt13.htm)
+- [Presidential Actions — 미국 백악관 (2026-12-31 확인)](https://www.whitehouse.gov/presidential-actions/)
+- [Trump says he won't sign chip export control bill, but will allow it to move forward — CBS News (2026-12-27)](https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/)
+- [Chips export control bill becomes law without Trump's signature — Global News / AP (2026-12-27, 수정 2026-12-29)](https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/)
+- [The Export Controls Modernization Act Is Not Just a Chip Law: Quadrupled Penalties, a 10-Year Look-Back, and New Remote Access Authority — Troutman Pepper Locke (2026-12-31)](https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/)
 - [H.R. 11244 제출안 — 미국 의회 (2026-12-08)](https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm)
 - [12월 16일 하원 표결 — 미 하원 Clerk (2026-12-16)](https://clerk.house.gov/FloorSummary/ViewFloorActions?date=2026-12-16)
 - [S. 4784 토론종결 표결 — 미 상원 (2026-12-20)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm)
